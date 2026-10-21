@@ -1,0 +1,57 @@
+== morning-cha (4k 16:9) -> assets/generated/landing/morning-cha.png
+neoimg: gpt-image-2 3840x2160 quality=high n=1 ...
+assets/generated/landing/morning-cha.png
+neoimg: 95s, 13342 output image tokens (~$0.400 at $30/1M)
+== promenade-walk (4k 16:9) -> assets/generated/landing/promenade-walk.png
+neoimg: gpt-image-2 3840x2160 quality=high n=1 ...
+assets/generated/landing/promenade-walk.png
+neoimg: 114s, 13342 output image tokens (~$0.400 at $30/1M)
+== evening-glow (4k 16:9) -> assets/generated/landing/evening-glow.png
+neoimg: gpt-image-2 3840x2160 quality=high n=1 ...
+assets/generated/landing/evening-glow.png
+neoimg: 94s, 13342 output image tokens (~$0.400 at $30/1M)
+== notebook-plan (2k 4:3) -> assets/generated/landing/notebook-plan.png
+neoimg: gpt-image-2 2368x1776 quality=high n=1 ...
+assets/generated/landing/notebook-plan.png
+neoimg: 102s, 10724 output image tokens (~$0.322 at $30/1M)
+== nrb-call (2k 4:3) -> assets/generated/landing/nrb-call.png
+neoimg: gpt-image-2 2368x1776 quality=high n=1 ...
+assets/generated/landing/nrb-call.png
+neoimg: 99s, 10724 output image tokens (~$0.322 at $30/1M)
+== family-future (2k 4:3) -> assets/generated/landing/family-future.png
+neoimg: gpt-image-2 2368x1776 quality=high n=1 ...
+assets/generated/landing/family-future.png
+neoimg: 102s, 10724 output image tokens (~$0.322 at $30/1M)
+== pool-dusk-detail (4k 16:9) -> assets/generated/landing/pool-dusk-detail.png
+neoimg: gpt-image-2 3840x2160 quality=high n=1 ...
+assets/generated/landing/pool-dusk-detail.png
+neoimg: 86s, 13342 output image tokens (~$0.400 at $30/1M)
+== gym-dawn-detail (2k 4:3) -> assets/generated/landing/gym-dawn-detail.png
+neoimg: gpt-image-2 2368x1776 quality=high n=1 ...
+assets/generated/landing/gym-dawn-detail.png
+neoimg: 98s, 10724 output image tokens (~$0.322 at $30/1M)
+== restaurant-table (2k 4:3) -> assets/generated/landing/restaurant-table.png
+neoimg: gpt-image-2 2368x1776 quality=high n=1 ...
+assets/generated/landing/restaurant-table.png
+neoimg: 100s, 10724 output image tokens (~$0.322 at $30/1M)
+== paperwork-desk (2k 4:3) -> assets/generated/landing/paperwork-desk.png
+neoimg: gpt-image-2 2368x1776 quality=high n=1 ...
+assets/generated/landing/paperwork-desk.png
+neoimg: 100s, 10724 output image tokens (~$0.322 at $30/1M)
+== community-tea (4k 16:9) -> assets/generated/landing/community-tea.png
+neoimg: gpt-image-2 3840x2160 quality=high n=1 ...
+assets/generated/landing/community-tea.png
+neoimg: 117s, 13342 output image tokens (~$0.400 at $30/1M)
+== construction-dawn (4k 16:9) -> assets/generated/landing/construction-dawn.png
+neoimg: gpt-image-2 3840x2160 quality=high n=1 ...
+assets/generated/landing/construction-dawn.png
+neoimg: 97s, 13342 output image tokens (~$0.400 at $30/1M)
+== hands-phone-lake (2k 4:3) -> assets/generated/landing/hands-phone-lake.png
+neoimg: gpt-image-2 2368x1776 quality=high n=1 ...
+assets/generated/landing/hands-phone-lake.png
+neoimg: 106s, 10724 output image tokens (~$0.322 at $30/1M)
+== lantern-night (2k 9:16) -> assets/generated/landing/lantern-night.png
+neoimg: gpt-image-2 1536x2736 quality=high n=1 ...
+assets/generated/landing/lantern-night.png
+neoimg: 90s, 8039 output image tokens (~$0.241 at $30/1M)
+ALLDONE

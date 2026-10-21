@@ -1,0 +1,1 @@
+== hero-night rc=0 tries=1 86s size=-k 4k -r 16:9 :: neoimg: 86s, 13342 output image tokens (~$0.400 at $30/1M)

@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#FAFDFC" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#07090A" media="(prefers-color-scheme: dark)" />
+    <meta name="description" content="Lakeside Pavilion investor and owner platform." />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/favicon.svg" />
+    <title>Lakeside Pavilion</title>
+    <script>
+      // Apply persisted language + theme before first paint to avoid a flash.
+      try {
+        var p = JSON.parse(localStorage.getItem('lp.prefs.v1') || '{}');
+        var theme = p.theme === 'system' || !p.theme ? (p.theme === 'system' && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : p.theme;
+        document.documentElement.setAttribute('data-theme', theme);
+        document.documentElement.setAttribute('lang', p.lang === 'bn' ? 'bn' : 'en');
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

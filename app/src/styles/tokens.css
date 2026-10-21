@@ -1,0 +1,203 @@
+/* Lakeside Pavilion design tokens.
+   Light is the default; dark is applied via html[data-theme="dark"].
+   Semantic tokens (surface, text, line, brand…) are what components use;
+   raw palette values are kept at the top for reference and reuse. */
+
+:root {
+  /* ---- Raw palette ---- */
+  --lp-ink: #173a43;
+  --lp-teal: #276e6b;
+  --lp-teal-deep: #1d5856;
+  --lp-teal-soft: #3f8e8a;
+  --lp-mist: #dce5e6;
+  --lp-porcelain: #fafdfc;
+  --lp-bronze: #907451;
+  --lp-bronze-deep: #6f5838;
+  --lp-gold: #e7c990;
+  --lp-gold-soft: #f3e3c3;
+  --lp-forest: #0f1a16;
+  --lp-night: #07090a;
+
+  /* ---- Brand ---- */
+  --brand: var(--lp-teal);
+  --brand-hover: var(--lp-teal-deep);
+  --brand-soft: #e3efee;
+  --brand-contrast: var(--lp-porcelain);
+  --accent: var(--lp-bronze);
+  --accent-hover: var(--lp-bronze-deep);
+  --accent-soft: #f4ece0;
+  --gold: var(--lp-gold);
+  --gold-soft: var(--lp-gold-soft);
+
+  /* ---- Status ---- */
+  --success: #2f8f5b;
+  --success-soft: #e2f3e9;
+  --warn: #c98a1b;
+  --warn-soft: #faefd8;
+  --danger: #c44536;
+  --danger-soft: #f9e4e1;
+  --info: #2f6fb3;
+  --info-soft: #e3edf8;
+  --up: var(--success);
+  --down: var(--danger);
+
+  /* ---- Surfaces ---- */
+  --bg: var(--lp-porcelain);
+  --bg-gradient: linear-gradient(160deg, #f4f9f9 0%, #e6efef 50%, #f6f1e7 100%);
+  --surface: #ffffff;
+  --surface-2: #f1f6f6;
+  --surface-3: #e6eeee;
+  --surface-inverse: var(--lp-ink);
+  --overlay: rgba(23, 58, 67, 0.45);
+  --nav-bg: #ffffff;
+  --nav-active: var(--brand-soft);
+
+  /* ---- Borders ---- */
+  --line: #d9e3e4;
+  --line-strong: #b8c9cb;
+  --line-focus: var(--lp-teal);
+
+  /* ---- Text ---- */
+  --ink: var(--lp-ink);
+  --text: var(--lp-ink);
+  --text-2: #4a5f65;
+  --text-3: #7b8f93;
+  --text-disabled: #a9b8ba;
+  --text-inverse: var(--lp-porcelain);
+  --text-on-brand: var(--lp-porcelain);
+  --text-link: var(--lp-teal);
+
+  /* ---- Chart series ---- */
+  --chart-1: var(--lp-teal);
+  --chart-2: var(--lp-bronze);
+  --chart-3: #5b8fb9;
+  --chart-4: #8c7cb5;
+  --chart-5: #c98a1b;
+  --chart-grid: #e4ecec;
+
+  /* ---- Spacing scale (4px base) ---- */
+  --space-0: 0;
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+
+  /* ---- Radii (7–13px) ---- */
+  --radius-xs: 7px;
+  --radius-sm: 8px;
+  --radius-md: 10px;
+  --radius-lg: 12px;
+  --radius-xl: 13px;
+  --radius-pill: 999px;
+
+  /* ---- Shadows ---- */
+  --shadow-xs: 0 1px 2px rgba(23, 58, 67, 0.06);
+  --shadow-sm: 0 1px 3px rgba(23, 58, 67, 0.08), 0 1px 2px rgba(23, 58, 67, 0.04);
+  --shadow-md: 0 6px 16px -4px rgba(23, 58, 67, 0.12), 0 2px 4px rgba(23, 58, 67, 0.05);
+  --shadow-lg: 0 18px 40px -12px rgba(23, 58, 67, 0.22), 0 4px 10px rgba(23, 58, 67, 0.06);
+  --shadow-focus: 0 0 0 3px rgba(39, 110, 107, 0.28);
+
+  /* ---- Type scale ---- */
+  --font-display: 'Manrope Variable', 'Manrope', 'DM Sans Variable', system-ui, sans-serif;
+  --font-ui: 'DM Sans Variable', 'DM Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-bn: 'Noto Sans Bengali', 'DM Sans Variable', system-ui, sans-serif;
+  --font-mono: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+
+  --text-2xs: 0.6875rem; /* 11 */
+  --text-xs: 0.75rem; /* 12 */
+  --text-sm: 0.875rem; /* 14 */
+  --text-base: 0.9375rem; /* 15 */
+  --text-md: 1rem; /* 16 */
+  --text-lg: 1.125rem; /* 18 */
+  --text-xl: 1.375rem; /* 22 */
+  --text-2xl: 1.75rem; /* 28 */
+  --text-3xl: 2.25rem; /* 36 */
+  --text-4xl: 3rem; /* 48 */
+
+  --leading-tight: 1.2;
+  --leading-snug: 1.35;
+  --leading-normal: 1.5;
+
+  /* ---- Layout ---- */
+  --sidenav-w: 248px;
+  --sidenav-w-collapsed: 72px;
+  --topbar-h: 60px;
+  /* Extra space under the AI chat launcher; pages with a sticky bottom action bar set it (src/lib/fab.ts). */
+  --fab-offset: 0px;
+  --ticker-h: 36px;
+  --bottombar-h: 64px;
+
+  /* ---- Motion ---- */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --dur-fast: 120ms;
+  --dur-base: 200ms;
+  --dur-slow: 320ms;
+
+  color-scheme: light;
+}
+
+html[data-theme='dark'],
+.theme-dark {
+  --brand: #4fa9a3;
+  --brand-hover: #6cc0ba;
+  --brand-soft: rgba(79, 169, 163, 0.16);
+  --brand-contrast: var(--lp-night);
+  --accent: #c7a26f;
+  --accent-hover: #dcb985;
+  --accent-soft: rgba(199, 162, 111, 0.16);
+  --gold: var(--lp-gold);
+  --gold-soft: rgba(231, 201, 144, 0.16);
+
+  --success: #4cc27e;
+  --success-soft: rgba(76, 194, 126, 0.16);
+  --warn: #e3a93c;
+  --warn-soft: rgba(227, 169, 60, 0.16);
+  --danger: #e2655a;
+  --danger-soft: rgba(226, 101, 90, 0.16);
+  --info: #5f9ae0;
+  --info-soft: rgba(95, 154, 224, 0.16);
+
+  --bg: var(--lp-night);
+  --bg-gradient: linear-gradient(160deg, #0b1412 0%, #07090a 55%, #15120c 100%);
+  --surface: var(--lp-forest);
+  --surface-2: #152420;
+  --surface-3: #1c2e29;
+  --surface-inverse: var(--lp-porcelain);
+  --overlay: rgba(0, 0, 0, 0.62);
+  --nav-bg: #0c1512;
+  --nav-active: rgba(79, 169, 163, 0.14);
+
+  --line: #213530;
+  --line-strong: #2f4842;
+  --line-focus: #4fa9a3;
+
+  --ink: #e7efed;
+  --text: #e7efed;
+  --text-2: #a9bbb6;
+  --text-3: #778c86;
+  --text-disabled: #4d5f5a;
+  --text-inverse: var(--lp-ink);
+  --text-on-brand: var(--lp-night);
+  --text-link: #6cc0ba;
+
+  --chart-1: #4fa9a3;
+  --chart-2: #c7a26f;
+  --chart-3: #6fa3d6;
+  --chart-4: #a393d0;
+  --chart-5: #e3a93c;
+  --chart-grid: #1c2e29;
+
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.4);
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.5), 0 1px 2px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 6px 16px -4px rgba(0, 0, 0, 0.6), 0 2px 4px rgba(0, 0, 0, 0.35);
+  --shadow-lg: 0 18px 40px -12px rgba(0, 0, 0, 0.75), 0 4px 10px rgba(0, 0, 0, 0.4);
+  --shadow-focus: 0 0 0 3px rgba(79, 169, 163, 0.38);
+
+  color-scheme: dark;
+}

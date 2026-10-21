@@ -1,0 +1,42 @@
+# Secrets and machine-local state
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.DS_Store
+.claude/
+.agents/
+.codex/
+.vercel/
+node_modules/
+.npm-cache/
+*.log
+*.tsbuildinfo
+
+# Rebuildable output, client records, and private source material
+dist/
+.preview-dist/
+server/data/
+reference/
+exports/
+renders/
+presentation/
+tasks/
+site/motion/
+public/models/human-local/
+public/models/human-*
+public/textures/limestone-4k.png
+
+# Keep optimized web assets, not the large original/rejected generations
+assets/generated/*
+!assets/generated/web/
+
+# Local asset-generation/research scripts are not required by the preview
+scripts/*
+!scripts/build-preview.mjs
+!scripts/check-preview.mjs
+!scripts/serve-preview.mjs
+!scripts/dev-all.mjs
+!scripts/serve.mjs
+!scripts/verify.mjs

@@ -1,0 +1,36 @@
+/* Self-hosted fonts (npm @fontsource). Manrope for display, DM Sans for UI,
+   Noto Sans Bengali when the document language is Bangla. */
+@import '@fontsource-variable/manrope/wght.css';
+@import '@fontsource-variable/dm-sans/wght.css';
+@import '@fontsource/noto-sans-bengali/400.css';
+@import '@fontsource/noto-sans-bengali/500.css';
+@import '@fontsource/noto-sans-bengali/600.css';
+@import '@fontsource/noto-sans-bengali/700.css';
+
+html {
+  font-family: var(--font-ui);
+}
+
+html[lang='bn'],
+[lang='bn'] {
+  font-family: var(--font-bn);
+}
+
+html[lang='bn'] .font-display,
+html[lang='bn'] h1,
+html[lang='bn'] h2,
+html[lang='bn'] h3,
+[lang='bn'] .font-display,
+[lang='bn'] h1,
+[lang='bn'] h2,
+[lang='bn'] h3 {
+  font-family: var(--font-bn);
+}
+
+/* Money and figures always use tabular numerals so columns line up. */
+.tabular,
+.money,
+[data-money] {
+  font-variant-numeric: tabular-nums lining-nums;
+  font-feature-settings: 'tnum' 1, 'lnum' 1;
+}

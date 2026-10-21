@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#173a43" />
+  <meta name="description" content="Explore a navigable 3D concept reconstruction of Lakeside Pavilion, Purbachal, Dhaka." />
+  <title>Lakeside Pavilion — Interactive architectural model</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23173a43'/%3E%3Cpath d='M14 46V18h13v28M37 46V12h13v34M9 52h46M27 22h10' fill='none' stroke='%23fff' stroke-width='3'/%3E%3C/svg%3E" />
+</head>
+<body>
+  <main id="app">
+    <div id="viewport" aria-label="Interactive 3D architectural model. Drag to orbit, scroll to zoom, right-drag to pan. Keyboard alternatives are provided in the controls."></div>
+    <header class="masthead">
+      <div class="brandmark" aria-hidden="true"><svg viewBox="0 0 40 40"><path d="M7 31V10h10v21M23 31V6h10v25M17 14h6M3 36h34"/></svg></div>
+      <div><span class="eyebrow">PURBACHAL, DHAKA</span><h1>Lakeside Pavilion<span class="title-dot">.</span></h1></div>
+    </header>
+    <div class="top-actions" id="top-actions" aria-label="Viewer controls">
+      <span class="unit-chip embed-only" id="unit-chip" hidden><span class="live-dot"></span><span id="unit-chip-label">Overview</span></span>
+      <div class="segmented mini embed-only" id="embed-model" role="group" aria-label="Model state"><button data-model="built" class="selected" aria-pressed="true">Built</button><button data-model="progress" aria-pressed="false">Progress</button></div>
+      <button class="quiet-button vr-button" id="vr-button" aria-disabled="true" title="VR view coming soon" data-xr="checking"><svg viewBox="0 0 24 24"><path d="M3 8.5A2.5 2.5 0 0 1 5.5 6h13A2.5 2.5 0 0 1 21 8.5v6a2.5 2.5 0 0 1-2.5 2.5h-3.2a2 2 0 0 1-1.7-.9L12 14l-1.6 2.1a2 2 0 0 1-1.7.9H5.5A2.5 2.5 0 0 1 3 14.5Z"/><circle cx="8.5" cy="11.5" r="1.4"/><circle cx="15.5" cy="11.5" r="1.4"/></svg><span>VR View</span></button>
+      <button class="quiet-button" id="about-button" aria-label="About this concept model">Project notes</button>
+      <button class="icon-button" id="fullscreen" title="Fullscreen" aria-label="Toggle fullscreen"><svg viewBox="0 0 24 24"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg></button>
+    </div>
+    <aside class="inspector" id="inspector" aria-label="Scene settings">
+      <button class="inspector-heading" id="settings-toggle" aria-expanded="true" aria-controls="settings-body"><span><span class="live-dot"></span> Explore the architecture</span><svg viewBox="0 0 24 24"><path d="m6 14 6-6 6 6"/></svg></button>
+      <div id="settings-body">
+        <div class="setting-group"><label class="field-label" for="space">EXPLORE SPACES</label><select id="space"><option value="exterior">Exterior architecture</option><option value="gym">Lake-view gym</option><option value="restaurant">Restaurant</option><option value="lobby">Hotel lobby</option><option value="guestroom">Guest room (hotel suite)</option><option value="apartment">Serviced apartment</option><option value="coffee">Coffee shop</option><option value="conference">Conference suite</option><option value="retail">Retail shopfront</option><option value="pools">Central pools (deck tour)</option></select></div>
+        <div class="setting-group"><span class="field-label">MODEL</span><div class="segmented" id="model-mode" role="group" aria-label="Model state"><button data-model="built" class="selected" aria-pressed="true">As built</button><button data-model="progress" aria-pressed="false">Construction</button></div></div>
+        <div class="setting-group"><span class="field-label">ATMOSPHERE</span><div class="segmented" id="lighting"><button data-light="day">Daylight</button><button data-light="golden" class="selected" aria-pressed="true">Golden</button><button data-light="blue">Evening</button></div></div>
+        <div class="setting-group"><label class="field-label" for="quality">RENDER QUALITY</label><select id="quality"><option value="auto" selected>Auto · adapts to your device</option><option value="ultra">Ultra</option><option value="high">High</option><option value="balanced">Balanced</option><option value="low">Low · smoothest</option></select></div>
+        <div class="setting-group"><label class="field-label" for="mist">LAKE MIST</label><input id="mist" type="range" min="0" max="1" step="0.01" value="0" aria-label="Lake mist density"/></div>
+        <div class="setting-group toggles">
+          <label class="switch-row"><span>Landscape</span><input id="landscape" type="checkbox" checked/><span class="switch" aria-hidden="true"></span></label>
+          <label class="switch-row"><span>Architectural labels</span><input id="labels" type="checkbox"/><span class="switch" aria-hidden="true"></span></label>
+          <label class="switch-row"><span>White study model</span><input id="clay" type="checkbox"/><span class="switch" aria-hidden="true"></span></label>
+          <label class="switch-row"><span>Floor lighting</span><input id="floor-lights" type="checkbox" checked/><span class="switch" aria-hidden="true"></span></label>
+          <label class="switch-row"><span>Moving traffic</span><input id="moving-traffic" type="checkbox" checked/><span class="switch" aria-hidden="true"></span></label>
+          <label class="switch-row"><span>Slow orbit</span><input id="autorotate" type="checkbox"/><span class="switch" aria-hidden="true"></span></label>
+        </div>
+        <button class="capture-button" id="capture"><svg viewBox="0 0 24 24"><path d="M8 5 6 8H3v12h18V8h-3l-2-3Z"/><circle cx="12" cy="13" r="4"/></svg><span>Save 4K image</span><span class="small-badge">PNG</span></button>
+        <button class="export-button" id="export-model">Download 3D model <span>GLB ↗</span></button>
+        <p class="capture-note">4K export · 3840 × 2160 pixels</p>
+      </div>
+    </aside>
+    <div id="annotations" aria-hidden="true"></div>
+    <div id="hotspots" aria-label="Points of interest"></div>
+    <div id="progress-bar" class="progress-bar" hidden role="group" aria-label="Construction progress">
+      <button class="quiet-button progress-play" id="progress-play" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M7 5v14l11-7z"/></svg><span>Play build</span></button>
+      <div class="progress-body">
+        <div class="progress-head"><span class="progress-step" id="progress-step">Phase 1 of 10</span><span class="progress-phase" id="progress-phase">Approvals &amp; site setup</span><b id="progress-pct">0%</b></div>
+        <div class="progress-track"><div class="progress-segments" id="progress-segments" aria-hidden="true"></div><div class="progress-fill" id="progress-fill" aria-hidden="true"></div><input id="progress-range" type="range" min="0" max="100" step="0.5" value="0" aria-label="Construction progress, percent complete" aria-valuetext="0% · Approvals and site setup"/></div>
+        <div class="progress-labels" id="progress-labels" aria-label="Phases"></div>
+        <p class="progress-note">Illustrative build sequence. Phase weights are typical cost shares (PLAN §8.3), not a programme or a construction claim.</p>
+      </div>
+    </div>
+    <div id="tour-bar" class="tour-bar" hidden><button class="quiet-button" id="tour-toggle" aria-pressed="false">Pause tour</button><span id="tour-caption"></span></div>
+    <div id="fade" aria-hidden="true"></div>
+    <img id="scene-fallback" alt="" hidden/>
+    <div class="view-caption"><span class="eyebrow" id="view-kicker">THE WATERFRONT</span><h2 id="view-title">A new perspective.</h2><p id="view-description">Twin towers. One lakeside destination.</p></div>
+    <div class="navigation-tools" aria-label="Camera controls">
+      <button class="icon-button" id="zoom-in" aria-label="Zoom in" title="Zoom in"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button>
+      <button class="icon-button" id="zoom-out" aria-label="Zoom out" title="Zoom out"><svg viewBox="0 0 24 24"><path d="M5 12h14"/></svg></button>
+      <button class="icon-button" id="orbit-left" aria-label="Orbit left" title="Orbit left"><svg viewBox="0 0 24 24"><path d="m14 5-7 7 7 7"/></svg></button>
+      <button class="icon-button" id="orbit-right" aria-label="Orbit right" title="Orbit right"><svg viewBox="0 0 24 24"><path d="m10 5 7 7-7 7"/></svg></button>
+      <button class="icon-button" id="reset" aria-label="Reset to full building view" title="Reset view"><svg viewBox="0 0 24 24"><path d="M3 10a9 9 0 1 1 1 7M3 4v6h6"/></svg></button>
+    </div>
+    <footer class="bottom-bar">
+      <div class="mouse-help"><svg viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="6"/><path d="M12 2v7"/></svg><span>Drag to orbit <span class="help-divider">/</span> Scroll to zoom <span class="help-divider">/</span> Right-drag to pan</span></div>
+      <nav class="view-tabs" aria-label="Preset camera views"><button data-view="hero" class="active" aria-pressed="true">Overview</button><button data-view="plaza">5 · Lake plaza</button><button data-view="shops">3 · Shopping</button><button data-view="pool">Central pools</button><button data-view="front">Lakefront</button><button data-view="bridge">Sky garden</button><button data-view="plan">Site plan</button><button data-view="rear">Arrival</button></nav>
+      <div class="render-status"><span class="live-dot"></span><span id="resolution">Preparing scene</span><span class="concept-tag">CONCEPT MODEL</span></div>
+    </footer>
+    <div id="no-webgl" hidden><div><span class="eyebrow">LAKESIDE PAVILION</span><h2>This browser cannot show the 3D model.</h2><p>The interactive model needs WebGL 2, which is switched off or unavailable here. Please open this page in a current version of Chrome, Edge, Safari or Firefox with hardware acceleration enabled.</p><img data-src="/cinematic/hero-night.jpg" alt="Rendered view of Lakeside Pavilion at night from the lake"/></div></div>
+    <div id="loading"><div class="loading-monogram">LP<span>.</span></div><h2>Building your perspective</h2><p>Preparing the pavilion, landscape & light.</p><div class="loading-track"><span></span></div></div>
+    <div id="toast" role="status" aria-live="polite"></div>
+    <dialog id="about-dialog">
+      <button class="dialog-close icon-button" aria-label="Close project notes">×</button>
+      <span class="eyebrow">PROJECT NOTES</span><h2>A concept, brought into 3D.</h2>
+      <p>This navigable reconstruction follows your PowerPoint and later marked corrections. It is not a recovered CAD/BIM model. The original PowerPoint is unchanged.</p>
+      <dl><div><dt>Visual podium</dt><dd>Approximately 128 × 104 m · 5 levels</dd></div><div><dt>Hotel towers</dt><dd>2 towers · 16 storeys each</dd></div><div><dt>Podium floor-to-floor</dt><dd>15 ft / 4.572 m</dd></div><div><dt>Tower floor-to-floor</dt><dd>3.55 m assumed</dd></div><div><dt>Model scale</dt><dd>1 model unit = 1 metre</dd></div></dl>
+      <p>The written 250 × 420 ft footprint and 1.5-acre site contradict the pictured proportions. This version prioritizes your marked site-plan layout. Roof pools and the invented T-shaped pier were removed; central pools, shopping terrace, crescent plaza and rooftop planting follow your corrections.</p>
+      <p>Explore spaces flies to the gym on the top podium floor, restaurant on the first floor, ground-floor lobby, or a hotel guest room. Room locations and furnished interiors are concept interpretations of the presentation images, not measured floor plans. Camera-side walls cut away automatically.</p>
+      <p>The 95% resemblance request is a visual target, not a certified measurement. A separate reviewer records remaining differences in the project folder. Tree species cannot be established precisely from these low-resolution images. Basements are not modelled.</p>
+      <p class="notes-small">4K PNG export is exactly 3840 × 2160 pixels. Lighting uses CC0 HDR skies with the sun matched to each sky; grounds, concrete, metals, pool tiles and interiors use CC0 photographic materials; the building uses a GPT Image 2 stone texture. People in this public build are procedural, licence-clean figures authored for the project; the surrounding Purbachal plots, roads and skyline are interpretive context, not a survey.</p>
+      <button class="capture-button" id="close-notes">Back to the model</button>
+    </dialog>
+  </main>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

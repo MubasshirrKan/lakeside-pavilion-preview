@@ -1,0 +1,9 @@
+== gym-dawn-detail (2k 4:3) -> assets/generated/landing/gym-dawn-detail.png
+neoimg: gpt-image-2 2368x1776 quality=high n=1 ...
+assets/generated/landing/gym-dawn-detail.png
+neoimg: 117s, 10724 output image tokens (~$0.322 at $30/1M)
+== restaurant-table (2k 4:3) -> assets/generated/landing/restaurant-table.png
+neoimg: gpt-image-2 2368x1776 quality=high n=1 ...
+assets/generated/landing/restaurant-table.png
+neoimg: 111s, 10724 output image tokens (~$0.322 at $30/1M)
+ALLDONE

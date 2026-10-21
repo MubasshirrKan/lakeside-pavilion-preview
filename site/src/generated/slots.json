@@ -1,0 +1,2178 @@
+{
+ "hero-night": {
+  "src": "../assets/generated/landing/hero-night.png",
+  "mtime": 1792354012894.3757,
+  "aspect": "16:9",
+  "ratio": 1.7777777777777777,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560,
+   3840
+  ],
+  "files": {
+   "avif": [
+    {
+     "w": 640,
+     "f": "img/hero-night-640.avif"
+    },
+    {
+     "w": 1280,
+     "f": "img/hero-night-1280.avif"
+    },
+    {
+     "w": 1920,
+     "f": "img/hero-night-1920.avif"
+    },
+    {
+     "w": 2560,
+     "f": "img/hero-night-2560.avif"
+    },
+    {
+     "w": 3840,
+     "f": "img/hero-night-3840.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 640,
+     "f": "img/hero-night-640.webp"
+    },
+    {
+     "w": 1280,
+     "f": "img/hero-night-1280.webp"
+    },
+    {
+     "w": 1920,
+     "f": "img/hero-night-1920.webp"
+    },
+    {
+     "w": 2560,
+     "f": "img/hero-night-2560.webp"
+    },
+    {
+     "w": 3840,
+     "f": "img/hero-night-3840.webp"
+    }
+   ]
+  },
+  "w": 3840,
+  "h": 2160
+ },
+ "hero-night-mobile": {
+  "src": "../assets/generated/landing/hero-night.png",
+  "mtime": 1792354012894.3757,
+  "aspect": "9:16",
+  "focus": 0.51,
+  "ratio": 0.5625,
+  "widths": [
+   640,
+   1080
+  ],
+  "files": {
+   "avif": [
+    {
+     "w": 640,
+     "f": "img/hero-night-mobile-640.avif"
+    },
+    {
+     "w": 1080,
+     "f": "img/hero-night-mobile-1080.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 640,
+     "f": "img/hero-night-mobile-640.webp"
+    },
+    {
+     "w": 1080,
+     "f": "img/hero-night-mobile-1080.webp"
+    }
+   ]
+  },
+  "w": 1080,
+  "h": 1920
+ },
+ "hero-day": {
+  "src": "../assets/generated/landing/hero-day.png",
+  "mtime": 1792355048808.129,
+  "aspect": "16:9",
+  "ratio": 1.7777777777777777,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ],
+  "files": {
+   "avif": [
+    {
+     "w": 640,
+     "f": "img/hero-day-640.avif"
+    },
+    {
+     "w": 1280,
+     "f": "img/hero-day-1280.avif"
+    },
+    {
+     "w": 1920,
+     "f": "img/hero-day-1920.avif"
+    },
+    {
+     "w": 2560,
+     "f": "img/hero-day-2560.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 640,
+     "f": "img/hero-day-640.webp"
+    },
+    {
+     "w": 1280,
+     "f": "img/hero-day-1280.webp"
+    },
+    {
+     "w": 1920,
+     "f": "img/hero-day-1920.webp"
+    },
+    {
+     "w": 2560,
+     "f": "img/hero-day-2560.webp"
+    }
+   ]
+  },
+  "w": 2560,
+  "h": 1440
+ },
+ "mist-01": {
+  "src": "../assets/generated/landing/mist-01.png",
+  "mtime": 1792355036551.8508,
+  "aspect": "16:9",
+  "ratio": 1.7777777777777777,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ],
+  "files": {
+   "avif": [
+    {
+     "w": 640,
+     "f": "img/mist-01-640.avif"
+    },
+    {
+     "w": 1280,
+     "f": "img/mist-01-1280.avif"
+    },
+    {
+     "w": 1920,
+     "f": "img/mist-01-1920.avif"
+    },
+    {
+     "w": 2560,
+     "f": "img/mist-01-2560.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 640,
+     "f": "img/mist-01-640.webp"
+    },
+    {
+     "w": 1280,
+     "f": "img/mist-01-1280.webp"
+    },
+    {
+     "w": 1920,
+     "f": "img/mist-01-1920.webp"
+    },
+    {
+     "w": 2560,
+     "f": "img/mist-01-2560.webp"
+    }
+   ]
+  },
+  "w": 2560,
+  "h": 1440
+ },
+ "mist-02": {
+  "src": "../assets/generated/landing/mist-02.png",
+  "mtime": 1792354010302.583,
+  "aspect": "16:9",
+  "ratio": 1.7777777777777777,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ],
+  "files": {
+   "avif": [
+    {
+     "w": 640,
+     "f": "img/mist-02-640.avif"
+    },
+    {
+     "w": 1280,
+     "f": "img/mist-02-1280.avif"
+    },
+    {
+     "w": 1920,
+     "f": "img/mist-02-1920.avif"
+    },
+    {
+     "w": 2560,
+     "f": "img/mist-02-2560.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 640,
+     "f": "img/mist-02-640.webp"
+    },
+    {
+     "w": 1280,
+     "f": "img/mist-02-1280.webp"
+    },
+    {
+     "w": 1920,
+     "f": "img/mist-02-1920.webp"
+    },
+    {
+     "w": 2560,
+     "f": "img/mist-02-2560.webp"
+    }
+   ]
+  },
+  "w": 2560,
+  "h": 1440
+ },
+ "mist-03": {
+  "src": "../assets/generated/landing/mist-03.png",
+  "mtime": 1792355058931.3342,
+  "aspect": "16:9",
+  "ratio": 1.7777777777777777,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ],
+  "files": {
+   "avif": [
+    {
+     "w": 640,
+     "f": "img/mist-03-640.avif"
+    },
+    {
+     "w": 1280,
+     "f": "img/mist-03-1280.avif"
+    },
+    {
+     "w": 1920,
+     "f": "img/mist-03-1920.avif"
+    },
+    {
+     "w": 2560,
+     "f": "img/mist-03-2560.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 640,
+     "f": "img/mist-03-640.webp"
+    },
+    {
+     "w": 1280,
+     "f": "img/mist-03-1280.webp"
+    },
+    {
+     "w": 1920,
+     "f": "img/mist-03-1920.webp"
+    },
+    {
+     "w": 2560,
+     "f": "img/mist-03-2560.webp"
+    }
+   ]
+  },
+  "w": 2560,
+  "h": 1440
+ },
+ "push-in-01": {
+  "src": "../assets/generated/landing/push-in-01.png",
+  "mtime": 1792355044040.1047,
+  "aspect": "16:9",
+  "ratio": 1.7777777777777777,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ],
+  "files": {
+   "avif": [
+    {
+     "w": 640,
+     "f": "img/push-in-01-640.avif"
+    },
+    {
+     "w": 1280,
+     "f": "img/push-in-01-1280.avif"
+    },
+    {
+     "w": 1920,
+     "f": "img/push-in-01-1920.avif"
+    },
+    {
+     "w": 2560,
+     "f": "img/push-in-01-2560.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 640,
+     "f": "img/push-in-01-640.webp"
+    },
+    {
+     "w": 1280,
+     "f": "img/push-in-01-1280.webp"
+    },
+    {
+     "w": 1920,
+     "f": "img/push-in-01-1920.webp"
+    },
+    {
+     "w": 2560,
+     "f": "img/push-in-01-2560.webp"
+    }
+   ]
+  },
+  "w": 2560,
+  "h": 1440
+ },
+ "push-in-02": {
+  "src": "../assets/generated/landing/push-in-02.png",
+  "mtime": 1792355058013.265,
+  "aspect": "16:9",
+  "ratio": 1.7777777777777777,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ],
+  "files": {
+   "avif": [
+    {
+     "w": 640,
+     "f": "img/push-in-02-640.avif"
+    },
+    {
+     "w": 1280,
+     "f": "img/push-in-02-1280.avif"
+    },
+    {
+     "w": 1920,
+     "f": "img/push-in-02-1920.avif"
+    },
+    {
+     "w": 2560,
+     "f": "img/push-in-02-2560.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 640,
+     "f": "img/push-in-02-640.webp"
+    },
+    {
+     "w": 1280,
+     "f": "img/push-in-02-1280.webp"
+    },
+    {
+     "w": 1920,
+     "f": "img/push-in-02-1920.webp"
+    },
+    {
+     "w": 2560,
+     "f": "img/push-in-02-2560.webp"
+    }
+   ]
+  },
+  "w": 2560,
+  "h": 1440
+ },
+ "push-in-03": {
+  "src": "../assets/generated/landing/push-in-03.png",
+  "mtime": 1792355059384.7651,
+  "aspect": "16:9",
+  "ratio": 1.7777777777777777,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ],
+  "files": {
+   "avif": [
+    {
+     "w": 640,
+     "f": "img/push-in-03-640.avif"
+    },
+    {
+     "w": 1280,
+     "f": "img/push-in-03-1280.avif"
+    },
+    {
+     "w": 1920,
+     "f": "img/push-in-03-1920.avif"
+    },
+    {
+     "w": 2560,
+     "f": "img/push-in-03-2560.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 640,
+     "f": "img/push-in-03-640.webp"
+    },
+    {
+     "w": 1280,
+     "f": "img/push-in-03-1280.webp"
+    },
+    {
+     "w": 1920,
+     "f": "img/push-in-03-1920.webp"
+    },
+    {
+     "w": 2560,
+     "f": "img/push-in-03-2560.webp"
+    }
+   ]
+  },
+  "w": 2560,
+  "h": 1440
+ },
+ "push-in-04": {
+  "src": "../assets/generated/landing/push-in-04.png",
+  "mtime": 1792355049472.4219,
+  "aspect": "16:9",
+  "ratio": 1.7777777777777777,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ],
+  "files": {
+   "avif": [
+    {
+     "w": 640,
+     "f": "img/push-in-04-640.avif"
+    },
+    {
+     "w": 1280,
+     "f": "img/push-in-04-1280.avif"
+    },
+    {
+     "w": 1920,
+     "f": "img/push-in-04-1920.avif"
+    },
+    {
+     "w": 2560,
+     "f": "img/push-in-04-2560.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 640,
+     "f": "img/push-in-04-640.webp"
+    },
+    {
+     "w": 1280,
+     "f": "img/push-in-04-1280.webp"
+    },
+    {
+     "w": 1920,
+     "f": "img/push-in-04-1920.webp"
+    },
+    {
+     "w": 2560,
+     "f": "img/push-in-04-2560.webp"
+    }
+   ]
+  },
+  "w": 2560,
+  "h": 1440
+ },
+ "interior-lobby": {
+  "src": "../assets/generated/landing/interior-lobby.png",
+  "mtime": 1792354015747.8652,
+  "aspect": "16:9",
+  "ratio": 1.7777777777777777,
+  "widths": [
+   640,
+   1280,
+   1920
+  ],
+  "files": {
+   "avif": [
+    {
+     "w": 640,
+     "f": "img/interior-lobby-640.avif"
+    },
+    {
+     "w": 1280,
+     "f": "img/interior-lobby-1280.avif"
+    },
+    {
+     "w": 1920,
+     "f": "img/interior-lobby-1920.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 640,
+     "f": "img/interior-lobby-640.webp"
+    },
+    {
+     "w": 1280,
+     "f": "img/interior-lobby-1280.webp"
+    },
+    {
+     "w": 1920,
+     "f": "img/interior-lobby-1920.webp"
+    }
+   ]
+  },
+  "w": 1920,
+  "h": 1080
+ },
+ "interior-restaurant": {
+  "src": "../assets/generated/landing/interior-restaurant.png",
+  "mtime": 1792355239703.421,
+  "aspect": "16:9",
+  "ratio": 1.7777777777777777,
+  "widths": [
+   640,
+   1280,
+   1920
+  ],
+  "files": {
+   "avif": [
+    {
+     "w": 640,
+     "f": "img/interior-restaurant-640.avif"
+    },
+    {
+     "w": 1280,
+     "f": "img/interior-restaurant-1280.avif"
+    },
+    {
+     "w": 1920,
+     "f": "img/interior-restaurant-1920.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 640,
+     "f": "img/interior-restaurant-640.webp"
+    },
+    {
+     "w": 1280,
+     "f": "img/interior-restaurant-1280.webp"
+    },
+    {
+     "w": 1920,
+     "f": "img/interior-restaurant-1920.webp"
+    }
+   ]
+  },
+  "w": 1920,
+  "h": 1080
+ },
+ "interior-coffee": {
+  "src": "../assets/generated/landing/interior-coffee.png",
+  "mtime": 1792355225610.2434,
+  "aspect": "16:9",
+  "ratio": 1.7777777777777777,
+  "widths": [
+   640,
+   1280,
+   1920
+  ],
+  "files": {
+   "avif": [
+    {
+     "w": 640,
+     "f": "img/interior-coffee-640.avif"
+    },
+    {
+     "w": 1280,
+     "f": "img/interior-coffee-1280.avif"
+    },
+    {
+     "w": 1920,
+     "f": "img/interior-coffee-1920.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 640,
+     "f": "img/interior-coffee-640.webp"
+    },
+    {
+     "w": 1280,
+     "f": "img/interior-coffee-1280.webp"
+    },
+    {
+     "w": 1920,
+     "f": "img/interior-coffee-1920.webp"
+    }
+   ]
+  },
+  "w": 1920,
+  "h": 1080
+ },
+ "interior-gym": {
+  "src": "../assets/generated/landing/interior-gym.png",
+  "mtime": 1792355233283.0747,
+  "aspect": "16:9",
+  "ratio": 1.7777777777777777,
+  "widths": [
+   640,
+   1280,
+   1920
+  ],
+  "files": {
+   "avif": [
+    {
+     "w": 640,
+     "f": "img/interior-gym-640.avif"
+    },
+    {
+     "w": 1280,
+     "f": "img/interior-gym-1280.avif"
+    },
+    {
+     "w": 1920,
+     "f": "img/interior-gym-1920.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 640,
+     "f": "img/interior-gym-640.webp"
+    },
+    {
+     "w": 1280,
+     "f": "img/interior-gym-1280.webp"
+    },
+    {
+     "w": 1920,
+     "f": "img/interior-gym-1920.webp"
+    }
+   ]
+  },
+  "w": 1920,
+  "h": 1080
+ },
+ "interior-pool": {
+  "src": "../assets/generated/landing/interior-pool.png",
+  "mtime": 1792355224225.9084,
+  "aspect": "16:9",
+  "ratio": 1.7777777777777777,
+  "widths": [
+   640,
+   1280,
+   1920
+  ],
+  "files": {
+   "avif": [
+    {
+     "w": 640,
+     "f": "img/interior-pool-640.avif"
+    },
+    {
+     "w": 1280,
+     "f": "img/interior-pool-1280.avif"
+    },
+    {
+     "w": 1920,
+     "f": "img/interior-pool-1920.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 640,
+     "f": "img/interior-pool-640.webp"
+    },
+    {
+     "w": 1280,
+     "f": "img/interior-pool-1280.webp"
+    },
+    {
+     "w": 1920,
+     "f": "img/interior-pool-1920.webp"
+    }
+   ]
+  },
+  "w": 1920,
+  "h": 1080
+ },
+ "interior-suite": {
+  "src": "../assets/generated/landing/interior-suite.png",
+  "mtime": 1792355214054.4731,
+  "aspect": "16:9",
+  "ratio": 1.7777777777777777,
+  "widths": [
+   640,
+   1280,
+   1920
+  ],
+  "files": {
+   "avif": [
+    {
+     "w": 640,
+     "f": "img/interior-suite-640.avif"
+    },
+    {
+     "w": 1280,
+     "f": "img/interior-suite-1280.avif"
+    },
+    {
+     "w": 1920,
+     "f": "img/interior-suite-1920.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 640,
+     "f": "img/interior-suite-640.webp"
+    },
+    {
+     "w": 1280,
+     "f": "img/interior-suite-1280.webp"
+    },
+    {
+     "w": 1920,
+     "f": "img/interior-suite-1920.webp"
+    }
+   ]
+  },
+  "w": 1920,
+  "h": 1080
+ },
+ "interior-retail": {
+  "src": "../assets/generated/landing/interior-retail.png",
+  "mtime": 1792355224640.2002,
+  "aspect": "16:9",
+  "ratio": 1.7777777777777777,
+  "widths": [
+   640,
+   1280,
+   1920
+  ],
+  "files": {
+   "avif": [
+    {
+     "w": 640,
+     "f": "img/interior-retail-640.avif"
+    },
+    {
+     "w": 1280,
+     "f": "img/interior-retail-1280.avif"
+    },
+    {
+     "w": 1920,
+     "f": "img/interior-retail-1920.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 640,
+     "f": "img/interior-retail-640.webp"
+    },
+    {
+     "w": 1280,
+     "f": "img/interior-retail-1280.webp"
+    },
+    {
+     "w": 1920,
+     "f": "img/interior-retail-1920.webp"
+    }
+   ]
+  },
+  "w": 1920,
+  "h": 1080
+ },
+ "interior-conference": {
+  "src": "../assets/generated/landing/interior-conference.png",
+  "mtime": 1792355224908.6877,
+  "aspect": "16:9",
+  "ratio": 1.7777777777777777,
+  "widths": [
+   640,
+   1280,
+   1920
+  ],
+  "files": {
+   "avif": [
+    {
+     "w": 640,
+     "f": "img/interior-conference-640.avif"
+    },
+    {
+     "w": 1280,
+     "f": "img/interior-conference-1280.avif"
+    },
+    {
+     "w": 1920,
+     "f": "img/interior-conference-1920.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 640,
+     "f": "img/interior-conference-640.webp"
+    },
+    {
+     "w": 1280,
+     "f": "img/interior-conference-1280.webp"
+    },
+    {
+     "w": 1920,
+     "f": "img/interior-conference-1920.webp"
+    }
+   ]
+  },
+  "w": 1920,
+  "h": 1080
+ },
+ "pano-lakefront-day": {
+  "src": "../assets/generated/landing/pano-lakefront-day.png",
+  "mtime": 1792355347545.878,
+  "aspect": "32:9",
+  "ratio": 3.5555555555555554,
+  "widths": [
+   1280,
+   2560,
+   3840
+  ],
+  "files": {
+   "avif": [
+    {
+     "w": 1280,
+     "f": "img/pano-lakefront-day-1280.avif"
+    },
+    {
+     "w": 2560,
+     "f": "img/pano-lakefront-day-2560.avif"
+    },
+    {
+     "w": 3840,
+     "f": "img/pano-lakefront-day-3840.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 1280,
+     "f": "img/pano-lakefront-day-1280.webp"
+    },
+    {
+     "w": 2560,
+     "f": "img/pano-lakefront-day-2560.webp"
+    },
+    {
+     "w": 3840,
+     "f": "img/pano-lakefront-day-3840.webp"
+    }
+   ]
+  },
+  "w": 3840,
+  "h": 1080
+ },
+ "pano-lakefront-evening": {
+  "src": "../assets/generated/landing/pano-lakefront-evening.png",
+  "mtime": 1792355343430.2783,
+  "aspect": "32:9",
+  "ratio": 3.5555555555555554,
+  "widths": [
+   1280,
+   2560,
+   3840
+  ],
+  "files": {
+   "avif": [
+    {
+     "w": 1280,
+     "f": "img/pano-lakefront-evening-1280.avif"
+    },
+    {
+     "w": 2560,
+     "f": "img/pano-lakefront-evening-2560.avif"
+    },
+    {
+     "w": 3840,
+     "f": "img/pano-lakefront-evening-3840.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 1280,
+     "f": "img/pano-lakefront-evening-1280.webp"
+    },
+    {
+     "w": 2560,
+     "f": "img/pano-lakefront-evening-2560.webp"
+    },
+    {
+     "w": 3840,
+     "f": "img/pano-lakefront-evening-3840.webp"
+    }
+   ]
+  },
+  "w": 3840,
+  "h": 1080
+ },
+ "day-morning": {
+  "src": "../assets/generated/landing/day-morning.png",
+  "mtime": 1792355379709.7043,
+  "aspect": "16:9",
+  "ratio": 1.7777777777777777,
+  "widths": [
+   640,
+   1280,
+   1920
+  ],
+  "files": {
+   "avif": [
+    {
+     "w": 640,
+     "f": "img/day-morning-640.avif"
+    },
+    {
+     "w": 1280,
+     "f": "img/day-morning-1280.avif"
+    },
+    {
+     "w": 1920,
+     "f": "img/day-morning-1920.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 640,
+     "f": "img/day-morning-640.webp"
+    },
+    {
+     "w": 1280,
+     "f": "img/day-morning-1280.webp"
+    },
+    {
+     "w": 1920,
+     "f": "img/day-morning-1920.webp"
+    }
+   ]
+  },
+  "w": 1920,
+  "h": 1080
+ },
+ "day-afternoon": {
+  "src": "../assets/generated/landing/day-afternoon.png",
+  "mtime": 1792355362205.8176,
+  "aspect": "16:9",
+  "ratio": 1.7777777777777777,
+  "widths": [
+   640,
+   1280,
+   1920
+  ],
+  "files": {
+   "avif": [
+    {
+     "w": 640,
+     "f": "img/day-afternoon-640.avif"
+    },
+    {
+     "w": 1280,
+     "f": "img/day-afternoon-1280.avif"
+    },
+    {
+     "w": 1920,
+     "f": "img/day-afternoon-1920.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 640,
+     "f": "img/day-afternoon-640.webp"
+    },
+    {
+     "w": 1280,
+     "f": "img/day-afternoon-1280.webp"
+    },
+    {
+     "w": 1920,
+     "f": "img/day-afternoon-1920.webp"
+    }
+   ]
+  },
+  "w": 1920,
+  "h": 1080
+ },
+ "day-evening": {
+  "src": "../assets/generated/landing/day-evening.png",
+  "mtime": 1792355375861.2788,
+  "aspect": "16:9",
+  "ratio": 1.7777777777777777,
+  "widths": [
+   640,
+   1280,
+   1920
+  ],
+  "files": {
+   "avif": [
+    {
+     "w": 640,
+     "f": "img/day-evening-640.avif"
+    },
+    {
+     "w": 1280,
+     "f": "img/day-evening-1280.avif"
+    },
+    {
+     "w": 1920,
+     "f": "img/day-evening-1920.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 640,
+     "f": "img/day-evening-640.webp"
+    },
+    {
+     "w": 1280,
+     "f": "img/day-evening-1280.webp"
+    },
+    {
+     "w": 1920,
+     "f": "img/day-evening-1920.webp"
+    }
+   ]
+  },
+  "w": 1920,
+  "h": 1080
+ },
+ "aerial-site": {
+  "src": "../assets/generated/landing/aerial-site.png",
+  "mtime": 1792355373727.3005,
+  "aspect": "16:9",
+  "ratio": 1.7777777777777777,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ],
+  "files": {
+   "avif": [
+    {
+     "w": 640,
+     "f": "img/aerial-site-640.avif"
+    },
+    {
+     "w": 1280,
+     "f": "img/aerial-site-1280.avif"
+    },
+    {
+     "w": 1920,
+     "f": "img/aerial-site-1920.avif"
+    },
+    {
+     "w": 2560,
+     "f": "img/aerial-site-2560.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 640,
+     "f": "img/aerial-site-640.webp"
+    },
+    {
+     "w": 1280,
+     "f": "img/aerial-site-1280.webp"
+    },
+    {
+     "w": 1920,
+     "f": "img/aerial-site-1920.webp"
+    },
+    {
+     "w": 2560,
+     "f": "img/aerial-site-2560.webp"
+    }
+   ]
+  },
+  "w": 2560,
+  "h": 1440
+ },
+ "arrival-drive": {
+  "src": "../assets/generated/landing/arrival-drive.png",
+  "mtime": 1792355387800.9211,
+  "aspect": "4:3",
+  "ratio": 1.3333333333333333,
+  "widths": [
+   640,
+   1280
+  ],
+  "files": {
+   "avif": [
+    {
+     "w": 640,
+     "f": "img/arrival-drive-640.avif"
+    },
+    {
+     "w": 1280,
+     "f": "img/arrival-drive-1280.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 640,
+     "f": "img/arrival-drive-640.webp"
+    },
+    {
+     "w": 1280,
+     "f": "img/arrival-drive-1280.webp"
+    }
+   ]
+  },
+  "w": 1280,
+  "h": 960
+ },
+ "retail-front": {
+  "src": "../assets/generated/landing/retail-front.png",
+  "mtime": 1792355386819.9343,
+  "aspect": "4:3",
+  "ratio": 1.3333333333333333,
+  "widths": [
+   640,
+   1280
+  ],
+  "files": {
+   "avif": [
+    {
+     "w": 640,
+     "f": "img/retail-front-640.avif"
+    },
+    {
+     "w": 1280,
+     "f": "img/retail-front-1280.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 640,
+     "f": "img/retail-front-640.webp"
+    },
+    {
+     "w": 1280,
+     "f": "img/retail-front-1280.webp"
+    }
+   ]
+  },
+  "w": 1280,
+  "h": 960
+ },
+ "pool-deck": {
+  "src": "../assets/generated/landing/pool-deck.png",
+  "mtime": 1792354034176.7642,
+  "aspect": "4:3",
+  "ratio": 1.3333333333333333,
+  "widths": [
+   640,
+   1280
+  ],
+  "files": {
+   "avif": [
+    {
+     "w": 640,
+     "f": "img/pool-deck-640.avif"
+    },
+    {
+     "w": 1280,
+     "f": "img/pool-deck-1280.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 640,
+     "f": "img/pool-deck-640.webp"
+    },
+    {
+     "w": 1280,
+     "f": "img/pool-deck-1280.webp"
+    }
+   ]
+  },
+  "w": 1280,
+  "h": 960
+ },
+ "sky-garden": {
+  "src": "../assets/generated/landing/sky-garden.png",
+  "mtime": 1792355387948.3184,
+  "aspect": "4:3",
+  "ratio": 1.3333333333333333,
+  "widths": [
+   640,
+   1280
+  ],
+  "files": {
+   "avif": [
+    {
+     "w": 640,
+     "f": "img/sky-garden-640.avif"
+    },
+    {
+     "w": 1280,
+     "f": "img/sky-garden-1280.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 640,
+     "f": "img/sky-garden-640.webp"
+    },
+    {
+     "w": 1280,
+     "f": "img/sky-garden-1280.webp"
+    }
+   ]
+  },
+  "w": 1280,
+  "h": 960
+ },
+ "rooftop-planting": {
+  "src": "../assets/generated/landing/rooftop-planting.png",
+  "mtime": 1792355380796.2515,
+  "aspect": "4:3",
+  "ratio": 1.3333333333333333,
+  "widths": [
+   640,
+   1280
+  ],
+  "files": {
+   "avif": [
+    {
+     "w": 640,
+     "f": "img/rooftop-planting-640.avif"
+    },
+    {
+     "w": 1280,
+     "f": "img/rooftop-planting-1280.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 640,
+     "f": "img/rooftop-planting-640.webp"
+    },
+    {
+     "w": 1280,
+     "f": "img/rooftop-planting-1280.webp"
+    }
+   ]
+  },
+  "w": 1280,
+  "h": 960
+ },
+ "night-finale": {
+  "src": "../assets/generated/landing/night-finale.png",
+  "mtime": 1792355059044.4219,
+  "aspect": "16:9",
+  "ratio": 1.7777777777777777,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ],
+  "files": {
+   "avif": [
+    {
+     "w": 640,
+     "f": "img/night-finale-640.avif"
+    },
+    {
+     "w": 1280,
+     "f": "img/night-finale-1280.avif"
+    },
+    {
+     "w": 1920,
+     "f": "img/night-finale-1920.avif"
+    },
+    {
+     "w": 2560,
+     "f": "img/night-finale-2560.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 640,
+     "f": "img/night-finale-640.webp"
+    },
+    {
+     "w": 1280,
+     "f": "img/night-finale-1280.webp"
+    },
+    {
+     "w": 1920,
+     "f": "img/night-finale-1920.webp"
+    },
+    {
+     "w": 2560,
+     "f": "img/night-finale-2560.webp"
+    }
+   ]
+  },
+  "w": 2560,
+  "h": 1440
+ },
+ "pool-walkway": {
+  "src": "../assets/generated/landing/pool-walkway.png",
+  "mtime": 1792355385379.5037,
+  "aspect": "4:3",
+  "ratio": 1.3333333333333333,
+  "widths": [
+   640,
+   1280
+  ],
+  "files": {
+   "avif": [
+    {
+     "w": 640,
+     "f": "img/pool-walkway-640.avif"
+    },
+    {
+     "w": 1280,
+     "f": "img/pool-walkway-1280.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 640,
+     "f": "img/pool-walkway-640.webp"
+    },
+    {
+     "w": 1280,
+     "f": "img/pool-walkway-1280.webp"
+    }
+   ]
+  },
+  "w": 1280,
+  "h": 960
+ },
+ "construction-01": {
+  "src": "../assets/generated/landing/construction-01.png",
+  "mtime": 1792355470654.6602,
+  "aspect": "16:9",
+  "ratio": 1.7777777777777777,
+  "widths": [
+   640,
+   1280,
+   1920
+  ],
+  "files": {
+   "avif": [
+    {
+     "w": 640,
+     "f": "img/construction-01-640.avif"
+    },
+    {
+     "w": 1280,
+     "f": "img/construction-01-1280.avif"
+    },
+    {
+     "w": 1920,
+     "f": "img/construction-01-1920.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 640,
+     "f": "img/construction-01-640.webp"
+    },
+    {
+     "w": 1280,
+     "f": "img/construction-01-1280.webp"
+    },
+    {
+     "w": 1920,
+     "f": "img/construction-01-1920.webp"
+    }
+   ]
+  },
+  "w": 1920,
+  "h": 1080
+ },
+ "construction-02": {
+  "src": "../assets/generated/landing/construction-02.png",
+  "mtime": 1792355223018.6787,
+  "aspect": "16:9",
+  "ratio": 1.7777777777777777,
+  "widths": [
+   640,
+   1280,
+   1920
+  ],
+  "files": {
+   "avif": [
+    {
+     "w": 640,
+     "f": "img/construction-02-640.avif"
+    },
+    {
+     "w": 1280,
+     "f": "img/construction-02-1280.avif"
+    },
+    {
+     "w": 1920,
+     "f": "img/construction-02-1920.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 640,
+     "f": "img/construction-02-640.webp"
+    },
+    {
+     "w": 1280,
+     "f": "img/construction-02-1280.webp"
+    },
+    {
+     "w": 1920,
+     "f": "img/construction-02-1920.webp"
+    }
+   ]
+  },
+  "w": 1920,
+  "h": 1080
+ },
+ "construction-03": {
+  "src": "../assets/generated/landing/construction-03.png",
+  "mtime": 1792355217229.822,
+  "aspect": "16:9",
+  "ratio": 1.7777777777777777,
+  "widths": [
+   640,
+   1280,
+   1920
+  ],
+  "files": {
+   "avif": [
+    {
+     "w": 640,
+     "f": "img/construction-03-640.avif"
+    },
+    {
+     "w": 1280,
+     "f": "img/construction-03-1280.avif"
+    },
+    {
+     "w": 1920,
+     "f": "img/construction-03-1920.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 640,
+     "f": "img/construction-03-640.webp"
+    },
+    {
+     "w": 1280,
+     "f": "img/construction-03-1280.webp"
+    },
+    {
+     "w": 1920,
+     "f": "img/construction-03-1920.webp"
+    }
+   ]
+  },
+  "w": 1920,
+  "h": 1080
+ },
+ "morning-cha": {
+  "src": "../assets/generated/landing/morning-cha.png",
+  "mtime": 1792349734446.7625,
+  "aspect": "16:9",
+  "ratio": 1.7777777777777777,
+  "widths": [
+   640,
+   1280,
+   1920
+  ],
+  "files": {
+   "avif": [
+    {
+     "w": 640,
+     "f": "img/morning-cha-640.avif"
+    },
+    {
+     "w": 1280,
+     "f": "img/morning-cha-1280.avif"
+    },
+    {
+     "w": 1920,
+     "f": "img/morning-cha-1920.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 640,
+     "f": "img/morning-cha-640.webp"
+    },
+    {
+     "w": 1280,
+     "f": "img/morning-cha-1280.webp"
+    },
+    {
+     "w": 1920,
+     "f": "img/morning-cha-1920.webp"
+    }
+   ]
+  },
+  "w": 1920,
+  "h": 1080
+ },
+ "promenade-walk": {
+  "src": "../assets/generated/landing/promenade-walk.png",
+  "mtime": 1792349849817.2136,
+  "aspect": "16:9",
+  "ratio": 1.7777777777777777,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ],
+  "files": {
+   "avif": [
+    {
+     "w": 640,
+     "f": "img/promenade-walk-640.avif"
+    },
+    {
+     "w": 1280,
+     "f": "img/promenade-walk-1280.avif"
+    },
+    {
+     "w": 1920,
+     "f": "img/promenade-walk-1920.avif"
+    },
+    {
+     "w": 2560,
+     "f": "img/promenade-walk-2560.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 640,
+     "f": "img/promenade-walk-640.webp"
+    },
+    {
+     "w": 1280,
+     "f": "img/promenade-walk-1280.webp"
+    },
+    {
+     "w": 1920,
+     "f": "img/promenade-walk-1920.webp"
+    },
+    {
+     "w": 2560,
+     "f": "img/promenade-walk-2560.webp"
+    }
+   ]
+  },
+  "w": 2560,
+  "h": 1440
+ },
+ "evening-glow": {
+  "src": "../assets/generated/landing/evening-glow.png",
+  "mtime": 1792349943958.5444,
+  "aspect": "16:9",
+  "ratio": 1.7777777777777777,
+  "widths": [
+   640,
+   1280,
+   1920,
+   2560
+  ],
+  "files": {
+   "avif": [
+    {
+     "w": 640,
+     "f": "img/evening-glow-640.avif"
+    },
+    {
+     "w": 1280,
+     "f": "img/evening-glow-1280.avif"
+    },
+    {
+     "w": 1920,
+     "f": "img/evening-glow-1920.avif"
+    },
+    {
+     "w": 2560,
+     "f": "img/evening-glow-2560.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 640,
+     "f": "img/evening-glow-640.webp"
+    },
+    {
+     "w": 1280,
+     "f": "img/evening-glow-1280.webp"
+    },
+    {
+     "w": 1920,
+     "f": "img/evening-glow-1920.webp"
+    },
+    {
+     "w": 2560,
+     "f": "img/evening-glow-2560.webp"
+    }
+   ]
+  },
+  "w": 2560,
+  "h": 1440
+ },
+ "notebook-plan": {
+  "src": "../assets/generated/landing/notebook-plan.png",
+  "mtime": 1792350044051.639,
+  "aspect": "4:3",
+  "ratio": 1.3333333333333333,
+  "widths": [
+   640,
+   1280
+  ],
+  "files": {
+   "avif": [
+    {
+     "w": 640,
+     "f": "img/notebook-plan-640.avif"
+    },
+    {
+     "w": 1280,
+     "f": "img/notebook-plan-1280.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 640,
+     "f": "img/notebook-plan-640.webp"
+    },
+    {
+     "w": 1280,
+     "f": "img/notebook-plan-1280.webp"
+    }
+   ]
+  },
+  "w": 1280,
+  "h": 960
+ },
+ "nrb-call": {
+  "src": "../assets/generated/landing/nrb-call.png",
+  "mtime": 1792350149862.141,
+  "aspect": "4:3",
+  "ratio": 1.3333333333333333,
+  "widths": [
+   640,
+   1280
+  ],
+  "files": {
+   "avif": [
+    {
+     "w": 640,
+     "f": "img/nrb-call-640.avif"
+    },
+    {
+     "w": 1280,
+     "f": "img/nrb-call-1280.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 640,
+     "f": "img/nrb-call-640.webp"
+    },
+    {
+     "w": 1280,
+     "f": "img/nrb-call-1280.webp"
+    }
+   ]
+  },
+  "w": 1280,
+  "h": 960
+ },
+ "family-future": {
+  "src": "../assets/generated/landing/family-future.png",
+  "mtime": 1792350252232.9683,
+  "aspect": "4:3",
+  "ratio": 1.3333333333333333,
+  "widths": [
+   640,
+   1280
+  ],
+  "files": {
+   "avif": [
+    {
+     "w": 640,
+     "f": "img/family-future-640.avif"
+    },
+    {
+     "w": 1280,
+     "f": "img/family-future-1280.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 640,
+     "f": "img/family-future-640.webp"
+    },
+    {
+     "w": 1280,
+     "f": "img/family-future-1280.webp"
+    }
+   ]
+  },
+  "w": 1280,
+  "h": 960
+ },
+ "pool-dusk-detail": {
+  "src": "../assets/generated/landing/pool-dusk-detail.png",
+  "mtime": 1792350337704.8442,
+  "aspect": "16:9",
+  "ratio": 1.7777777777777777,
+  "widths": [
+   640,
+   1280,
+   1920
+  ],
+  "files": {
+   "avif": [
+    {
+     "w": 640,
+     "f": "img/pool-dusk-detail-640.avif"
+    },
+    {
+     "w": 1280,
+     "f": "img/pool-dusk-detail-1280.avif"
+    },
+    {
+     "w": 1920,
+     "f": "img/pool-dusk-detail-1920.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 640,
+     "f": "img/pool-dusk-detail-640.webp"
+    },
+    {
+     "w": 1280,
+     "f": "img/pool-dusk-detail-1280.webp"
+    },
+    {
+     "w": 1920,
+     "f": "img/pool-dusk-detail-1920.webp"
+    }
+   ]
+  },
+  "w": 1920,
+  "h": 1080
+ },
+ "gym-dawn-detail": {
+  "src": "../assets/generated/landing/gym-dawn-detail.png",
+  "mtime": 1792351325009.348,
+  "aspect": "4:3",
+  "ratio": 1.3333333333333333,
+  "widths": [
+   640,
+   1280
+  ],
+  "files": {
+   "avif": [
+    {
+     "w": 640,
+     "f": "img/gym-dawn-detail-640.avif"
+    },
+    {
+     "w": 1280,
+     "f": "img/gym-dawn-detail-1280.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 640,
+     "f": "img/gym-dawn-detail-640.webp"
+    },
+    {
+     "w": 1280,
+     "f": "img/gym-dawn-detail-1280.webp"
+    }
+   ]
+  },
+  "w": 1280,
+  "h": 960
+ },
+ "restaurant-table": {
+  "src": "../assets/generated/landing/restaurant-table.png",
+  "mtime": 1792351436533.01,
+  "aspect": "4:3",
+  "ratio": 1.3333333333333333,
+  "widths": [
+   640,
+   1280
+  ],
+  "files": {
+   "avif": [
+    {
+     "w": 640,
+     "f": "img/restaurant-table-640.avif"
+    },
+    {
+     "w": 1280,
+     "f": "img/restaurant-table-1280.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 640,
+     "f": "img/restaurant-table-640.webp"
+    },
+    {
+     "w": 1280,
+     "f": "img/restaurant-table-1280.webp"
+    }
+   ]
+  },
+  "w": 1280,
+  "h": 960
+ },
+ "paperwork-desk": {
+  "src": "../assets/generated/landing/paperwork-desk.png",
+  "mtime": 1792350636822.8362,
+  "aspect": "4:3",
+  "ratio": 1.3333333333333333,
+  "widths": [
+   640,
+   1280
+  ],
+  "files": {
+   "avif": [
+    {
+     "w": 640,
+     "f": "img/paperwork-desk-640.avif"
+    },
+    {
+     "w": 1280,
+     "f": "img/paperwork-desk-1280.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 640,
+     "f": "img/paperwork-desk-640.webp"
+    },
+    {
+     "w": 1280,
+     "f": "img/paperwork-desk-1280.webp"
+    }
+   ]
+  },
+  "w": 1280,
+  "h": 960
+ },
+ "community-tea": {
+  "src": "../assets/generated/landing/community-tea.png",
+  "mtime": 1792350754113.3123,
+  "aspect": "16:9",
+  "ratio": 1.7777777777777777,
+  "widths": [
+   640,
+   1280,
+   1920
+  ],
+  "files": {
+   "avif": [
+    {
+     "w": 640,
+     "f": "img/community-tea-640.avif"
+    },
+    {
+     "w": 1280,
+     "f": "img/community-tea-1280.avif"
+    },
+    {
+     "w": 1920,
+     "f": "img/community-tea-1920.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 640,
+     "f": "img/community-tea-640.webp"
+    },
+    {
+     "w": 1280,
+     "f": "img/community-tea-1280.webp"
+    },
+    {
+     "w": 1920,
+     "f": "img/community-tea-1920.webp"
+    }
+   ]
+  },
+  "w": 1920,
+  "h": 1080
+ },
+ "construction-dawn": {
+  "src": "../assets/generated/landing/construction-dawn.png",
+  "mtime": 1792350851597.934,
+  "aspect": "16:9",
+  "ratio": 1.7777777777777777,
+  "widths": [
+   640,
+   1280,
+   1920
+  ],
+  "files": {
+   "avif": [
+    {
+     "w": 640,
+     "f": "img/construction-dawn-640.avif"
+    },
+    {
+     "w": 1280,
+     "f": "img/construction-dawn-1280.avif"
+    },
+    {
+     "w": 1920,
+     "f": "img/construction-dawn-1920.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 640,
+     "f": "img/construction-dawn-640.webp"
+    },
+    {
+     "w": 1280,
+     "f": "img/construction-dawn-1280.webp"
+    },
+    {
+     "w": 1920,
+     "f": "img/construction-dawn-1920.webp"
+    }
+   ]
+  },
+  "w": 1920,
+  "h": 1080
+ },
+ "hands-phone-lake": {
+  "src": "../assets/generated/landing/hands-phone-lake.png",
+  "mtime": 1792350957491.7227,
+  "aspect": "4:3",
+  "ratio": 1.3333333333333333,
+  "widths": [
+   640,
+   1280
+  ],
+  "files": {
+   "avif": [
+    {
+     "w": 640,
+     "f": "img/hands-phone-lake-640.avif"
+    },
+    {
+     "w": 1280,
+     "f": "img/hands-phone-lake-1280.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 640,
+     "f": "img/hands-phone-lake-640.webp"
+    },
+    {
+     "w": 1280,
+     "f": "img/hands-phone-lake-1280.webp"
+    }
+   ]
+  },
+  "w": 1280,
+  "h": 960
+ },
+ "lantern-night": {
+  "src": "../assets/generated/landing/lantern-night.png",
+  "mtime": 1792351047704.7678,
+  "aspect": "9:16",
+  "ratio": 0.5625,
+  "widths": [
+   640,
+   1080
+  ],
+  "files": {
+   "avif": [
+    {
+     "w": 640,
+     "f": "img/lantern-night-640.avif"
+    },
+    {
+     "w": 1080,
+     "f": "img/lantern-night-1080.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 640,
+     "f": "img/lantern-night-640.webp"
+    },
+    {
+     "w": 1080,
+     "f": "img/lantern-night-1080.webp"
+    }
+   ]
+  },
+  "w": 1080,
+  "h": 1920
+ },
+ "construction-workers": {
+  "src": "../assets/generated/construction-workers.png",
+  "mtime": 1792348226436.5693,
+  "aspect": "16:9",
+  "ratio": 1.7777777777777777,
+  "widths": [
+   640,
+   1280,
+   1920
+  ],
+  "files": {
+   "avif": [
+    {
+     "w": 640,
+     "f": "img/construction-workers-640.avif"
+    },
+    {
+     "w": 1280,
+     "f": "img/construction-workers-1280.avif"
+    },
+    {
+     "w": 1920,
+     "f": "img/construction-workers-1920.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 640,
+     "f": "img/construction-workers-640.webp"
+    },
+    {
+     "w": 1280,
+     "f": "img/construction-workers-1280.webp"
+    },
+    {
+     "w": 1920,
+     "f": "img/construction-workers-1920.webp"
+    }
+   ]
+  },
+  "w": 1920,
+  "h": 1080
+ },
+ "topo-map": {
+  "src": "../assets/generated/topo-map.png",
+  "mtime": 1792348035925.7568,
+  "aspect": "16:9",
+  "ratio": 1.7777777777777777,
+  "widths": [
+   1280,
+   1920,
+   3840
+  ],
+  "files": {
+   "avif": [
+    {
+     "w": 1280,
+     "f": "img/topo-map-1280.avif"
+    },
+    {
+     "w": 1920,
+     "f": "img/topo-map-1920.avif"
+    },
+    {
+     "w": 3840,
+     "f": "img/topo-map-3840.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 1280,
+     "f": "img/topo-map-1280.webp"
+    },
+    {
+     "w": 1920,
+     "f": "img/topo-map-1920.webp"
+    },
+    {
+     "w": 3840,
+     "f": "img/topo-map-3840.webp"
+    }
+   ]
+  },
+  "w": 3840,
+  "h": 2160
+ },
+ "ai-orb-backdrop": {
+  "src": "../assets/generated/ai-orb-backdrop.png",
+  "mtime": 1792347991748.6987,
+  "aspect": "16:9",
+  "ratio": 1.7777777777777777,
+  "widths": [
+   1280,
+   1920
+  ],
+  "files": {
+   "avif": [
+    {
+     "w": 1280,
+     "f": "img/ai-orb-backdrop-1280.avif"
+    },
+    {
+     "w": 1920,
+     "f": "img/ai-orb-backdrop-1920.avif"
+    }
+   ],
+   "webp": [
+    {
+     "w": 1280,
+     "f": "img/ai-orb-backdrop-1280.webp"
+    },
+    {
+     "w": 1920,
+     "f": "img/ai-orb-backdrop-1920.webp"
+    }
+   ]
+  },
+  "w": 1920,
+  "h": 1080
+ }
+}

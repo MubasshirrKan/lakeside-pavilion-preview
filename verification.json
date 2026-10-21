@@ -1,0 +1,170 @@
+{
+  "checkedAt": "2026-10-18T14:42:10.308Z",
+  "checks": [
+    {
+      "name": "3D scene loaded",
+      "passed": true,
+      "detail": {
+        "view": "hero",
+        "atmosphere": "golden",
+        "clay": false,
+        "drawCalls": 226,
+        "triangles": 6927992,
+        "geometries": 138,
+        "canvas": [
+          1600,
+          1000
+        ],
+        "camera": [
+          155,
+          120,
+          245
+        ],
+        "target": [
+          0,
+          28,
+          2
+        ]
+      }
+    },
+    {
+      "name": "Camera preset: plaza",
+      "passed": true
+    },
+    {
+      "name": "Camera preset: shops",
+      "passed": true
+    },
+    {
+      "name": "Camera preset: front",
+      "passed": true
+    },
+    {
+      "name": "Camera preset: pool",
+      "passed": true
+    },
+    {
+      "name": "Camera preset: bridge",
+      "passed": true
+    },
+    {
+      "name": "Camera preset: plan",
+      "passed": true
+    },
+    {
+      "name": "Camera preset: rear",
+      "passed": true
+    },
+    {
+      "name": "Furnished interior: gym",
+      "passed": true
+    },
+    {
+      "name": "Furnished interior: restaurant",
+      "passed": true
+    },
+    {
+      "name": "Furnished interior: lobby",
+      "passed": true
+    },
+    {
+      "name": "Furnished interior: guestroom",
+      "passed": true
+    },
+    {
+      "name": "Floor lighting on/off",
+      "passed": true
+    },
+    {
+      "name": "Traffic moves between frames",
+      "passed": true
+    },
+    {
+      "name": "Traffic pause",
+      "passed": true
+    },
+    {
+      "name": "Mouse orbit changes camera",
+      "passed": true
+    },
+    {
+      "name": "Scroll wheel zoom",
+      "passed": true
+    },
+    {
+      "name": "Right-drag pan",
+      "passed": true
+    },
+    {
+      "name": "Architectural annotations",
+      "passed": true
+    },
+    {
+      "name": "Landscape toggle",
+      "passed": true
+    },
+    {
+      "name": "White study material mode",
+      "passed": true
+    },
+    {
+      "name": "Lighting: day",
+      "passed": true
+    },
+    {
+      "name": "Lighting: blue",
+      "passed": true
+    },
+    {
+      "name": "Lighting: golden",
+      "passed": true
+    },
+    {
+      "name": "Ultra render resolution",
+      "passed": true
+    },
+    {
+      "name": "4K PNG download",
+      "passed": true,
+      "detail": {
+        "width": 3840,
+        "height": 2160
+      }
+    },
+    {
+      "name": "GLB export validates",
+      "passed": true,
+      "detail": {
+        "bytes": 333450956,
+        "meshes": 115,
+        "materials": 67
+      }
+    },
+    {
+      "name": "Restricted scanned humans excluded from downloadable model",
+      "passed": true
+    },
+    {
+      "name": "Project notes modal and Escape",
+      "passed": true
+    },
+    {
+      "name": "Mobile layout without horizontal page overflow",
+      "passed": true
+    },
+    {
+      "name": "Landscape mobile layout",
+      "passed": true
+    },
+    {
+      "name": "Reduced-motion default",
+      "passed": true
+    },
+    {
+      "name": "No browser runtime or console errors",
+      "passed": true
+    }
+  ],
+  "passed": true,
+  "browserErrors": []
+}

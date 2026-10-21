@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="400" viewBox="0 0 640 400">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F8FAFC"/><stop offset="1" stop-color="#E2E8F0"/></linearGradient><pattern id="p" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M0 12h24M12 0v24" stroke="#CBD5E1" stroke-width="0.5" opacity="0.6"/></pattern></defs>
+<rect width="640" height="400" rx="20" fill="url(#g)"/><rect width="640" height="400" rx="20" fill="url(#p)"/>
+<rect x="0" y="0" width="640" height="84" rx="20" fill="#B91C1C"/><rect x="0" y="40" width="640" height="44" fill="#B91C1C"/>
+<text x="40" y="52" font-family="Manrope, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#ffffff">Pay order</text>
+<text x="40" y="112" font-family="DM Sans, Helvetica, Arial, sans-serif" font-size="14" fill="#64748B" letter-spacing="2">PAY ORDER · PAYEE: LAKESIDE PAVILION LTD</text>
+<text x="40" y="150" font-family="DM Sans, Helvetica, Arial, sans-serif" font-size="18" fill="#1F2937">PO No: 00456789 · Date: 14 Oct 2026</text><text x="40" y="184" font-family="DM Sans, Helvetica, Arial, sans-serif" font-size="18" fill="#1F2937">Amount: ৳ 5,00,000 (Taka five lakh only)</text><text x="40" y="218" font-family="DM Sans, Helvetica, Arial, sans-serif" font-size="18" fill="#1F2937">Issuing branch: Motijheel · Authorised signatory</text><rect x="440" y="28" width="160" height="34" rx="17" fill="#B91C1C" opacity="0.12"/><text x="520" y="51" text-anchor="middle" font-family="DM Sans, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#B91C1C">ORIGINAL</text>
+<text x="40" y="376" font-family="DM Sans, Helvetica, Arial, sans-serif" font-size="12" fill="#94A3B8">Placeholder document — sample data, not a real record</text>
+</svg>
