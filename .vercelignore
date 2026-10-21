@@ -9,7 +9,7 @@
 .npm-cache
 reference
 exports
-renders
+/renders
 presentation
 tasks
 site/motion

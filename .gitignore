@@ -20,7 +20,7 @@ dist/
 server/data/
 reference/
 exports/
-renders/
+/renders/
 presentation/
 tasks/
 site/motion/

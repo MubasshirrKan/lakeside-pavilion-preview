@@ -23,6 +23,10 @@ try {
   // Fail loudly if optimized landing exports are missing, rather than publishing empty image slots.
   const slots = JSON.parse(await readFile(join(root, 'site/src/generated/slots.json'), 'utf8'));
   const configured = JSON.parse(await readFile(join(root, 'site/image-slots.json'), 'utf8')).slots;
+  const registry = await readFile(join(root, 'app/src/portal/lib/images.ts'), 'utf8');
+  const publicRenders = registry.match(/const PUBLIC_RENDERS = new Set\(\[([\s\S]*?)\]\)/)?.[1];
+  if (!publicRenders) throw new Error('Portal public-image registry is missing');
+  for (const match of publicRenders.matchAll(/'([^']+)'/g)) await stat(join(root, 'app/public/renders', match[1]));
   for (const name of Object.keys(configured)) {
     if (!slots[name]) throw new Error(`Missing image slot: ${name}`);
     for (const format of ['avif', 'webp']) {
