@@ -1,6 +1,6 @@
 import { useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { Gift, Plus, RotateCcw, Scale, Send, Trash2 } from 'lucide-react';
+import { Gift, Plus, RotateCcw, Send, Trash2 } from 'lucide-react';
 import { PageHeader } from '@/components/layout/PageHeader';
 import { Badge, Button, Card, Checkbox, ConfirmModal, Input, NumberField, Tabs, Textarea } from '@/components/ui';
 import { useT } from '@/i18n/useT';
@@ -78,9 +78,9 @@ export default function AffiliateRulesPage() {
       <PageHeader
         title={t('admin.affiliateRules')}
         subtitle={t('adminA.rules.affSubtitle')}
-        breadcrumbs={[{ label: t('admin.rules'), to: '/admin/rules' }, { label: t('admin.affiliateRules') }]}
+        breadcrumbs={[{ label: t('admin.affiliate'), to: '/admin/affiliate' }, { label: t('admin.affiliateRules') }]}
         meta={<Badge tone="brand" size="sm">v{fmt.num(current.version)}</Badge>}
-        actions={<Link to="/admin/rules"><Button size="sm" variant="secondary" icon={<Scale />}>{t('admin.rules')}</Button></Link>}
+        actions={<Link to="/admin/affiliate"><Button size="sm" variant="secondary" icon={<Gift />}>{t('admin.affiliate')}</Button></Link>}
       />
       <RoleGate permission="rules.publish" className="mb-4">{null}</RoleGate>
 

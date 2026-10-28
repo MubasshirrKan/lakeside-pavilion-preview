@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { Building2, FileSignature, Home, Receipt, Wrench } from 'lucide-react';
+import { Building2, FileSignature, Home } from 'lucide-react';
 import { purchaseProgress } from '@/data';
 import { PageHeader } from '@/components/layout/PageHeader';
 import { Button } from '@/components/ui/Button';
@@ -11,6 +11,7 @@ import { SkeletonCard } from '@/components/ui/Skeleton';
 import { useT } from '@/i18n/useT';
 import { OwnerNav, PropertyNews, UnitCard } from '@/portal/features/owner/OwnerParts';
 import { useOwnerData } from '@/portal/features/owner/useOwner';
+import { NoticeBoard } from '@/portal/features/notices/NoticeBoard';
 import { useDataReady, useFmt, usePortalUser } from '@/portal/features/shared/usePortal';
 
 export default function OwnerPage() {
@@ -18,7 +19,7 @@ export default function OwnerPage() {
   const fmt = useFmt();
   const ready = useDataReady();
   const user = usePortalUser();
-  const { units, purchases, charges, news } = useOwnerData(user?.id);
+  const { units, purchases, news } = useOwnerData(user?.id);
 
   if (!ready || !user) {
     return (
@@ -36,14 +37,13 @@ export default function OwnerPage() {
 
   const first = units[0];
   const progress = first?.purchase ? purchaseProgress(first.purchase) : purchases[0] ? purchaseProgress(purchases[0]) : undefined;
-  const nextCharge = charges.filter((c) => c.status !== 'paid').sort((a, b) => a.dueAt.localeCompare(b.dueAt))[0];
-  const openReq = units.reduce((a, u) => a + u.unit.maintenanceRequests.filter((r) => r.status !== 'closed').length, 0);
 
   return (
     <>
       <PageHeader title={t('app.ownerPortal')} subtitle={t('portalC.owner.subtitle')}>
         <OwnerNav />
       </PageHeader>
+      <NoticeBoard limit={4} className="mb-4" />
       {units.length === 0 && purchases.length === 0 ? (
         <EmptyState
           icon={<Home />}
@@ -57,15 +57,13 @@ export default function OwnerPage() {
         />
       ) : (
         <div className="flex flex-col gap-4">
-          <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="grid gap-3 sm:grid-cols-2">
             <KpiTile label={t('nav.ownerUnits')} value={fmt.number(units.length)} icon={<Home />} hint={first ? t(`portalC.owner.handover.${first.unit.handoverStatus}`) : undefined} />
             <KpiTile
               label={t('portalC.owner.paperworkProgress')}
               value={progress ? <span className="inline-flex items-center gap-3"><ProgressRing value={progress.pct} size={44} strokeWidth={5} />{t('portalC.owner.stepsDone', { done: fmt.number(progress.done), total: fmt.number(progress.total) })}</span> : '—'}
               icon={<FileSignature />}
             />
-            <KpiTile label={t('portalC.owner.nextCharge')} value={nextCharge ? fmt.money(nextCharge.amount) : t('portalC.owner.noCharge')} hint={nextCharge ? t('portalC.owner.dueOn', { date: fmt.date(nextCharge.dueAt) }) : undefined} icon={<Receipt />} />
-            <KpiTile label={t('portalC.owner.openMaintenance')} value={fmt.number(openReq)} icon={<Wrench />} />
           </div>
           <div className="grid gap-4 lg:grid-cols-3">
             <div className="flex flex-col gap-3 lg:col-span-2">
@@ -98,8 +96,6 @@ export default function OwnerPage() {
               <Card tone="muted">
                 <h2 className="font-display text-base font-semibold">{t('portalC.owner.quickLinks')}</h2>
                 <ul className="mt-2 space-y-1 text-sm" role="list">
-                  <li><Link to="/owner/service-charges">{t('nav.serviceCharges')}</Link></li>
-                  <li><Link to="/owner/maintenance">{t('nav.maintenance')}</Link></li>
                   <li><Link to="/owner/documents">{t('nav.documents')}</Link></li>
                   <li><Link to="/reports">{t('nav.reports')}</Link></li>
                 </ul>

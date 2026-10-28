@@ -1,25 +1,22 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowRight, Building2, Download, FileSignature, Home, Newspaper, Receipt, Wrench } from 'lucide-react';
-import { owner, paperwork, PAYMENT_METHOD_INFO, purchaseProgress, type NewsItem, type PaymentMethod, type User } from '@/data';
+import { ArrowRight, Building2, Download, FileSignature, Home, Newspaper } from 'lucide-react';
+import { paperwork, purchaseProgress, type NewsItem, type User } from '@/data';
 import { Badge } from '@/components/ui/Badge';
 import { Button } from '@/components/ui/Button';
 import { Card } from '@/components/ui/Card';
 import { Checkbox } from '@/components/ui/Checkbox';
-import { FileUpload, type UploadedFile } from '@/components/ui/FileUpload';
 import { Input } from '@/components/ui/Input';
 import { Modal } from '@/components/ui/Modal';
 import { PillNav } from '@/components/ui/PillNav';
 import { ProgressRing } from '@/components/ui/ProgressRing';
-import { Select } from '@/components/ui/Select';
 import { Stepper, type StepperStep } from '@/components/ui/Stepper';
 import { useT } from '@/i18n/useT';
 import { resolveImage } from '@/portal/lib/images';
 import { downloadText, useFmt, useResult } from '../shared/usePortal';
-import type { ChargeRow, DocRow, UnitView } from './useOwner';
+import type { DocRow, UnitView } from './useOwner';
 
 export const HANDOVER_TONE = { pending: 'neutral', scheduled: 'info', done: 'success' } as const;
-export const CHARGE_TONE = { paid: 'success', due: 'info', overdue: 'danger', verifying: 'warn' } as const;
 
 export function OwnerNav() {
   const { t } = useT();
@@ -30,8 +27,6 @@ export function OwnerNav() {
       className="mb-4"
       items={[
         { value: 'units', label: t('nav.ownerUnits'), icon: <Home className="size-3.5" />, to: '/owner', end: true },
-        { value: 'charges', label: t('nav.serviceCharges'), icon: <Receipt className="size-3.5" />, to: '/owner/service-charges' },
-        { value: 'maintenance', label: t('nav.maintenance'), icon: <Wrench className="size-3.5" />, to: '/owner/maintenance' },
         { value: 'documents', label: t('nav.documents'), icon: <FileSignature className="size-3.5" />, to: '/owner/documents' },
       ]}
     />
@@ -43,8 +38,6 @@ export function UnitCard({ view }: { view: UnitView }) {
   const fmt = useFmt();
   const { unit, purchase, property } = view;
   const progress = purchase ? purchaseProgress(purchase) : undefined;
-  const openReq = unit.maintenanceRequests.filter((r) => r.status !== 'closed').length;
-  const nextCharge = view.charges.filter((c) => c.status !== 'paid').sort((a, b) => a.dueAt.localeCompare(b.dueAt))[0];
   const img = resolveImage(property?.images[0], property?.name ?? unit.unitLabel);
   return (
     <Card as="article" padding="none" className="overflow-hidden">
@@ -73,14 +66,6 @@ export function UnitCard({ view }: { view: UnitView }) {
                 </div>
               </div>
             )}
-            <div className="leading-tight">
-              <p className="text-xs text-text-3">{t('portalC.owner.nextCharge')}</p>
-              <p className="font-medium">{nextCharge ? `${fmt.money(nextCharge.amount)} · ${fmt.date(nextCharge.dueAt, 'short')}` : t('portalC.owner.noCharge')}</p>
-            </div>
-            <div className="leading-tight">
-              <p className="text-xs text-text-3">{t('nav.maintenance')}</p>
-              <p className="font-medium">{t('portalC.owner.openCount', { n: fmt.number(openReq) })}</p>
-            </div>
           </div>
           <Link to={`/owner/units/${unit.id}`} className="inline-flex items-center gap-1 self-start text-sm font-medium">
             {t('portalC.owner.viewUnit')}
@@ -137,52 +122,6 @@ export function PropertyNews({ items }: { items: NewsItem[] }) {
         </ul>
       )}
     </Card>
-  );
-}
-
-// ---------- pay a service charge ----------
-
-const METHODS = Object.keys(PAYMENT_METHOD_INFO) as PaymentMethod[];
-
-export function PayChargeModal({ charge, user, onClose }: { charge: ChargeRow | null; user: User; onClose: () => void }) {
-  const { t, lang } = useT();
-  const fmt = useFmt();
-  const run = useResult();
-  const [method, setMethod] = useState<PaymentMethod>('bkash');
-  const [reference, setReference] = useState('');
-  const [slip, setSlip] = useState<UploadedFile[]>([]);
-  const [busy, setBusy] = useState(false);
-  const info = PAYMENT_METHOD_INFO[method];
-  const submit = (e: React.FormEvent) => {
-    e.preventDefault();
-    if (!charge) return;
-    setBusy(true);
-    const res = owner.payServiceCharge(user.id, charge.unit.id, charge.id, { method, reference: reference.trim() || undefined, slipDataUrl: slip[0]?.dataUrl });
-    setBusy(false);
-    if (run(res, t('portalC.owner.paySubmitted'))) {
-      setReference('');
-      setSlip([]);
-      onClose();
-    }
-  };
-  return (
-    <Modal open={!!charge} onClose={onClose} title={t('portalC.owner.payTitle')} description={charge ? `${charge.unit.unitLabel} · ${charge.period} · ${fmt.money(charge.amount)}` : undefined} size="md">
-      <form onSubmit={submit} className="flex flex-col gap-4 pb-2">
-        <Select<PaymentMethod> label={t('payments.method')} value={method} onChange={setMethod} options={METHODS.map((m) => ({ value: m, label: lang === 'bn' ? PAYMENT_METHOD_INFO[m].labelBn : PAYMENT_METHOD_INFO[m].label }))} />
-        <p className="rounded-md bg-surface-2 p-3 text-xs text-text-2">{info.hint}</p>
-        {info.needs !== 'slip' && <Input label={t('payments.reference')} value={reference} onChange={(e) => setReference(e.target.value)} required={info.needs === 'reference'} className="font-mono" />}
-        {info.needs !== 'reference' && <FileUpload compact accept="image/*,.pdf" maxSize={450 * 1024} value={slip} onChange={setSlip} label={t('payments.slip')} capture="environment" />}
-        <p className="text-xs text-text-3">{t('payments.awaitingHint')}</p>
-        <div className="flex justify-end gap-2">
-          <Button type="button" variant="ghost" onClick={onClose}>
-            {t('common.cancel')}
-          </Button>
-          <Button type="submit" loading={busy}>
-            {t('payments.payNow')}
-          </Button>
-        </div>
-      </form>
-    </Modal>
   );
 }
 

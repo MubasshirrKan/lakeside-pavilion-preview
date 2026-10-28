@@ -1,7 +1,6 @@
 // Navigation tables for the portal and admin shells. Labels are i18n keys.
 import type { LucideIcon } from 'lucide-react';
 import {
-  Activity,
   BadgeCheck,
   BarChart3,
   Bell,
@@ -20,12 +19,9 @@ import {
   Home,
   KeyRound,
   LayoutDashboard,
-  LineChart,
   Megaphone,
   MessageSquare,
   Newspaper,
-  Receipt,
-  Scale,
   Settings,
   ShieldCheck,
   ShoppingCart,
@@ -36,7 +32,6 @@ import {
   Users,
   Vote,
   Wallet,
-  Wrench,
 } from 'lucide-react';
 import type { AdminRole, UserRole } from '@/data/types';
 import type { TKey } from '@/i18n/useT';
@@ -67,7 +62,6 @@ export const portalNav: NavGroup[] = [
     items: [
       { to: '/', labelKey: 'nav.dashboard', icon: LayoutDashboard, end: true, mobile: true },
       { to: '/market', labelKey: 'nav.market', icon: Store, mobile: true },
-      { to: '/trade', labelKey: 'nav.trade', icon: LineChart, mobile: true },
       { to: '/holdings', labelKey: 'nav.holdings', icon: Wallet, mobile: true },
     ],
   },
@@ -86,8 +80,6 @@ export const portalNav: NavGroup[] = [
     labelKey: 'nav.owner',
     items: [
       { to: '/owner', labelKey: 'nav.ownerUnits', icon: Home, end: true, roles: ['owner'] },
-      { to: '/owner/service-charges', labelKey: 'nav.serviceCharges', icon: Receipt, roles: ['owner'] },
-      { to: '/owner/maintenance', labelKey: 'nav.maintenance', icon: Wrench, roles: ['owner'] },
       { to: '/owner/documents', labelKey: 'nav.documents', icon: FileText, roles: ['owner'] },
     ],
   },
@@ -129,8 +121,6 @@ export const adminNav: NavGroup[] = [
       { to: '/admin/payments', labelKey: 'admin.payments', icon: BadgeCheck, visibleFor: ['super_admin', 'finance'], countKey: 'payments' },
       { to: '/admin/pricing', labelKey: 'admin.pricing', icon: Coins, visibleFor: ['super_admin', 'finance'] },
       { to: '/admin/inventory', labelKey: 'admin.inventory', icon: Boxes, visibleFor: ['super_admin', 'finance', 'property_manager'] },
-      { to: '/admin/trades', labelKey: 'admin.trades', icon: Activity, visibleFor: ['super_admin', 'finance'], countKey: 'trades' },
-      { to: '/admin/rules', labelKey: 'admin.rules', icon: Scale, visibleFor: ['super_admin', 'finance', 'compliance'] },
     ],
   },
   {

@@ -61,8 +61,8 @@ export default function CartPage() {
           title={t('portalB.cart.empty')}
           description={t('portalB.cart.emptyHint')}
           action={
-            <Link to="/trade">
-              <Button iconRight={<ArrowRight />}>{t('nav.trade')}</Button>
+            <Link to="/market">
+              <Button iconRight={<ArrowRight />}>{t('nav.market')}</Button>
             </Link>
           }
         />

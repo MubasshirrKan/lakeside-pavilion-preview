@@ -8,6 +8,7 @@ import { cn } from '@/lib/cn';
 import { pricing, selectPriceChange, selectPriceSeries, selectProperties, usePlatform, useReady, type Property } from '@/data';
 import { AuditTrail, InfoBanner, NoteModal, PageLoading, RoleGate, StatusChip, personName, propertyLabel, useAudit, useFmt, useMediaQuery, useRunAction, useStaff } from '@/admin/features/shared';
 import { PriceModal, SharesModal, ValuationModal } from '@/admin/features/pricing/modals';
+import { PaymentConfirmationsPanel } from '@/admin/features/pricing/PaymentConfirmations';
 
 type Range = '30' | '90' | 'all';
 
@@ -172,6 +173,8 @@ export default function PricingPage() {
               )}
             </Card>
           </div>
+
+          <PaymentConfirmationsPanel property={property} />
 
           <AuditTrail targetType="property" targetId={property.id} initial={6} compact title={t('adminA.pricing.auditTitle')} />
         </div>

@@ -33,6 +33,7 @@ export const EMPTY_STATE: PlatformState = {
   lots: {},
   orders: {},
   payments: {},
+  paymentConfirmations: {},
   trades: [],
   purchases: {},
   units: {},
@@ -143,7 +144,7 @@ export class TxError extends Error {
 // ---------- transactions ----------
 
 export type RecordKeys =
-  | 'users' | 'properties' | 'lots' | 'orders' | 'payments' | 'purchases' | 'units' | 'ownedUnits' | 'referrals' | 'payouts'
+  | 'users' | 'properties' | 'lots' | 'orders' | 'payments' | 'paymentConfirmations' | 'purchases' | 'units' | 'ownedUnits' | 'referrals' | 'payouts'
   | 'posts' | 'notices' | 'polls' | 'elections' | 'leads' | 'templates' | 'reports' | 'tickets' | 'staff';
 
 export type ArrayKeys = 'trades' | 'news' | 'notifications' | 'audit' | 'shareRules' | 'affiliateRules';

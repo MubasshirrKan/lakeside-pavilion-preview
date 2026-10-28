@@ -111,18 +111,3 @@ export function initPlatformLinks() {
   // the register hand-off re-reads attribution at click time so a utm captured on this visit is always attached
   document.querySelectorAll('[data-platform="register"]').forEach(a => a.addEventListener('click', () => { a.href = withDemoRole(decorateUrl(platformUrl(PLATFORM_PATHS.register)), 'register'); }));
 }
-
-// --- Sample live feed (flagged sample data) ---
-export function initFeed() {
-  const feed = document.getElementById('feed'); if (!feed) return;
-  const samples = [['04', 'R. C. bought shares · Dhanmondi'], ['09', 'A. K. bought shares · Toronto'], ['06', 'S. H. sold back · Mirpur'], ['12', 'T. A. bought shares · Chattogram'], ['01', 'N. R. bought shares · Dubai']];
-  let i = 0;
-  setInterval(() => {
-    if (document.hidden) return;
-    const [av, text] = samples[i++ % samples.length];
-    const li = document.createElement('li'); li.className = 'is-new';
-    li.innerHTML = `<span class="avatar"><picture><source type="image/avif" srcset="/img/avatar-${av}-256.avif"><img src="/img/avatar-${av}-256.webp" width="28" height="28" alt="" loading="lazy"></picture></span><span></span>`;
-    li.lastElementChild.textContent = text;
-    feed.prepend(li); while (feed.children.length > 3) feed.lastElementChild.remove();
-  }, 6000);
-}

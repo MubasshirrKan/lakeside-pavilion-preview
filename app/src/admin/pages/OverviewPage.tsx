@@ -1,6 +1,6 @@
 import { useMemo } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
-import { Activity, AlertTriangle, ArrowRight, BadgeCheck, Boxes, Coins, Landmark, Scale, ShoppingCart, TrendingDown, TrendingUp, UserCheck, UserPlus, Users, Wallet } from 'lucide-react';
+import { Activity, AlertTriangle, ArrowRight, BadgeCheck, Boxes, Coins, Landmark, ShieldCheck, ShoppingCart, TrendingDown, TrendingUp, UserCheck, UserPlus, Users, Wallet } from 'lucide-react';
 import { PageHeader } from '@/components/layout/PageHeader';
 import { Badge, Button, Card, EmptyState, KpiTile } from '@/components/ui';
 import { useT } from '@/i18n/useT';
@@ -10,7 +10,7 @@ import { PageLoading, personName, propertyLabel, useFmt, useStaff } from '@/admi
 import { AumChart } from '@/admin/features/overview/AumChart';
 import { useActivityFeed, type FeedItem } from '@/admin/features/overview/useActivityFeed';
 
-type QueueKey = 'registrations' | 'kyc' | 'payments' | 'sellbacks' | 'inventory' | 'rules';
+type QueueKey = 'registrations' | 'kyc' | 'payments' | 'inventory';
 
 interface QueueDef {
   key: QueueKey;
@@ -23,12 +23,12 @@ interface QueueDef {
 }
 
 const ROLE_ORDER: Record<AdminRole, QueueKey[]> = {
-  super_admin: ['payments', 'kyc', 'registrations', 'sellbacks', 'inventory', 'rules'],
-  compliance: ['kyc', 'registrations', 'payments', 'sellbacks', 'inventory', 'rules'],
-  finance: ['payments', 'sellbacks', 'inventory', 'rules', 'kyc', 'registrations'],
-  property_manager: ['inventory', 'payments', 'kyc', 'registrations', 'sellbacks', 'rules'],
-  community_moderator: ['registrations', 'kyc', 'payments', 'sellbacks', 'inventory', 'rules'],
-  support: ['registrations', 'kyc', 'payments', 'sellbacks', 'inventory', 'rules'],
+  super_admin: ['payments', 'kyc', 'registrations', 'inventory'],
+  compliance: ['kyc', 'registrations', 'payments', 'inventory'],
+  finance: ['payments', 'inventory', 'kyc', 'registrations'],
+  property_manager: ['inventory', 'payments', 'kyc', 'registrations'],
+  community_moderator: ['registrations', 'kyc', 'payments', 'inventory'],
+  support: ['registrations', 'kyc', 'payments', 'inventory'],
 };
 
 const SEVERITY_TONE: Record<AdminAlert['severity'], 'info' | 'warn' | 'danger'> = { info: 'info', warning: 'warn', critical: 'danger' };
@@ -50,9 +50,7 @@ export default function OverviewPage() {
       payments: { key: 'payments', href: '/admin/payments', icon: <BadgeCheck />, permission: 'payments.verify', count: kpis.pendingPayments, hint: sla ? t('adminA.overview.slaBreaches', { count: fmt.num(sla) }) : fmt.money(kpis.pendingPaymentsAmount, { short: true }), tone: sla ? 'danger' : 'brand' },
       kyc: { key: 'kyc', href: '/admin/kyc', icon: <UserCheck />, permission: 'kyc.review', count: kpis.pendingKyc, hint: t('adminA.overview.kycHint'), tone: kpis.pendingKyc > 40 ? 'warn' : 'brand' },
       registrations: { key: 'registrations', href: '/admin/registrations', icon: <UserPlus />, permission: 'registrations.review', count: kpis.pendingRegistrations, hint: t('adminA.overview.regHint'), tone: 'brand' },
-      sellbacks: { key: 'sellbacks', href: '/admin/trades', icon: <Activity />, permission: 'trades.approve', count: kpis.pendingSellBacks, hint: t('adminA.overview.sellbackHint'), tone: 'brand' },
       inventory: { key: 'inventory', href: '/admin/inventory', icon: <Boxes />, permission: 'inventory.manage', count: frozen, hint: t('adminA.overview.inventoryHint', { pct: fmt.pct(kpis.sharesAvailablePct, 1) }), tone: frozen ? 'warn' : 'neutral' },
-      rules: { key: 'rules', href: '/admin/rules', icon: <Scale />, permission: 'rules.publish', count: s.shareRules.length, hint: t('adminA.overview.rulesHint', { version: fmt.num(s.shareRules[s.shareRules.length - 1]?.version ?? 1) }), tone: 'neutral' },
     };
     const order = ROLE_ORDER[role ?? 'super_admin'];
     return order.map((k) => defs[k]).filter((d) => can(d.permission));
@@ -67,8 +65,6 @@ export default function OverviewPage() {
     { key: 'kyc', href: '/admin/kyc', label: t('adminA.overview.qaKyc'), icon: <UserCheck />, permission: 'kyc.review' },
     { key: 'reg', href: '/admin/registrations', label: t('adminA.overview.qaRegistrations'), icon: <UserPlus />, permission: 'registrations.review' },
     { key: 'price', href: '/admin/pricing', label: t('adminA.overview.qaPricing'), icon: <Coins />, permission: 'pricing.manage' },
-    { key: 'trades', href: '/admin/trades', label: t('adminA.overview.qaTrades'), icon: <Activity />, permission: 'trades.approve' },
-    { key: 'rules', href: '/admin/rules', label: t('adminA.overview.qaRules'), icon: <Scale />, permission: 'rules.publish' },
   ] as { key: string; href: string; label: string; icon: React.ReactNode; permission: Permission }[]).filter((a) => can(a.permission));
 
   return (
@@ -100,7 +96,7 @@ export default function OverviewPage() {
         <KpiTile label={t('adminA.overview.pendingPayments')} value={fmt.num(kpis.pendingPayments)} hint={fmt.money(kpis.pendingPaymentsAmount, { short: true })} icon={<BadgeCheck />} onClick={can('payments.verify') ? () => navigate('/admin/payments') : undefined} />
         <KpiTile label={t('adminA.overview.todayBuys')} value={fmt.money(kpis.todayBuys.amount, { short: true })} hint={t('adminA.overview.ordersShares', { orders: fmt.num(kpis.todayBuys.count), shares: fmt.num(kpis.todayBuys.shares) })} icon={<TrendingUp />} />
         <KpiTile label={t('adminA.overview.todaySells')} value={fmt.money(kpis.todaySells.amount, { short: true })} hint={t('adminA.overview.ordersShares', { orders: fmt.num(kpis.todaySells.count), shares: fmt.num(kpis.todaySells.shares) })} icon={<TrendingDown />} />
-        <KpiTile label={t('adminA.overview.pendingSellBacks')} value={fmt.num(kpis.pendingSellBacks)} hint={t('adminA.overview.sellbackHint')} icon={<Activity />} />
+        <KpiTile label={t('payConfirm.kpiAwaiting')} value={fmt.num(Object.values(s.paymentConfirmations ?? {}).filter((c) => c.status === 'pending_super_admin').length)} hint={t('payConfirm.kpiHint')} icon={<ShieldCheck />} onClick={can('pricing.manage') ? () => navigate('/admin/pricing') : undefined} />
         <KpiTile label={t('adminA.overview.sharesAvailable')} value={fmt.pct(kpis.sharesAvailablePct, 1)} hint={t('adminA.overview.ofIssued')} icon={<Wallet />} />
       </section>
 

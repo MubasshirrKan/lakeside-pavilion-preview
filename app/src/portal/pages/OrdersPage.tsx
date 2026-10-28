@@ -102,8 +102,8 @@ export default function OrdersPage() {
         emptyTitle={t('portalB.orders.empty')}
         emptyDescription={t('portalB.orders.emptyHint')}
         emptyAction={
-          <Link to="/trade">
-            <Button size="sm">{t('nav.trade')}</Button>
+          <Link to="/market">
+            <Button size="sm">{t('nav.market')}</Button>
           </Link>
         }
         caption={t('nav.orders')}

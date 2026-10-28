@@ -36,6 +36,7 @@ export * as orders from './actions/orders.ts';
 export * as payments from './actions/payments.ts';
 export * as trading from './actions/trading.ts';
 export * as pricing from './actions/pricing.ts';
+export * as paymentConfirmations from './actions/paymentConfirmations.ts';
 export * as rulesAdmin from './actions/rulesAdmin.ts';
 export * as properties from './actions/properties.ts';
 export * as paperwork from './actions/paperwork.ts';

@@ -290,6 +290,45 @@ export interface Payment {
   note?: string;
 }
 
+// ---------- Two-stage payment confirmation (Share pricing) ----------
+/** Accounts & Finance submit; only a Super Admin verification confirms the payment. */
+export type PaymentConfirmationStatus = 'pending_super_admin' | 'verified' | 'not_verified';
+
+export interface PaymentAttachment {
+  name: string;
+  dataUrl?: string;
+  size?: number;
+}
+
+export interface PaymentConfirmationChecks {
+  amount: boolean;
+  statement: boolean;
+  transactionId: boolean;
+  receipt: boolean;
+}
+
+export interface PaymentConfirmation {
+  id: ID;
+  propertyId: ID;
+  payerName: string;
+  amount: Money;
+  transactionId: string;
+  bankName: string;
+  receiptNo: string;
+  receiptDate: ISODate;
+  statement: PaymentAttachment;
+  receipt?: PaymentAttachment;
+  financeNote?: string;
+  status: PaymentConfirmationStatus;
+  submittedBy: ID;
+  submittedAt: ISODate;
+  reviewedBy?: ID;
+  reviewedAt?: ISODate;
+  reviewNote?: string;
+  checks?: PaymentConfirmationChecks;
+  history: { at: ISODate; actorId: ID; action: 'submitted' | 'resubmitted' | 'verified' | 'not_verified'; note?: string }[];
+}
+
 export interface Trade {
   // public feed item (anonymised)
   id: ID;
@@ -416,6 +455,8 @@ export interface Notice {
   bodyBn?: string;
   source: 'maintenance' | 'property_management' | 'admin';
   propertyId?: ID;
+  /** Memo number printed on the letterhead (notice board PDF). */
+  refNo?: string;
   pinned: boolean;
   publishedAt: ISODate;
   scheduledFor?: ISODate;
@@ -640,6 +681,8 @@ export interface PlatformState {
   lots: Record<ID, Lot>;
   orders: Record<ID, Order>;
   payments: Record<ID, Payment>;
+  /** Optional so older snapshots still type-check. */
+  paymentConfirmations?: Record<ID, PaymentConfirmation>;
   trades: Trade[]; // newest first, capped
   purchases: Record<ID, PermanentPurchase>;
   /** Unit inventory per property. Optional so older snapshots still type-check; selectUnits() derives a fallback. */

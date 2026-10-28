@@ -62,6 +62,7 @@ import type {
   Money,
   NewsItem,
   Notice,
+  PaymentConfirmation,
   NotificationLog,
   Order,
   OwnedUnit,
@@ -84,7 +85,7 @@ import type {
   User,
 } from './types.ts';
 
-export const SCHEMA_VERSION = 4;
+export const SCHEMA_VERSION = 5;
 export const DEFAULT_SEED = 20261019;
 
 /** Well-known ids for demos, dev user switching and docs. */
@@ -924,11 +925,14 @@ function buildCommunity(ctx: Ctx, plans: UserPlan[]): void {
 
   const noticeSpecs: Omit<Notice, 'id'>[] = [
     { title: 'Scheduled night concreting, Tower A levels 10-11', titleBn: 'টাওয়ার এ লেভেল ১০-১১ এ নির্ধারিত রাতের ঢালাই', body: 'Concreting continues 22:00-05:00 on three nights this week. Noise barriers are in place on the lake side.', bodyBn: 'এই সপ্তাহে তিন রাত ২২:০০-০৫:০০ পর্যন্ত ঢালাই চলবে। লেকের দিকে শব্দরোধী ব্যারিয়ার বসানো আছে।', source: 'maintenance', propertyId: 'p-suites-a', pinned: true, publishedAt: ctx.ago(2) },
-    { title: 'Buy-back window: 1-15 November', titleBn: 'বাই-ব্যাক উইন্ডো: ১-১৫ নভেম্বর', body: 'Sell-back requests placed between 1 and 15 November are settled in the window batch within 5 working days of the window closing.', bodyBn: '১ থেকে ১৫ নভেম্বরের মধ্যে দেওয়া সেল-ব্যাক অনুরোধ উইন্ডো বন্ধের ৫ কর্মদিবসের মধ্যে ব্যাচে নিষ্পত্তি হয়।', source: 'property_management', pinned: true, publishedAt: ctx.ago(5) },
+    { title: 'বার্ষিক শেয়ারহোল্ডার সভা আহ্বান সংক্রান্ত বিজ্ঞপ্তি', body: 'লেকসাইড প্যাভিলিয়ন লিমিটেডের সম্মানিত শেয়ারহোল্ডারদের অবগতির জন্য জানানো যাচ্ছে যে, কোম্পানির বার্ষিক শেয়ারহোল্ডার সভা আগামী মাসের দ্বিতীয় শনিবার সকাল ১০:৩০ টায় পূর্বাচল সেলস লাউঞ্জে অনুষ্ঠিত হবে।\n\nসভায় প্রকল্পের অগ্রগতি, আর্থিক বিবরণী এবং আগামী বছরের কর্মপরিকল্পনা উপস্থাপন করা হবে। উপস্থিতি নিশ্চিত করতে পোর্টালের সাপোর্ট অংশ থেকে নিবন্ধন করার অনুরোধ করা হলো।\n\nসভায় অংশগ্রহণের সময় জাতীয় পরিচয়পত্র অথবা পাসপোর্ট সঙ্গে আনতে হবে।', source: 'admin', refNo: 'LP/MGT/2026/041', pinned: true, publishedAt: ctx.ago(1) },
+    { title: 'শুধুমাত্র কোম্পানির দাপ্তরিক ব্যাংক হিসাবে অর্থ প্রদান প্রসঙ্গে', body: 'সম্প্রতি কিছু অসাধু চক্র কোম্পানির নাম ব্যবহার করে ব্যক্তিগত মোবাইল নম্বর ও ব্যাংক হিসাবে অর্থ গ্রহণের চেষ্টা করছে বলে আমরা জানতে পেরেছি।\n\nশেয়ার ক্রয় বা যেকোনো লেনদেনের অর্থ শুধুমাত্র পোর্টালে প্রদর্শিত লেকসাইড প্যাভিলিয়ন লিমিটেডের দাপ্তরিক ব্যাংক হিসাব ও মার্চেন্ট নম্বরে প্রদান করুন। অর্থ প্রদানের পর লেনদেন আইডি ও রসিদ পোর্টালে জমা দিন।\n\nকোনো কর্মকর্তা ব্যক্তিগত হিসাবে অর্থ চাইলে তাৎক্ষণিকভাবে ব্যবস্থাপনা কার্যালয়কে অবহিত করুন।', source: 'admin', refNo: 'LP/MGT/2026/038', pinned: true, publishedAt: ctx.ago(4) },
+    { title: 'ত্রৈমাসিক প্রকল্প অগ্রগতি প্রতিবেদন প্রকাশ', body: 'চলতি ত্রৈমাসিকের প্রকল্প অগ্রগতি প্রতিবেদন প্রকাশিত হয়েছে। প্রতিবেদনে নির্মাণকাজের হালনাগাদ চিত্র, ব্যয়ের সারসংক্ষেপ এবং পরবর্তী ধাপের সময়সূচি অন্তর্ভুক্ত রয়েছে।\n\nপ্রতিবেদনটি পোর্টালের রিপোর্ট অংশ থেকে ডাউনলোড করা যাবে। কোনো প্রশ্ন থাকলে সাপোর্ট টিকেটের মাধ্যমে যোগাযোগ করুন।', source: 'property_management', refNo: 'LP/MGT/2026/036', pinned: false, publishedAt: ctx.ago(7) },
+    { title: 'সরকারি ছুটি উপলক্ষে সেলস লাউঞ্জ বন্ধ থাকার বিজ্ঞপ্তি', body: 'সরকারি ছুটি উপলক্ষে আগামী সপ্তাহের বৃহস্পতিবার থেকে শনিবার পর্যন্ত পূর্বাচল সেলস লাউঞ্জ বন্ধ থাকবে। এ সময় পোর্টাল ও অনলাইন সাপোর্ট যথারীতি চালু থাকবে।\n\nছুটি শেষে রবিবার সকাল ১০:০০ টা থেকে স্বাভাবিক কার্যক্রম শুরু হবে।', source: 'property_management', refNo: 'LP/MGT/2026/033', pinned: false, publishedAt: ctx.ago(10) },
+    { title: 'কেওয়াইসি তথ্য হালনাগাদের অনুরোধ', body: 'নিয়ন্ত্রক সংস্থার নির্দেশনা অনুযায়ী সকল বিনিয়োগকারীর কেওয়াইসি তথ্য হালনাগাদ রাখা বাধ্যতামূলক। যাঁদের জাতীয় পরিচয়পত্র, ঠিকানা বা নমিনির তথ্য পরিবর্তিত হয়েছে, তাঁদের আগামী ৩০ দিনের মধ্যে সেটিংস অংশ থেকে তথ্য হালনাগাদ করার অনুরোধ করা হলো।\n\nহালনাগাদ না করলে পরবর্তী লেনদেন অনুমোদনে বিলম্ব হতে পারে।', source: 'admin', refNo: 'LP/MGT/2026/029', pinned: false, publishedAt: ctx.ago(14) },
     { title: 'Independent valuation update', titleBn: 'স্বাধীন মূল্যায়ন হালনাগাদ', body: 'The semi-annual valuation of all Lakeside Pavilion assets will be published in Documents next month.', source: 'property_management', pinned: false, publishedAt: ctx.ago(9) },
     { title: 'Investor site visit: Saturday slots', titleBn: 'বিনিয়োগকারী সাইট পরিদর্শন: শনিবারের স্লট', body: 'Guided visits at 10:00 and 15:00 every Saturday. Book through Support. Closed shoes required.', bodyBn: 'প্রতি শনিবার ১০:০০ ও ১৫:০০ টায় গাইডেড পরিদর্শন। সাপোর্টের মাধ্যমে বুক করুন। বন্ধ জুতা আবশ্যক।', source: 'property_management', pinned: false, publishedAt: ctx.ago(12) },
     { title: 'Dewatering pump maintenance, basement B2', titleBn: 'বেসমেন্ট বি২ ডিওয়াটারিং পাম্প রক্ষণাবেক্ষণ', body: 'Pump 3 is out for service for two days; pumps 1, 2 and 4 cover the load.', source: 'maintenance', propertyId: 'p-retail', pinned: false, publishedAt: ctx.ago(15) },
-    { title: 'Service charge invoices for the quarter', titleBn: 'ত্রৈমাসিক সার্ভিস চার্জ ইনভয়েস', body: 'Permanent owners will find invoices under Owner > Service charges. Due on the 10th.', source: 'property_management', pinned: false, publishedAt: ctx.ago(18) },
     { title: 'Community leader election: voting open', titleBn: 'কমিউনিটি লিডার নির্বাচন: ভোট চলছে', body: 'Three approved candidates. One person, one vote. Voting closes in 7 days.', source: 'admin', pinned: true, publishedAt: ctx.ago(3) },
     { title: 'Façade mock-up viewing for investors', titleBn: 'বিনিয়োগকারীদের জন্য ফাসাড মক-আপ প্রদর্শন', body: 'The full-size façade panel is installed at the sales lounge for viewing this month.', source: 'property_management', propertyId: 'p-suites-a', pinned: false, publishedAt: ctx.ago(21) },
     { title: 'Road diversion at the 60 ft road junction', titleBn: '৬০ ফুট সড়ক সংযোগে পথ পরিবর্তন', body: 'Heavy vehicles use the north gate until the culvert repair completes.', source: 'maintenance', pinned: false, publishedAt: ctx.ago(27) },
@@ -1089,7 +1093,7 @@ function buildMisc(ctx: Ctx, plans: UserPlan[]): void {
   pushLog(DEMO_IDS.investor, 'notice_published', { title: 'Buy-back window: 1-15 November', body: 'Sell-back requests placed between 1 and 15 November are settled in the window batch.' }, ctx.ago(5), false);
   pushLog(DEMO_IDS.owner, 'welcome', { referralCode: 'NASRIN2026' }, ctx.ago(380));
   pushLog(DEMO_IDS.owner, 'kyc_approved', { level: '2' }, ctx.ago(379));
-  pushLog(DEMO_IDS.owner, 'notice_published', { title: 'Service charge invoices for the quarter', body: 'Invoices are under Owner > Service charges. Due on the 10th.' }, ctx.ago(18), false);
+  pushLog(DEMO_IDS.owner, 'notice_published', { title: 'শুধুমাত্র কোম্পানির দাপ্তরিক ব্যাংক হিসাবে অর্থ প্রদান প্রসঙ্গে', body: 'নোটিশ বোর্ডে বিস্তারিত দেখুন।' }, ctx.ago(4), false);
   for (const u of rng.sample(approved, 80)) {
     pushLog(u.id, 'kyc_approved', { level: String(u.kyc.level) }, u.kyc.reviewedAt ?? u.createdAt);
     if (rng.chance(0.5)) pushLog(u.id, 'notice_published', { title: 'Buy-back window: 1-15 November', body: 'See the notice board.' }, ctx.ago(5), rng.chance(0.5));
@@ -1187,6 +1191,7 @@ export function seedState(options: SeedOptions = {}): PlatformState {
     lots: {},
     orders: {},
     payments: {},
+    paymentConfirmations: {},
     trades: [],
     purchases: {},
     units: {},
@@ -1227,7 +1232,73 @@ export function seedState(options: SeedOptions = {}): PlatformState {
   buildCommunity(ctx, plans);
   buildLeads(ctx);
   buildMisc(ctx, plans);
+  buildPaymentConfirmations(ctx);
   return state;
+}
+
+/** Demo bank-statement / receipt image as an SVG data URL (no real bank data). */
+function demoDocSvg(kind: 'statement' | 'receipt', bank: string, txn: string, amount: number, date: string, payer: string): string {
+  const amt = `BDT ${amount.toLocaleString('en-IN')}.00`;
+  const d = date.slice(0, 10);
+  const title = kind === 'statement' ? `${bank}: Account statement (DEMO)` : `Payment receipt (DEMO)`;
+  const rows = kind === 'statement'
+    ? `<text x="24" y="118" font-size="12" fill="#5b6b70">Date</text><text x="120" y="118" font-size="12" fill="#5b6b70">Description</text><text x="420" y="118" font-size="12" fill="#5b6b70">Credit</text>
+       <line x1="24" y1="126" x2="556" y2="126" stroke="#d9d2c3"/>
+       <text x="24" y="150" font-size="12">${d}</text><text x="120" y="150" font-size="12">Transfer from ${payer}</text><text x="420" y="150" font-size="12" font-weight="700">${amt}</text>
+       <text x="120" y="168" font-size="11" fill="#5b6b70">Txn ID ${txn}</text>`
+    : `<text x="24" y="124" font-size="13">Received from: ${payer}</text><text x="24" y="148" font-size="13">Amount: <tspan font-weight="700">${amt}</tspan></text>
+       <text x="24" y="172" font-size="13">Transaction ID: ${txn}</text><text x="24" y="196" font-size="13">Bank: ${bank} · Date: ${d}</text>`;
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="580" height="240" font-family="Helvetica, Arial, sans-serif"><rect width="580" height="240" fill="#fffdf8" stroke="#173a43"/><rect width="580" height="44" fill="#173a43"/><text x="24" y="28" font-size="15" fill="#fff" font-weight="700">${title}</text><text x="24" y="76" font-size="12" fill="#5b6b70">Lakeside Pavilion Ltd · A/C 1501-2034-5678-901</text>${rows}<text x="24" y="226" font-size="10" fill="#b8924a">Illustrative demo document for the preview only</text></svg>`;
+  return `data:image/svg+xml;charset=utf-8,${encodeURIComponent(svg)}`;
+}
+
+function buildPaymentConfirmations(ctx: Ctx): void {
+  const { state } = ctx;
+  const finance = DEMO_IDS.finance;
+  const superAdmin = DEMO_IDS.superAdmin;
+  // first properties in the Share pricing list, so the demo rows show on open
+  const [p1, p2] = Object.values(state.properties).sort((a, b) => a.createdAt.localeCompare(b.createdAt) || a.name.localeCompare(b.name)).map((p) => p.id);
+  const specs: { propertyId: string; payer: string; amount: number; txn: string; bank: string; receipt: string; ago: number; status: PaymentConfirmation['status']; note?: string; reviewNote?: string }[] = [
+    { propertyId: p1, payer: 'Rahim Uddin', amount: 495_000, txn: 'BRAC-FT-26104417', bank: 'BRAC Bank PLC', receipt: 'RCPT-24117', ago: 0.3, status: 'pending_super_admin', note: 'Full share payment by BEFTN.' },
+    { propertyId: p1, payer: 'Shirin Akter', amount: 125_000, txn: 'DBBL-NP-77310582', bank: 'Dutch-Bangla Bank PLC', receipt: 'RCPT-24112', ago: 1.2, status: 'pending_super_admin' },
+    { propertyId: p1, payer: 'Kamal Hossain', amount: 990_000, txn: 'CITY-RT-55018234', bank: 'The City Bank PLC', receipt: 'RCPT-24098', ago: 3, status: 'verified', reviewNote: 'Amount, statement credit, transaction ID and receipt match.' },
+    { propertyId: p1, payer: 'Tanvir Ahmed', amount: 250_000, txn: 'EBL-FT-90321177', bank: 'Eastern Bank PLC', receipt: 'RCPT-24090', ago: 4, status: 'not_verified', reviewNote: 'Statement shows BDT 205,000, not 250,000. Please check with management and the investor.' },
+    { propertyId: p2 ?? p1, payer: 'Nasrin Sultana', amount: 60_000, txn: 'BRAC-FT-26101932', bank: 'BRAC Bank PLC', receipt: 'RCPT-24085', ago: 2, status: 'pending_super_admin' },
+  ];
+  state.paymentConfirmations = {};
+  for (const sp of specs) {
+    if (!state.properties[sp.propertyId]) continue;
+    const id = ctx.id('pcf');
+    const at = ctx.ago(sp.ago);
+    const stmtAmount = sp.status === 'not_verified' ? 205_000 : sp.amount;
+    const reviewed = sp.status !== 'pending_super_admin';
+    const reviewedAt = reviewed ? ctx.ago(sp.ago - 0.5) : undefined;
+    const allMatch = sp.status === 'verified';
+    state.paymentConfirmations[id] = {
+      id,
+      propertyId: sp.propertyId,
+      payerName: sp.payer,
+      amount: sp.amount,
+      transactionId: sp.txn,
+      bankName: sp.bank,
+      receiptNo: sp.receipt,
+      receiptDate: at,
+      statement: { name: `statement-${sp.txn}.svg`, dataUrl: demoDocSvg('statement', sp.bank, sp.txn, stmtAmount, at, sp.payer) },
+      receipt: { name: `${sp.receipt}.svg`, dataUrl: demoDocSvg('receipt', sp.bank, sp.txn, sp.amount, at, sp.payer) },
+      financeNote: sp.note,
+      status: sp.status,
+      submittedBy: finance,
+      submittedAt: at,
+      reviewedBy: reviewed ? superAdmin : undefined,
+      reviewedAt,
+      reviewNote: sp.reviewNote,
+      checks: reviewed ? { amount: allMatch, statement: allMatch, transactionId: true, receipt: true } : undefined,
+      history: [
+        { at, actorId: finance, action: 'submitted', note: sp.note },
+        ...(reviewed && reviewedAt ? [{ at: reviewedAt, actorId: superAdmin, action: sp.status as 'verified' | 'not_verified', note: sp.reviewNote }] : []),
+      ],
+    };
+  }
 }
 
 /** Counts per collection, handy for the check script and the admin "data" page. */

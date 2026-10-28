@@ -11,14 +11,13 @@ import { useDataReady, useFmt, usePortalUser } from '@/portal/lib/dataAdapter';
 import { HoldingsTable } from '@/portal/features/dashboard/HoldingsTable';
 import { KpiRow } from '@/portal/features/dashboard/KpiRow';
 import { KycBanner } from '@/portal/features/dashboard/KycBanner';
-import { LiveTradeFeed } from '@/portal/features/dashboard/LiveTradeFeed';
 import { MaturityCountdowns } from '@/portal/features/dashboard/MaturityCountdowns';
-import { NewsTicker } from '@/portal/features/dashboard/NewsTicker';
 import { OwnerSummary } from '@/portal/features/dashboard/OwnerSummary';
 import { PendingItems } from '@/portal/features/dashboard/PendingItems';
 import { QuickBuyCard } from '@/portal/features/dashboard/QuickBuyCard';
 import { useValueSeries } from '@/portal/features/dashboard/ValuePanel';
 import { ValuePanel } from '@/portal/features/dashboard/ValuePanel';
+import { NoticeBoard } from '@/portal/features/notices/NoticeBoard';
 
 export default function DashboardPage() {
   const { t, lang } = useT();
@@ -63,8 +62,8 @@ export default function DashboardPage() {
           </Link>
         }
       />
-      <NewsTicker className="-mx-4 sm:mx-0 sm:rounded-lg" />
       <KycBanner user={user} />
+      <NoticeBoard limit={4} />
       <KpiRow portfolio={portfolio} valueSeries={sparkValues} />
 
       <div className="grid gap-5 lg:grid-cols-3">
@@ -77,7 +76,6 @@ export default function DashboardPage() {
         <div className="flex flex-col gap-5">
           <QuickBuyCard user={user} />
           <PendingItems user={user} portfolio={portfolio} />
-          <LiveTradeFeed />
         </div>
       </div>
     </div>

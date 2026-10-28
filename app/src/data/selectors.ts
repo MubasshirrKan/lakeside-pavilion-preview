@@ -452,7 +452,6 @@ export function selectAdminKpis(s: PlatformState, on: Date = new Date()): AdminK
   if (makerChecker) alerts.push({ kind: 'maker_checker', severity: 'warning', count: makerChecker, text: `${makerChecker} payment${makerChecker > 1 ? 's' : ''} above the maker-checker threshold need a second approver`, href: '/admin/payments' });
   if (pendingKyc) alerts.push({ kind: 'kyc', severity: pendingKyc > 40 ? 'warning' : 'info', count: pendingKyc, text: `${pendingKyc} KYC submissions in review queue`, href: '/admin/kyc' });
   if (pendingRegistrations) alerts.push({ kind: 'registrations', severity: 'info', count: pendingRegistrations, text: `${pendingRegistrations} registrations awaiting approval`, href: '/admin/registrations' });
-  if (sells.length) alerts.push({ kind: 'sellbacks', severity: 'info', count: sells.length, text: `${sells.length} sell-back requests to approve`, href: '/admin/trades' });
   if (flagged) alerts.push({ kind: 'fraud', severity: 'warning', count: flagged, text: `${flagged} referrals flagged for review`, href: '/admin/affiliate' });
   if (frozen) alerts.push({ kind: 'frozen', severity: 'warning', count: frozen, text: `Trading frozen on ${frozen} propert${frozen > 1 ? 'ies' : 'y'}`, href: '/admin/pricing' });
   if (cashFlag) alerts.push({ kind: 'cash_report', severity: 'critical', count: cashFlag, text: `${cashFlag} cash payment${cashFlag > 1 ? 's' : ''} at or above the reporting threshold`, href: '/admin/payments' });

@@ -11,7 +11,7 @@ import { useFmt } from '@/portal/features/shared/usePortal';
 
 const GUIDES = [
   { key: 'register', icon: UserCheck, steps: 6, to: '/register' },
-  { key: 'buy', icon: ShoppingCart, steps: 5, to: '/trade' },
+  { key: 'buy', icon: ShoppingCart, steps: 5, to: '/market' },
   { key: 'pay', icon: CreditCard, steps: 5, to: '/payments' },
   { key: 'sell', icon: Undo2, steps: 5, to: '/holdings' },
   { key: 'unit', icon: Building2, steps: 5, to: '/buy-unit' },

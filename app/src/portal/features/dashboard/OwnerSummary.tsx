@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { Building2, FileSignature, Receipt } from 'lucide-react';
+import { Building2, FileSignature } from 'lucide-react';
 import { Button } from '@/components/ui/Button';
 import { Card, CardHeader } from '@/components/ui/Card';
 import { ProgressBar } from '@/components/ui/ProgressRing';
@@ -15,10 +15,6 @@ export function OwnerSummary({ user }: { user: User }) {
   const s = usePlatform();
   const units = selectOwnedUnits(s, user.id);
   const purchases = selectPurchases(s, user.id).filter((p) => p.status !== 'cancelled');
-  const nextCharge = units
-    .flatMap((u) => u.serviceCharges.filter((c) => !c.paidAt).map((c) => ({ ...c, unit: u })))
-    .sort((a, b) => a.dueAt.localeCompare(b.dueAt))[0];
-  const openMaint = units.reduce((a, u) => a + u.maintenanceRequests.filter((m) => m.status !== 'closed').length, 0);
   const inProgress = purchases.filter((p) => p.status !== 'handed_over');
 
   return (
@@ -36,12 +32,11 @@ export function OwnerSummary({ user }: { user: User }) {
         }
       />
       <StatGrid
-        columns={3}
+        columns={2}
         size="sm"
         items={[
           { label: t('portalA.dash.owner.units'), value: f.digits(units.length) },
-          { label: t('portalA.dash.owner.nextCharge'), value: nextCharge ? f.money(nextCharge.amount) : '—', hint: nextCharge ? `${t('portalA.dash.owner.due')} ${f.date(nextCharge.dueAt)}` : t('portalA.dash.owner.noCharge'), tone: nextCharge && new Date(nextCharge.dueAt).getTime() < Date.now() ? 'down' : 'default' },
-          { label: t('portalA.dash.owner.openMaintenance'), value: f.digits(openMaint) },
+          { label: t('portalA.dash.owner.paperwork'), value: f.digits(inProgress.length) },
         ]}
       />
       {inProgress.length > 0 && (
@@ -71,13 +66,6 @@ export function OwnerSummary({ user }: { user: User }) {
             );
           })}
         </div>
-      )}
-      {nextCharge && (
-        <Link to="/owner/service-charges" className="hover:no-underline">
-          <Button variant="secondary" size="sm" icon={<Receipt />} fullWidth>
-            {t('portalA.dash.owner.payCharge')}
-          </Button>
-        </Link>
       )}
     </Card>
   );
