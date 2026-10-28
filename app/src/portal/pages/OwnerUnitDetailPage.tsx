@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react';
+import { useMemo } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import { Building2, Home } from 'lucide-react';
 import { purchaseProgress, usePlatform } from '@/data';
@@ -10,10 +10,9 @@ import { EmptyState } from '@/components/ui/EmptyState';
 import { SkeletonCard } from '@/components/ui/Skeleton';
 import { StatGrid } from '@/components/ui/StatGrid';
 import { Stepper, type StepperStatus } from '@/components/ui/Stepper';
-import { Table, type Column } from '@/components/ui/Table';
 import { useT } from '@/i18n/useT';
-import { CHARGE_TONE, DownloadButton, HandoverTimeline, OwnerNav, PayChargeModal } from '@/portal/features/owner/OwnerParts';
-import { documentRows, useOwnerData, type ChargeRow, type DocRow } from '@/portal/features/owner/useOwner';
+import { DownloadButton, HandoverTimeline, OwnerNav } from '@/portal/features/owner/OwnerParts';
+import { documentRows, useOwnerData, type DocRow } from '@/portal/features/owner/useOwner';
 import { resolveImage } from '@/portal/lib/images';
 import { useDataReady, useFmt, usePortalUser } from '@/portal/features/shared/usePortal';
 
@@ -28,7 +27,6 @@ export default function OwnerUnitDetailPage() {
   const state = usePlatform();
   const { units } = useOwnerData(user?.id);
   const view = units.find((u) => u.unit.id === id);
-  const [paying, setPaying] = useState<ChargeRow | null>(null);
   const docs = useMemo<DocRow[]>(() => (view?.purchase ? documentRows(state, user?.id, lang, [view.purchase.id]) : []), [view?.purchase, state, user?.id, lang]);
 
   if (!ready || !user) {
@@ -54,14 +52,6 @@ export default function OwnerUnitDetailPage() {
   const { unit, purchase, property } = view;
   const progress = purchase ? purchaseProgress(purchase) : undefined;
   const propertyName = property ? (lang === 'bn' && property.nameBn ? property.nameBn : property.name) : '';
-
-  const chargeCols: Column<ChargeRow>[] = [
-    { key: 'period', header: t('portalC.owner.period'), cell: (r) => <span className="font-medium">{fmt.digits(r.period)}</span> },
-    { key: 'amount', header: t('payments.amount'), align: 'right', numeric: true, cell: (r) => fmt.money(r.amount) },
-    { key: 'dueAt', header: t('portalC.owner.due'), cell: (r) => fmt.date(r.dueAt), hideBelow: 'sm' },
-    { key: 'status', header: t('portalC.owner.status'), cell: (r) => <Badge tone={CHARGE_TONE[r.status]} size="sm">{t(`portalC.owner.chargeStatus.${r.status}`)}</Badge> },
-    { key: 'act', header: '', align: 'right', cell: (r) => (r.status === 'due' || r.status === 'overdue' ? <Button size="xs" onClick={() => setPaying(r)}>{t('payments.payNow')}</Button> : null) },
-  ];
 
   return (
     <>
@@ -133,10 +123,6 @@ export default function OwnerUnitDetailPage() {
               />
             </Card>
           )}
-          <Card as="section" padding="none">
-            <h2 className="px-4 pt-4 font-display text-base font-semibold sm:px-5">{t('nav.serviceCharges')}</h2>
-            <Table className="mt-2" columns={chargeCols} rows={view.charges} rowKey={(r) => r.id} dense emptyTitle={t('portalC.owner.noCharges')} />
-          </Card>
         </div>
 
         <div className="flex flex-col gap-4">
@@ -169,7 +155,6 @@ export default function OwnerUnitDetailPage() {
           </Card>
         </div>
       </div>
-      <PayChargeModal charge={paying} user={user} onClose={() => setPaying(null)} />
     </>
   );
 }

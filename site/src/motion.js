@@ -24,6 +24,7 @@ function hero() {
   tl.fromTo(pics, { scale: 1 }, { scale: 1.9, duration: 1, ease: EASE_IN, transformOrigin: '50% 45%' }, 0)                 // T1b
     .to(q('.hero__text', s), { opacity: 0, yPercent: -8, duration: 0.4, ease: EASE_IN }, 0)                                // T1c
     .to(q('.hero__bottom', s), { opacity: 0, duration: 0.3 }, 0)
+    .to(q('.trust', s), { autoAlpha: 0, y: -24, duration: 0.3, ease: EASE_IN }, 0)
     .fromTo(q('.hero__tagline-big', s), { opacity: 0, scale: 1, x: 0 }, { opacity: 1, scale: 1.3, x: '-2vw', duration: 0.25, ease: EASE_INOUT }, 0.15) // T1d
     .to(q('.hero__tagline-big', s), { opacity: 0, scale: 1.6, x: '-6vw', duration: 0.25, ease: EASE_INOUT }, 0.4)
     .to(q('.mist--hero', s), { opacity: 1, duration: 0.35, ease: 'power2.out' }, 0.65);                                     // T2a

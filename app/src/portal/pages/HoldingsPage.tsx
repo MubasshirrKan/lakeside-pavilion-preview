@@ -67,17 +67,6 @@ export default function HoldingsPage() {
           </div>
         ),
     },
-    {
-      key: 'action',
-      header: '',
-      align: 'right',
-      cell: (v) =>
-        v.lot.status === 'active' ? (
-          <Link to={`/trade?property=${v.property.id}&lot=${v.lot.id}&side=sell`}>
-            <Button size="xs" variant={v.state === 'free' ? 'primary' : 'secondary'}>{t('trading.sellBack')}</Button>
-          </Link>
-        ) : null,
-    },
   ];
 
   const change = portfolio.change.day;
@@ -93,8 +82,8 @@ export default function HoldingsPage() {
             <Button variant="secondary" size="sm" icon={<BookOpen />} onClick={() => setRulesOpen(true)}>
               {t('portalB.holdings.rulesButton')}
             </Button>
-            <Link to="/trade">
-              <Button size="sm" iconRight={<ArrowRight />}>{t('nav.trade')}</Button>
+            <Link to="/market">
+              <Button size="sm" iconRight={<ArrowRight />}>{t('nav.market')}</Button>
             </Link>
           </>
         }

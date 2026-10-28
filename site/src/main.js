@@ -1,13 +1,15 @@
 import Lenis from 'lenis';
 import { captureAttribution, track, initScrollDepth } from './track.js';
 import { initLang } from './i18n.js';
-import { initCalculator, initLeadForm, initDownloads, initFaqTracking, initViewerLinks, initPlatformLinks, initFeed } from './forms.js';
+import { initCalculator, initLeadForm, initDownloads, initFaqTracking, initViewerLinks, initPlatformLinks } from './forms.js';
 import { initVideos } from './video.js';
 import { PLATFORM_URL, VIEWER_URL, PREVIEW_ONLY } from './config.js';
 import { initLightbox } from './lightbox.js';
 import { initMotion, ScrollTrigger, gsap } from './motion.js';
 import { initVoice } from './voice.js';
 import { initChat } from './chat.js';
+import { initTrust } from './trust.js';
+import { initOwn } from './own.js';
 
 document.body.classList.remove('no-js');
 const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -16,7 +18,8 @@ captureAttribution();
 track('page_view', { reduced_motion: reduced, viewport: `${innerWidth}x${innerHeight}` });
 initScrollDepth();
 initLang();
-initCalculator(); initLeadForm(); initDownloads(); initFaqTracking(); initViewerLinks(VIEWER_URL); initPlatformLinks(); initFeed(); initLightbox(); initVideos();
+initCalculator(); initLeadForm(); initDownloads(); initFaqTracking(); initViewerLinks(VIEWER_URL); initPlatformLinks(); initLightbox(); initVideos();
+initTrust({ reduced }); initOwn({ reduced });
 
 // Lenis smooth scroll (MOTION-SPEC §A): disabled under prefers-reduced-motion.
 let lenis = null;
