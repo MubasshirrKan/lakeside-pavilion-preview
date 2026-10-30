@@ -5,6 +5,7 @@ import { createIdFactory } from '../lib/id.ts';
 import { mulberry32, type Rng } from './rng.ts';
 import { anonymiseName } from './format.ts';
 import { deriveAllUnits } from './units.ts';
+import { MANUAL_RECEIPTS } from './manualReceipts.ts';
 import {
   DAY_MS,
   DEFAULT_AFFILIATE_RULES,
@@ -85,7 +86,7 @@ import type {
   User,
 } from './types.ts';
 
-export const SCHEMA_VERSION = 5;
+export const SCHEMA_VERSION = 6;
 export const DEFAULT_SEED = 20261019;
 
 /** Well-known ids for demos, dev user switching and docs. */
@@ -1228,12 +1229,84 @@ export function seedState(options: SeedOptions = {}): PlatformState {
   buildReferrals(ctx, plans);
   buildHoldings(ctx, plans);
   buildPurchases(ctx, plans);
+  buildManualReceipts(ctx);
   state.units = deriveAllUnits(state);
   buildCommunity(ctx, plans);
   buildLeads(ctx);
   buildMisc(ctx, plans);
   buildPaymentConfirmations(ctx);
   return state;
+}
+
+/**
+ * Manual bank-transfer payments for the reconciliation demo: 20 receipt screenshots
+ * uploaded by investors, all awaiting verification. Five share one payer name and one
+ * exact timestamp, two of those come from the same account (one investor, two transfers);
+ * only the transaction id tells them apart. Data in manualReceipts.ts, images in
+ * public/uploads/receipts/.
+ */
+function buildManualReceipts(ctx: Ctx): void {
+  const { rng, state, id } = ctx;
+  const property = Object.values(state.properties).sort((a, b) => a.createdAt.localeCompare(b.createdAt) || a.name.localeCompare(b.name))[0];
+  if (!property) return;
+  const byAccount = new Map<string, User>();
+  for (const r of MANUAL_RECEIPTS) {
+    let user = byAccount.get(r.fromAccount);
+    if (!user) {
+      const createdAt = ctx.ago(rng.int(5, 90), 12);
+      user = {
+        id: id('u'),
+        role: 'investor',
+        name: r.name,
+        nameBn: r.nameBn,
+        email: `${r.name.toLowerCase().replace(/[^a-z]+/g, '.').replace(/^\.|\.$/g, '')}${r.no}@gmail.com`,
+        phone: r.phone,
+        country: 'BD',
+        isNrb: false,
+        lang: rng.chance(0.5) ? 'bn' : 'en',
+        currency: 'BDT',
+        createdAt,
+        approvedAt: addDays(createdAt, 1),
+        registrationStatus: 'approved',
+        kyc: buildKyc(ctx, 'approved', createdAt, false, r.name),
+        referralCode: referralCodeFor(rng, r.name),
+        twoFactor: false,
+        leaderboardOptOut: false,
+        notificationPrefs: { inApp: true, email: true, sms: true },
+      };
+      state.users[user.id] = user;
+      byAccount.set(r.fromAccount, user);
+    }
+    const at = new Date(r.at).toISOString();
+    const order: Order = {
+      id: id('ord'),
+      userId: user.id,
+      side: 'buy',
+      lines: [{ propertyId: property.id, shares: 1, unitPrice: r.amount }],
+      subtotal: r.amount,
+      fees: 0,
+      penalties: 0,
+      total: r.amount,
+      status: 'verifying',
+      createdAt: new Date(new Date(at).getTime() - rng.int(10, 120) * 60_000).toISOString(),
+      updatedAt: at,
+    };
+    const payment: Payment = {
+      id: id('pay'),
+      orderId: order.id,
+      userId: user.id,
+      method: 'bank_transfer',
+      amount: r.amount,
+      reference: r.trxId,
+      slipDataUrl: r.image,
+      status: 'awaiting_verification',
+      submittedAt: new Date(new Date(at).getTime() + rng.int(3, 40) * 60_000).toISOString(),
+      note: 'Receipt screenshot uploaded by the investor; match against the collection account statement.',
+    };
+    order.paymentId = payment.id;
+    state.orders[order.id] = order;
+    state.payments[payment.id] = payment;
+  }
 }
 
 /** Demo bank-statement / receipt image as an SVG data URL (no real bank data). */

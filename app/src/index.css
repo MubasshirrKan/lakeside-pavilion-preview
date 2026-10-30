@@ -113,3 +113,12 @@
 @utility tabular {
   font-variant-numeric: tabular-nums lining-nums;
 }
+
+/* Manual payments demo: statement / receipt scanning animation */
+@keyframes lp-scan { 0% { top: 0; opacity: 0; } 8% { opacity: 1; } 92% { opacity: 1; } 100% { top: calc(100% - 3px); opacity: 0; } }
+@keyframes lp-pop { 0% { transform: scale(.6); opacity: 0; } 60% { transform: scale(1.12); opacity: 1; } 100% { transform: scale(1); opacity: 1; } }
+@keyframes lp-rise { from { transform: translateY(6px); opacity: 0; } to { transform: none; opacity: 1; } }
+@keyframes lp-dash { to { stroke-dashoffset: 0; } }
+.lp-scanline { position: absolute; left: 0; right: 0; height: 3px; background: linear-gradient(90deg, transparent, #22c55e, transparent); box-shadow: 0 0 14px 3px rgba(34,197,94,.45); animation: lp-scan 1.4s linear infinite; }
+.lp-pop { animation: lp-pop .45s cubic-bezier(.2,.8,.2,1) both; }
+.lp-rise { animation: lp-rise .35s ease-out both; }

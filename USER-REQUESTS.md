@@ -259,6 +259,14 @@ Merged in PR #13.
 
 ---
 
+## 35 — Payment reconciliation demo: same name, same time
+
+"what if there is multiple transaction at the same time with same name, how the system will handle the traffic … prepare 20 different bank transaction screen shot with 5 same name same time exact same time, among the 5, two are from same … save them all in one folder in downloads … and a bank statement (looks original) … in the super admin portal give option for upload bank statement, and a new tab for manual payment … after I upload the bank statement it will detect all the transactions against the transaction id found in the image … an animation of analyzing, reading the image, extracting, matching … then confirm all one by one with the approve button" · "use neogpt to generate the images"
+
+Merged in PR #16.
+
+---
+
 ## Standing environment instructions from the user
 
 - Models run on Azure AI Foundry, not directly on OpenAI.
