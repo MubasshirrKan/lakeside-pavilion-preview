@@ -58,9 +58,9 @@ const QA = {
 };
 // Reviews: example people and quotes supplied for the preview; replace with real ones before launch.
 const REVIEWS = [
-  { avatar: '/img/avatar-01-256.webp', photo: '/img/promenade-walk-1280.webp', en: { name: 'Rezaul Karim', role: 'Businessman · Dhaka', head: '"A landmark in one address"', text: 'I have watched Purbachal grow for years. A five-star hotel and a shopping destination by the lake, in one address.' }, bn: { name: 'রেজাউল করিম', role: 'ব্যবসায়ী · ঢাকা', head: '"এক ঠিকানায় এক ল্যান্ডমার্ক"', text: 'বছরের পর বছর পূর্বাচলকে বেড়ে উঠতে দেখেছি। লেকের পাশে পাঁচ তারকা হোটেল আর শপিং ডেস্টিনেশন, এক ঠিকানায়।' } },
-  { avatar: '/img/avatar-02-256.webp', photo: '/img/hands-phone-lake-1280.webp', en: { name: 'Farzana Akter', role: 'Doctor · Chattogram', head: '"Clear from the first screen"', text: 'I started with the ৳10,000 option. What gave me confidence was how clearly the plan is laid out, floor by floor.' }, bn: { name: 'ফারজানা আক্তার', role: 'চিকিৎসক · চট্টগ্রাম', head: '"প্রথম স্ক্রিন থেকেই পরিষ্কার"', text: '৳10,000 অপশন দিয়ে শুরু করেছি। আস্থা পেয়েছি পরিকল্পনাটা তলা ধরে ধরে কত স্পষ্ট, তা দেখে।' } },
-  { avatar: '/img/avatar-03-256.webp', photo: '/img/paperwork-desk-1280.webp', en: { name: 'Shirin Sultana', role: 'Retired banker · Rajshahi', head: '"Structure before pictures"', text: 'After thirty years in banking I read the structure before the pictures. The structure here is clear.' }, bn: { name: 'শিরিন সুলতানা', role: 'অবসরপ্রাপ্ত ব্যাংকার · রাজশাহী', head: '"ছবির আগে কাঠামো"', text: 'ত্রিশ বছর ব্যাংকে কাটিয়ে আমি ছবির আগে কাঠামো পড়ি। এখানে কাঠামোটা পরিষ্কার।' } },
+  { avatar: '/img/avatar-04-256.webp', photo: '/img/promenade-walk-1280.webp', en: { name: 'Rezaul Karim', role: 'Businessman · Dhaka', head: '"A landmark in one address"', text: 'I have watched Purbachal grow for years. A five-star hotel and a shopping destination by the lake, in one address.' }, bn: { name: 'রেজাউল করিম', role: 'ব্যবসায়ী · ঢাকা', head: '"এক ঠিকানায় এক ল্যান্ডমার্ক"', text: 'বছরের পর বছর পূর্বাচলকে বেড়ে উঠতে দেখেছি। লেকের পাশে পাঁচ তারকা হোটেল আর শপিং ডেস্টিনেশন, এক ঠিকানায়।' } },
+  { avatar: '/img/avatar-03-256.webp', photo: '/img/hands-phone-lake-1280.webp', en: { name: 'Farzana Akter', role: 'Doctor · Chattogram', head: '"Clear from the first screen"', text: 'I started with the ৳10,000 option. What gave me confidence was how clearly the plan is laid out, floor by floor.' }, bn: { name: 'ফারজানা আক্তার', role: 'চিকিৎসক · চট্টগ্রাম', head: '"প্রথম স্ক্রিন থেকেই পরিষ্কার"', text: '৳10,000 অপশন দিয়ে শুরু করেছি। আস্থা পেয়েছি পরিকল্পনাটা তলা ধরে ধরে কত স্পষ্ট, তা দেখে।' } },
+  { avatar: '/img/avatar-05-256.webp', photo: '/img/paperwork-desk-1280.webp', en: { name: 'Shirin Sultana', role: 'Retired banker · Rajshahi', head: '"Structure before pictures"', text: 'After thirty years in banking I read the structure before the pictures. The structure here is clear.' }, bn: { name: 'শিরিন সুলতানা', role: 'অবসরপ্রাপ্ত ব্যাংকার · রাজশাহী', head: '"ছবির আগে কাঠামো"', text: 'ত্রিশ বছর ব্যাংকে কাটিয়ে আমি ছবির আগে কাঠামো পড়ি। এখানে কাঠামোটা পরিষ্কার।' } },
 ];
 
 let lang = 'en';
@@ -141,18 +141,31 @@ function renderStatus() {
 }
 fetch('/v2/status.json', { cache: 'no-store' }).then(r => r.json()).then(d => { status = d; renderStatus(); }).catch(() => { $('progress').hidden = true; });
 
-// Reviews carousel
+// Reviews carousel: every slide is rendered, the track slides sideways to the current one
 let review = 0;
-function renderReview(fade) {
-  const r = REVIEWS[review], t = r[lang];
-  const swap = () => { $('rv-img').src = r.avatar; $('rv-photo').src = r.photo; $('rv-name').textContent = t.name; $('rv-role').textContent = t.role; $('rv-head').textContent = t.head; $('rv-text').textContent = t.text; $('rv-photo').classList.remove('is-fading'); };
-  if (fade && !reduced) { $('rv-photo').classList.add('is-fading'); setTimeout(swap, 300); } else swap();
+function renderReview() {
+  const track = $('rv-track');
+  track.innerHTML = '';
+  REVIEWS.forEach((r, i) => {
+    const t = r[lang];
+    const s = document.createElement('article'); s.className = 'testimonial__slide'; s.setAttribute('aria-hidden', String(i !== review));
+    s.innerHTML = `<div class="testimonial__body"><div class="testimonial__who"><img src="${r.avatar}" width="56" height="56" alt=""><div><strong></strong><span></span></div><span class="stars" aria-label="5 stars">★★★★★</span></div><h3></h3><p></p></div><img class="testimonial__img" src="${r.photo}" width="1280" height="853" loading="lazy" alt="">`;
+    s.querySelector('strong').textContent = t.name; s.querySelector('.testimonial__who span').textContent = t.role; s.querySelector('h3').textContent = t.head; s.querySelector('p').textContent = t.text;
+    track.append(s);
+  });
+  $('rv-dots').innerHTML = REVIEWS.map((_, i) => `<i class="${i === review ? 'is-on' : ''}"></i>`).join('');
+  track.style.transform = `translateX(-${review * 100}%)`;
+}
+function moveReview() {
+  $('rv-track').style.transform = `translateX(-${review * 100}%)`;
+  [...$('rv-track').children].forEach((s, i) => s.setAttribute('aria-hidden', String(i !== review)));
+  [...$('rv-dots').children].forEach((d, i) => d.classList.toggle('is-on', i === review));
 }
 // Auto-advance every 7 s; pause while hovered, focused or off screen, and restart the gap after a manual click
 let rvTimer = null, rvHover = false, rvSeen = false;
 const rvStop = () => { clearInterval(rvTimer); rvTimer = null; };
-const rvStart = () => { rvStop(); if (!reduced && rvSeen && !rvHover) rvTimer = setInterval(() => { review = (review + 1) % REVIEWS.length; renderReview(true); }, 7000); };
-const rvGo = d => { review = (review + REVIEWS.length + d) % REVIEWS.length; renderReview(true); rvStart(); };
+const rvStart = () => { rvStop(); if (!reduced && rvSeen && !rvHover) rvTimer = setInterval(() => { review = (review + 1) % REVIEWS.length; moveReview(); }, 7000); };
+const rvGo = d => { review = (review + REVIEWS.length + d) % REVIEWS.length; moveReview(); rvStart(); };
 $('rv-prev').addEventListener('click', () => rvGo(-1));
 $('rv-next').addEventListener('click', () => rvGo(1));
 ['mouseenter', 'focusin'].forEach(ev => $('testimonial').addEventListener(ev, () => { rvHover = true; rvStop(); }));
@@ -190,7 +203,7 @@ $('chat-open').addEventListener('click', () => toggleChat($('chat').hidden));
 $('chat-close').addEventListener('click', () => toggleChat(false));
 $('wa').href = 'https://wa.me/' + WHATSAPP;
 
-function renderAll() { renderUnits(); renderShares(); renderStatus(); renderReview(false); renderChat(); setSound(); }
+function renderAll() { renderUnits(); renderShares(); renderStatus(); renderReview(); renderChat(); setSound(); }
 
 // Lead form: stored with the same key as the main site until a backend exists
 $('lead').addEventListener('submit', e => {

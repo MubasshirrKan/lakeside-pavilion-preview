@@ -234,20 +234,25 @@ dd { font-size: clamp(20px, 2.2vw, 26px); font-weight: 600; overflow-wrap: anywh
 .panel { padding: clamp(24px, 3vw, 36px); background: var(--tint); border-radius: var(--r); }
 .panel p { margin-top: 8px; color: var(--mute); }
 
-.testimonial { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; align-items: stretch; }
-.testimonial__body { display: flex; flex-direction: column; gap: 18px; padding: clamp(24px, 3vw, 40px); background: #fff; border-radius: var(--r); border: 1px solid var(--line); }
+.testimonial { position: relative; overflow: hidden; border-radius: var(--r); }
+.testimonial__track { display: flex; transition: transform .6s cubic-bezier(.65,0,.35,1); will-change: transform; }
+.testimonial__slide { flex: 0 0 100%; display: grid; grid-template-columns: 1fr 1fr; gap: 24px; align-items: stretch; }
+.testimonial__body { display: flex; flex-direction: column; gap: 18px; padding: clamp(24px, 3vw, 40px) clamp(24px, 3vw, 40px) 96px; background: #fff; border-radius: var(--r); border: 1px solid var(--line); }
 .testimonial__who { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
-.testimonial__who img { width: 56px; height: 56px; border-radius: 14px; }
+.testimonial__who img { width: 56px; height: 56px; border-radius: 14px; object-fit: cover; }
 .testimonial__who strong { display: block; font-size: 15px; }
 .testimonial__who span:not(.stars) { font-size: 13px; color: var(--mute); }
 .stars { margin-left: auto; color: #2fa84f; letter-spacing: .1em; font-size: 14px; }
 .testimonial h3 { font-size: 24px; }
 .testimonial p { color: var(--mute); font-size: 17px; }
-.arrows { display: flex; gap: 8px; margin-top: auto; }
-.arrows button { width: 44px; height: 44px; border: 1px solid var(--pine); border-radius: 50%; background: none; font: 500 18px var(--font); color: var(--pine); cursor: pointer; transition: background .2s, color .2s; }
+.arrows { position: absolute; left: clamp(24px, 3vw, 40px); bottom: clamp(24px, 3vw, 40px); display: flex; align-items: center; gap: 8px; }
+.arrows button { width: 44px; height: 44px; border: 1px solid var(--pine); border-radius: 50%; background: #fff; font: 500 18px var(--font); color: var(--pine); cursor: pointer; transition: background .2s, color .2s; }
 .arrows button:hover { background: var(--pine); color: #fff; }
-.testimonial__img { width: 100%; height: 100%; min-height: 320px; object-fit: cover; border-radius: var(--r); transition: opacity .4s; }
-.testimonial__img.is-fading { opacity: 0; }
+.dots { display: flex; gap: 6px; margin-left: 10px; }
+.dots i { width: 8px; height: 8px; border-radius: 50%; background: var(--line); transition: background .3s, width .3s; }
+.dots .is-on { background: var(--pine); width: 22px; border-radius: 4px; }
+.testimonial__img { width: 100%; height: 100%; min-height: 320px; object-fit: cover; border-radius: var(--r); }
+@media (prefers-reduced-motion: reduce) { .testimonial__track { transition: none; } }
 
 .lead { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(24px, 5vw, 64px); align-items: start; }
 .lead h2 + .lede { margin-top: 12px; }
@@ -290,7 +295,8 @@ dd { font-size: clamp(20px, 2.2vw, 26px); font-weight: 600; overflow-wrap: anywh
   .hero__panel strong { font-size: 16px; }
   .hero__tabs button { padding: 8px 12px; font-size: 13px; }
   .sec__side { align-items: flex-start; text-align: left; }
-  .listings, .blogs, .lifestyle, .split, .paths, .calc, .ticks, .testimonial, .lead, .fomo, .mg, .constrip { grid-template-columns: 1fr; }
+  .listings, .blogs, .lifestyle, .split, .paths, .calc, .ticks, .testimonial__slide, .lead, .fomo, .mg, .constrip { grid-template-columns: 1fr; }
+  .testimonial__img { min-height: 220px; }
   .listings .listing:last-child, .blogs .blog:last-child, .lifestyle .life:last-child { grid-column: auto; }
   .facts { grid-template-columns: 1fr 1fr; }
   .facts strong { font-size: 26px; }
@@ -485,3 +491,9 @@ button.hero__card:hover { background: rgba(255,255,255,.95); }
 .lead__done[hidden] { display: none; }
 .lead > div:first-child { align-items: flex-start; }
 .lead > div:first-child .lead__img { align-self: stretch; }
+
+/* closed modals must not render in the page */
+.dlg:not([open]) { display: none; }
+
+/* anything with the hidden attribute stays hidden, whatever its display rule */
+[hidden] { display: none !important; }
