@@ -13,6 +13,9 @@ Last updated: 2026-10-31. Update this file whenever work is merged to `main`.
 
 | PR | Merged | What changed |
 |---|---|---|
+| [#16](https://github.com/MubasshirrKan/lakeside-pavilion-preview/pull/16) | 2026-10-31 | Admin: Manual payments tab with statement upload, scripted matching demo and approvals; 20 seeded receipts |
+| [#15](https://github.com/MubasshirrKan/lakeside-pavilion-preview/pull/15) | 2026-10-31 | New design: readable hero proof strip on phones |
+| [#14](https://github.com/MubasshirrKan/lakeside-pavilion-preview/pull/14) | 2026-10-31 | Handoff and request log for #13 |
 | [#13](https://github.com/MubasshirrKan/lakeside-pavilion-preview/pull/13) | 2026-10-31 | New design: client headline, news and notice box, community, affiliate section, offer notifications, icon set, no generated faces |
 | [#12](https://github.com/MubasshirrKan/lakeside-pavilion-preview/pull/12) | 2026-10-31 | Handoff and request log for #11 |
 | [#11](https://github.com/MubasshirrKan/lakeside-pavilion-preview/pull/11) | 2026-10-30 | New design: sliding hero selector, fixed Invest Now on phones, Talk to Sales modal, phone modal layout |
@@ -104,3 +107,14 @@ Every "Talk to Sales" on the new page opens a modal that takes a full name and p
 - **No generated human faces**: the client's rule. Management photo regenerated with backs to camera, contact photo swapped to the lobby, proof strips use project thumbnails. Exception, at the client's request: reviewer headshots and the "Early investors" strip use the main site's portraits (`/img/avatar-*.webp`). Two main-site photos still contain a tiny distant figure (`interior-coffee`, `interior-pool`); regenerate if the rule is applied strictly.
 - **Icon set**: `site/public/v2/icons/*.png`, one generated sheet cut into 12 transparent icons, used on the Why cards, community cards, referral section and the Live status and large-investor tags. The trust strip keeps its glyphs by the client's choice.
 - Also: hero tabs fixed (a stale handler collapsed the panels), Large investor card lists all eight benefits, How it works fixed at tablet width, live sheen and pulse on the progress bar, animated hammer, stepped price curve on the fomo card, detailed example reviews (still to be replaced by real ones), phone nav with Invest Now in the bar and the language toggle in the menu.
+
+## Payment reconciliation demo (31 October 2026, PR #16)
+
+The client asked how the system copes with several transactions under the same name at the same time. The answer shown in the admin console: matching is done on the transaction id printed on the receipt and in the bank statement, never on name, time or amount.
+
+- **Where:** Management Console → Payments → **Manual payments** tab (`/app/admin/payments`). Component `app/src/admin/features/payments/ManualPayments.tsx`.
+- **Seed data:** `app/src/data/manualReceipts.ts` (generated from `scratchpad/receipts/data.py` in the working session) defines 20 bank-transfer receipts; `buildManualReceipts` in `seed.ts` creates 19 investors, 20 orders (status verifying) and 20 payments awaiting verification with `slipDataUrl` under `/uploads/receipts/`. Five receipts are "Md. Rafiqul Islam" at exactly 11:42:17; two of those come from the same account with the same amount (one investor, two transfers). `SCHEMA_VERSION` went 5 → 6 so existing browsers reseed.
+- **Images:** `app/public/uploads/receipts/rcpt-01..20.webp` are rendered HTML (three fictional banks: Shapla Digital Bank, Doyel Commerce Bank, Sundarban Trust Bank; logos generated with GPT Image 2) so the transaction ids are exact. No real bank's branding is used. `statement-sample.webp` is the collection-account statement (Shapla Digital Bank, A/C 1501-2034-5678-901): the 20 credits plus one unrelated credit and one fee line.
+- **The demo is scripted.** Uploading any image or PDF starts a timed animation (read statement → extract 22 rows → read 20 receipts → match). Nothing is OCR'd; the rows come from `manualReceipts.ts`. The result table then lets a finance user approve each payment through the real `verifyPayment` action (orders confirm, shares allot). Amounts are all below the ৳5,00,000 maker-checker threshold so one approval completes.
+- **Client files:** the same 20 receipts (JPG), the statement (PDF and PNG) and `receipts-index.csv` were saved to the user's `~/Downloads/Lakeside payment demo/` folder for the demo; they are not in the repository.
+- Real OCR, real statement parsing and duplicate detection against the bank feed are not built; this is the presentation of the approach.

@@ -7,10 +7,11 @@ import { useT } from '@/i18n/useT';
 import { PAYMENT_METHOD_INFO, settingsOf, usePlatform, useReady, type Payment, type PaymentMethod, type PaymentStatus } from '@/data';
 import { AgeBadge, MakerCheckerBadge, PageLoading, QueueTable, RoleGate, StatusChip, makerCheckerState, personName, useFmt, useStaff } from '@/admin/features/shared';
 import { checkReference } from '@/admin/features/payments/referenceCheck';
+import { ManualPayments, isManualReceipt } from '@/admin/features/payments/ManualPayments';
 import { Button } from '@/components/ui';
 
-type StatusTab = 'awaiting_verification' | 'verified' | 'rejected' | 'refunded' | 'all';
-const TABS: StatusTab[] = ['awaiting_verification', 'verified', 'rejected', 'refunded', 'all'];
+type StatusTab = 'awaiting_verification' | 'verified' | 'rejected' | 'refunded' | 'all' | 'manual';
+const TABS: StatusTab[] = ['awaiting_verification', 'manual', 'verified', 'rejected', 'refunded', 'all'];
 const SLA_HOURS = 24;
 
 export default function PaymentsPage() {
@@ -29,8 +30,11 @@ export default function PaymentsPage() {
   const all = useMemo(() => Object.values(s.payments).sort((a, b) => a.submittedAt.localeCompare(b.submittedAt)), [s.payments]);
   const awaiting = useMemo(() => all.filter((p) => p.status === 'awaiting_verification'), [all]);
   const counts = useMemo(() => {
-    const c: Record<StatusTab, number> = { awaiting_verification: 0, verified: 0, rejected: 0, refunded: 0, all: all.length };
-    for (const p of all) c[p.status as PaymentStatus]++;
+    const c: Record<StatusTab, number> = { awaiting_verification: 0, verified: 0, rejected: 0, refunded: 0, all: all.length, manual: 0 };
+    for (const p of all) {
+      c[p.status as PaymentStatus]++;
+      if (isManualReceipt(p) && p.status === 'awaiting_verification') c.manual++;
+    }
     return c;
   }, [all]);
   const slaBreaches = awaiting.filter((p) => Date.now() - new Date(p.submittedAt).getTime() > SLA_HOURS * 3_600_000).length;
@@ -40,7 +44,7 @@ export default function PaymentsPage() {
 
   const rows = useMemo(() => {
     const needle = q.trim().toLowerCase();
-    const base = tab === 'all' ? [...all].sort((a, b) => b.submittedAt.localeCompare(a.submittedAt)) : tab === 'awaiting_verification' ? awaiting : all.filter((p) => p.status === tab).sort((a, b) => b.submittedAt.localeCompare(a.submittedAt));
+    const base = tab === 'all' || tab === 'manual' ? [...all].sort((a, b) => b.submittedAt.localeCompare(a.submittedAt)) : tab === 'awaiting_verification' ? awaiting : all.filter((p) => p.status === tab).sort((a, b) => b.submittedAt.localeCompare(a.submittedAt));
     return base.filter((p) => {
       if (method !== 'all' && p.method !== method) return false;
       if (aboveOnly && p.amount < settings.makerCheckerThreshold) return false;
@@ -125,8 +129,11 @@ export default function PaymentsPage() {
         <KpiTile size="sm" label={t('adminA.payments.verifiedTotal')} value={fmt.num(counts.verified)} hint={t('adminA.payments.rejectedCount', { count: fmt.num(counts.rejected) })} />
       </section>
 
-      <Tabs<StatusTab> size="sm" value={tab} onChange={setTab} className="mb-3" items={TABS.map((v) => ({ value: v, label: v === 'all' ? t('common.all') : t(`status.${v}`), count: fmt.num(counts[v]) }))} />
+      <Tabs<StatusTab> size="sm" value={tab} onChange={setTab} className="mb-3" items={TABS.map((v) => ({ value: v, label: v === 'all' ? t('common.all') : v === 'manual' ? t('adminA.payments.manual.tab') : t(`status.${v}`), count: fmt.num(counts[v]) }))} />
 
+      {tab === 'manual' ? (
+        <ManualPayments />
+      ) : (
       <QueueTable<Payment>
         rows={rows}
         columns={columns}
@@ -146,6 +153,7 @@ export default function PaymentsPage() {
         caption={t('admin.payments')}
         pageSize={20}
       />
+      )}
     </>
   );
 }
