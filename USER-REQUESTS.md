@@ -251,6 +251,14 @@ Merged in PR #11.
 
 ---
 
+## 34 — New design: headline, news, community, referral, notifications, icons, no faces
+
+"the texts are so ai, write with neogpt astra to write human type hook line" · "hero line: ঢাকা পূর্বাচলে ফাইভ স্টার হোটেলে হালাল ইনভেস্টমেন্টের সুযোগ" · "add a section on top for latest news section a box for recent public notice" · "add a section focusing the community … united we can make this successful, proper communication option for the people, transparency" · "put the translate button under the burger menu and put the button there" · "when menu is active put a dark overlay" · "there is affiliate option in our site so write a section about that, per referal 1000 tk gift, generate photo" · "for phone show iphone style notification and on c show notification like windows with a contact us button … লাকি কাস্টমার হিসেবে শুধুমাত্র আপনার জন্য বিশেষ অফার এর ব্যবস্থা করা হবে" · "in the notification show random news" · "no visible human face in the site of ai generated" · "use actual human head shot here no problem" (reviews) · "generate custom icon with gpt based on the site" · "previous icons were good here" (trust strip) · "add a price increase animation, like a curve is increasing" · "use the red marked path" · "add dettails of lakeside club" · "generate relevant image winner type" (offer modal)
+
+Merged in PR #13.
+
+---
+
 ## Standing environment instructions from the user
 
 - Models run on Azure AI Foundry, not directly on OpenAI.
