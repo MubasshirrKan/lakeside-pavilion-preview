@@ -667,7 +667,8 @@ body.menu-open .float { display: none; }
 .refer__calc output { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; font-size: 14px; color: var(--mute); }
 .refer__calc output strong { font-size: 26px; font-weight: 600; color: var(--pine); }
 .refer .hero__cta { margin-top: 24px; }
-@media (max-width: 1080px) { .refer { grid-template-columns: 1fr; } .refer__img { max-width: 640px; } }
+@media (max-width: 1080px) { .refer { grid-template-columns: 1fr 1fr; gap: 24px; align-items: start; } .refer__body h2 { font-size: clamp(26px, 3.2vw, 34px); } .refer__cap b { font-size: 20px; } }
+@media (max-width: 767px) { .refer { grid-template-columns: 1fr; } }
 @media (max-width: 767px) { .refer__cap { bottom: 12px; padding: 8px 12px; border-radius: 12px; } .refer__cap--l { left: 12px; } .refer__cap--r { right: 12px; } .refer__cap b { font-size: 18px; } .refer__cap small { font-size: 11px; } .refer .hero__cta .btn { width: 100%; } }
 
 /* lucky-customer notification: Windows-style toast on desktop, iOS banner on phones */
