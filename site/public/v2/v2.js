@@ -33,7 +33,7 @@ const bn = {
   'why.tag': 'কেন লেকসাইড প্যাভিলিয়ন', 'why.title': 'রাজধানীতে একটি বাস্তব সম্পদ, যার আয় আপনি বুঝিয়ে বলতে পারেন।', 'why.lede': 'ঢাকায় জমি দুর্লভ, আর পূর্বাচলেই শহর বাড়ছে। এটি তার একটি অংশ ধরে রাখার আপনার উপায়।', 'why.1': 'ঢাকায় প্রকৃত সম্পত্তির মালিক হোন', 'why.1b': 'প্রতিটি প্রপার্টি শেয়ারে রাজধানীর লেকপাড়ের পাঁচ তারকা কমপ্লেক্সের 50 বর্গফুট, আপনার নামে।', 'why.2': 'বছরে 11% পর্যন্ত আয়', 'why.2b': 'কোম্পানির বিনিয়োগকারীরা প্রকল্প সম্পন্ন হওয়া পর্যন্ত বছরে 9%–11% পান। প্রপার্টি শেয়ারহোল্ডাররা হোটেল চালু হলে বছরে 9%–11% পান।', 'why.3': 'হালাল আয়', 'why.3b': 'মুনাফা আসে একটি চালু হোটেল ও শপিং কমপ্লেক্স থেকে, যা হালাল আয় হিসেবে আপনার সাথে ভাগ করা হয়।', 'why.4': 'ছোট করে শুরু, বা 10% সাশ্রয়', 'why.4b': '৳10,000 দিয়ে শুরু করুন, প্রপার্টি শেয়ার কিস্তিতে নিন, অথবা একবারে পরিশোধ করে ৳49,500 সাশ্রয় করুন।',
   'how.tag': 'কীভাবে কাজ করে', 'how.title': 'সাইন-আপ থেকে প্রথম রিটার্ন, তিন ধাপে।', 'how.cta': 'অ্যাকাউন্ট খুলুন', 'how.1': 'নিবন্ধন ও যাচাই', 'how.1b': 'মোবাইল নম্বর দিয়ে সাইন আপ করুন, এনআইডি বা পাসপোর্টে কেওয়াইসি সম্পন্ন করুন, নমিনি যোগ করুন।', 'how.2': 'ইউনিট বা শেয়ার বেছে নিন', 'how.2b': 'কোম্পানিতে ৳10,000-এর ইউনিট, অথবা ৳4,95,000-এর প্রপার্টি শেয়ার নিন, বিকাশ, নগদ, কার্ড বা ব্যাংকে পরিশোধ করুন।', 'how.3': 'ড্যাশবোর্ডে অনুসরণ করুন', 'how.3b': 'একই ইনভেস্টর ড্যাশবোর্ডে নির্মাণ, কাগজপত্র ও আপনার রিটার্ন দেখুন, মাসিক প্রকৌশলী প্রতিবেদনসহ।',
   'faq.tag': 'প্রশ্ন', 'faq.title': 'প্রায়ই জিজ্ঞাসা। সহজ উত্তর।', 'faq.lede': 'আরও কিছু জানতে চ্যাটে জিজ্ঞেস করুন বা নিচে নম্বর দিন।', 'faq.q1': 'সর্বনিম্ন কত বিনিয়োগ করা যায়?', 'faq.a1': '৳10,000, কোম্পানি বিনিয়োগের এক ইউনিট। যখন খুশি ৳10,000-এর ইউনিট যোগ করতে পারেন, ৳4,90,000 পর্যন্ত।', 'faq.q2': 'রিটার্ন কি নিশ্চিত?', 'faq.a2': 'না। দেখানো হারগুলো প্রতিটি অপশনের শর্ত, নিশ্চয়তা নয়। প্রপার্টি শেয়ারের মুনাফা 9%–11% সীমার মধ্যে ম্যানেজমেন্ট নির্ধারণ করে এবং তা শুরু হয় প্রকল্প সম্পন্ন হয়ে চালু হওয়ার পর।', 'faq.q3': 'দুটি অপশনের পার্থক্য কী?', 'faq.a3': '৳10,000 অপশন কোম্পানিতে বিনিয়োগ: প্রকল্প সম্পন্ন হওয়া পর্যন্ত বছরে 9%–11%, সম্পত্তির মালিকানা নেই, সম্পন্নের পর রিটার্ন নেই। প্রপার্টি শেয়ার হলো সম্পত্তির 50 বর্গফুটের মালিকানা, হোটেল চালু হলে বছরে 9%–11% মুনাফাসহ।', 'faq.q4': 'প্রপার্টি শেয়ার কি কিস্তিতে নেওয়া যায়?', 'faq.a4': 'হ্যাঁ। ৳4,95,000 নিয়মিত মূল্যে কিস্তির সুবিধা আছে। পুরো টাকা একবারে দিলে 10% ছাড়ে শেয়ারের মূল্য ৳4,45,500।', 'faq.q5': 'আমি বিদেশে থাকি। বিনিয়োগ করতে পারব?', 'faq.a5': 'হ্যাঁ। প্রবাসী বাংলাদেশিরা পাসপোর্টে কেওয়াইসি সম্পন্ন করে ব্যাংকিং চ্যানেলে বিনিয়োগ করেন।', 'faq.q6': 'নির্মাণ কীভাবে অনুসরণ করব?', 'faq.a6': 'এই পাতার ও আপনার ড্যাশবোর্ডের লাইভ অবস্থা আসে মাসিক স্বাধীন প্রকৌশলী প্রতিবেদন থেকে।',
-  'chat.sub': 'সাধারণত কয়েক মিনিটে উত্তর দেয়', 'chat.btn': 'আমাদের সাথে চ্যাট করুন', 'chat.ph': 'একটি বার্তা লিখুন', 'dt.tag': 'কোম্পানিতে বিনিয়োগ',
+  'chat.sub': 'সাধারণত কয়েক মিনিটে উত্তর দেয়', 'chat.btn': 'আমাদের সাথে চ্যাট করুন', 'chat.ph': 'একটি বার্তা লিখুন', 'dt.tag': 'কোম্পানিতে বিনিয়োগ', 'sl.tag': '৳5 কোটির বেশি', 'sl.title': 'সেলস টিমের সাথে কথা বলুন', 'sl.lede': 'নাম ও ফোন নম্বর দিন, ৳5 কোটির বেশি বিনিয়োগ নিয়ে আমাদের সেলস টিম আপনাকে কল করবে।', 'sl.cta': 'সেলস টিমকে কল করতে বলুন', 'sl.err': 'অনুগ্রহ করে নাম ও ফোন নম্বর দিন।', 'sl.okT': 'ধন্যবাদ।', 'sl.ok': 'আমাদের সেলস টিম আপনার সাথে যোগাযোগ করবে।',
   'dl.tag': 'ডাউনলোড', 'dl.title': 'বিস্তারিত সাথে নিয়ে যান।', 'dl.lede': 'তিনটি সংক্ষিপ্ত পিডিএফ: ব্রোশিওর, বিনিয়োগকারী নির্দেশিকা ও কাগজপত্রের চেকলিস্ট।', 'dl.1': 'ব্রোশিওর', 'dl.1b': 'প্রকল্প, টাওয়ার আর বিনিয়োগের দুটি পথ।', 'dl.2': 'লেকসাইড প্যাভিলিয়ন বিনিয়োগকারী নির্দেশিকা', 'dl.2b': 'ইউনিট, শেয়ার, রিটার্ন ও সময়রেখা, সহজ ভাষায়।', 'dl.3': 'কাগজপত্রের চেকলিস্ট', 'dl.3b': 'প্রপার্টি শেয়ারের প্রতিটি নথি ও ধাপ, ক্রমানুসারে।', 'dl.btn': 'পিডিএফ ডাউনলোড',
   'gate.tag': 'ডাউনলোড', 'gate.lede': 'আপনার সাথে যোগাযোগের তথ্য দিন, পিডিএফ ডাউনলোড শুরু হবে।', 'gate.cta': 'এখনই ডাউনলোড করুন', 'gate.okT': 'আপনার ডাউনলোড শুরু হয়েছে।', 'gate.ok': 'শুরু না হলে', 'gate.link': 'এখানে ক্লিক করুন', 'gate.ok2': 'আমরাও যোগাযোগ করব।',
   'rg.tag': 'প্রপার্টি শেয়ার', 'rg.title': 'লেকসাইড প্যাভিলিয়নে বিনিয়োগ করতে নিবন্ধন করুন।', 'rg.lede': 'বিনামূল্যে অ্যাকাউন্ট খুলুন, এনআইডি বা পাসপোর্টে কেওয়াইসি সম্পন্ন করুন, আর ড্যাশবোর্ড থেকে আপনার প্রপার্টি শেয়ার সংরক্ষণ করুন।', 'rg.1': 'প্রতি শেয়ার ৳495,000, অথবা একবারে পরিশোধে ৳445,500', 'rg.2': 'ঢাকায় 50 বর্গফুট প্রকৃত সম্পত্তি, প্রায় 0.020 ডেসিমাল', 'rg.3': 'কিস্তিতে পরিশোধের সুবিধা আছে', 'rg.4': 'প্রকল্প সম্পন্নের পর ম্যানেজমেন্ট নির্ধারিত 9%–11% বার্ষিক হালাল মুনাফা', 'rg.5': 'লেকসাইড ক্লাবে প্রবেশাধিকার এবং হোটেল চালু হলে 2 রাত বিনামূল্যে থাকা', 'rg.cta': 'অ্যাকাউন্ট খুলুন', 'rg.signin': 'আমার অ্যাকাউন্ট আছে',
@@ -87,8 +87,21 @@ const video = $('hero-video');
 new IntersectionObserver(([e]) => { if (reduced) return; if (e.isIntersecting) video.play().catch(() => {}); else video.pause(); }, { threshold: .1 }).observe(video);
 if (reduced) video.pause();
 
-// Hero path tabs
+// Hero path selector: slides between the three options, auto-advances every 5 s, pauses on hover or focus
 const heroTabs = [...document.querySelectorAll('#hero-bar [role="tab"]')];
+let heroIx = 0, heroTimer = null, heroHold = false;
+function showHero(i) {
+  heroIx = (i + 3) % 3;
+  $('hero-track').style.transform = `translateX(-${heroIx * 100}%)`;
+  heroTabs.forEach((t, k) => { t.setAttribute('aria-selected', String(k === heroIx)); $(t.getAttribute('aria-controls')).setAttribute('aria-hidden', String(k !== heroIx)); });
+  [...$('hero-dots').children].forEach((d, k) => d.classList.toggle('is-on', k === heroIx));
+}
+const heroStart = () => { clearInterval(heroTimer); heroTimer = null; if (!reduced && !heroHold && !document.hidden) heroTimer = setInterval(() => showHero(heroIx + 1), 5000); };
+heroTabs.forEach((t, k) => t.addEventListener('click', () => { showHero(k); heroStart(); }));
+['mouseenter', 'focusin', 'touchstart'].forEach(ev => $('hero-bar').addEventListener(ev, () => { heroHold = true; clearInterval(heroTimer); }, { passive: true }));
+['mouseleave', 'focusout'].forEach(ev => $('hero-bar').addEventListener(ev, () => { heroHold = false; heroStart(); }));
+document.addEventListener('visibilitychange', heroStart);
+heroStart();
 heroTabs.forEach(t => t.addEventListener('click', () => heroTabs.forEach(o => { const on = o === t; o.setAttribute('aria-selected', on); $(o.getAttribute('aria-controls')).hidden = !on; })));
 
 // ৳10,000 units
@@ -244,6 +257,23 @@ $('gate-form').addEventListener('submit', e => {
   requestAnimationFrame(() => $('gate-ok').classList.add('is-on'));
 });
 
+// Talk to Sales: name and phone, stored as a lead for the sales team
+document.querySelectorAll('[data-sales]').forEach(b => b.addEventListener('click', () => {
+  $('sales-form').hidden = false; $('sales-form').reset(); $('sales-err').hidden = true;
+  $('sales-ok').hidden = true; $('sales-ok').classList.remove('is-on');
+  openDialog('sales');
+}));
+$('sales-form').addEventListener('submit', e => {
+  e.preventDefault();
+  const f = e.target, name = f.name.value.trim(), phone = f.phone.value.trim();
+  f.name.toggleAttribute('aria-invalid', !name); f.phone.toggleAttribute('aria-invalid', !phone);
+  $('sales-err').hidden = !!(name && phone);
+  if (!name || !phone) return;
+  try { const list = JSON.parse(localStorage.getItem('lp:leads') || '[]'); list.push({ id: 'lead_' + Date.now().toString(36), ts: new Date().toISOString(), source: 'v2', kind: 'talk-to-sales', lang, name, phone }); localStorage.setItem('lp:leads', JSON.stringify(list)); } catch {}
+  f.hidden = true; $('sales-ok').hidden = false;
+  requestAnimationFrame(() => $('sales-ok').classList.add('is-on'));
+});
+
 // Reveal once on entry, and count the fact numbers up once
 const revealer = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('is-in'); revealer.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px' });
 document.querySelectorAll('.reveal').forEach(el => revealer.observe(el));
@@ -300,7 +330,7 @@ const closeDialog = d => {
   d.classList.add('is-closing');
   d.addEventListener('animationend', () => { d.classList.remove('is-closing'); d.close(); }, { once: true });
 };
-['details', 'register', 'gate'].forEach(id => {
+['details', 'register', 'gate', 'sales'].forEach(id => {
   const d = $(id);
   d.addEventListener('close', () => { document.querySelector('.float').hidden = false; });
   d.addEventListener('cancel', e => { e.preventDefault(); closeDialog(d); });

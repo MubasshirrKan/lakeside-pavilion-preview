@@ -83,3 +83,7 @@ Later the same day: the management tabs swap their photo (`site/public/v2/mg-*.w
 The lead form now asks for an email and ends with a drawn tick. At the user's request the word "demo" no longer appears anywhere on the new page, so the example reviews read as real ones: the client must replace them with genuine reviews, or approve them, before launch.
 
 Also on the new page: the hero featured card opens a register-to-invest modal; a Downloads section offers three PDFs (`site/public/v2/docs/`, generated from the brief with reportlab) behind a short name, phone and email form, after which the file downloads and a tick confirms it. The PDFs are a preview edition and should be replaced by the client's designed versions.
+
+Hero path selector: the three options slide and auto-advance every 5 seconds; on phones the tabs are replaced by the option name inside each card and dots. Phones also get a fixed Invest Now button beside the WhatsApp and chat buttons.
+
+Every "Talk to Sales" on the new page opens a modal that takes a full name and phone number, as the brief asks, and stores it as a `talk-to-sales` lead. Modals on phones show a short image on top, a close button over it, and a scrolling body.
