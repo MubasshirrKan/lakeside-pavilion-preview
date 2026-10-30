@@ -375,7 +375,7 @@ dd { font-size: clamp(20px, 2.2vw, 26px); font-weight: 600; overflow-wrap: anywh
 .ico { width: 28px; height: 28px; object-fit: contain; flex: none; }
 .ico--l { width: 52px; height: 52px; }
 .ico--s { width: 20px; height: 20px; }
-.trust .ico { width: 30px; height: 30px; }
+.trust i { width: 26px; height: 26px; display: grid; place-items: center; border-radius: 50%; background: var(--lime); font-style: normal; font-size: 13px; }
 
 /* why invest */
 .why { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
