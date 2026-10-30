@@ -716,16 +716,16 @@ html[lang="bn"] .com__wm { bottom: -6px; }
 
 /* fomo: rising price curve */
 .fomo__price { position: relative; padding-right: 150px; }
-.curve { position: absolute; right: 18px; top: 18px; width: 120px; height: 70px; overflow: visible; }
-.curve__line { stroke-dasharray: 160; stroke-dashoffset: 160; animation: draw 4s ease-in-out infinite; }
-.curve__area { opacity: 0; animation: areaIn 4s ease-in-out infinite; }
-.curve__dot { opacity: 0; transform-origin: 116px 6px; animation: dotIn 4s ease-in-out infinite; }
-.curve__up { opacity: 0; animation: upIn 4s ease-in-out infinite; }
-@keyframes draw { 0% { stroke-dashoffset: 160; } 55%, 85% { stroke-dashoffset: 0; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+.curve { position: absolute; right: 20px; top: 18px; bottom: 18px; width: 124px; height: auto; overflow: visible; }
+.curve__line { stroke-dasharray: 320; stroke-dashoffset: 320; animation: draw 4.5s ease-in-out infinite; }
+.curve__area { opacity: 0; animation: areaIn 4.5s ease-in-out infinite; }
+.curve__dot { opacity: 0; transform-origin: 116px 8px; animation: dotIn 4.5s ease-in-out infinite; }
+.curve__up { opacity: 0; animation: upIn 4.5s ease-in-out infinite; }
+@keyframes draw { 0% { stroke-dashoffset: 320; } 55%, 85% { stroke-dashoffset: 0; } 100% { stroke-dashoffset: 0; opacity: 0; } }
 @keyframes areaIn { 0%, 40% { opacity: 0; } 60%, 85% { opacity: 1; } 100% { opacity: 0; } }
 @keyframes dotIn { 0%, 52% { opacity: 0; transform: scale(.4); } 58% { opacity: 1; transform: scale(1.5); } 65%, 85% { opacity: 1; transform: scale(1); } 100% { opacity: 0; } }
 @keyframes upIn { 0%, 58% { opacity: 0; transform: translateY(6px); } 66%, 85% { opacity: 1; transform: translateY(0); } 100% { opacity: 0; } }
-@media (max-width: 767px) { .fomo__price { padding-right: 24px; } .curve { position: static; width: 100%; height: 60px; margin-bottom: 6px; } }
+@media (max-width: 767px) { .fomo__price { padding-right: 24px; } .curve { position: static; width: 100%; height: 90px; margin-bottom: 6px; } }
 @media (prefers-reduced-motion: reduce) { .curve__line, .curve__area, .curve__dot, .curve__up { animation: none; opacity: 1; stroke-dashoffset: 0; } }
 
 /* temporary: button to show the offer notification on demand for testing */
