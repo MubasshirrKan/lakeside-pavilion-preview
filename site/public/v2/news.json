@@ -1,0 +1,119 @@
+{
+ "updated": "2026-10-31",
+ "notice": {
+  "date": "2026-10-31",
+  "en": {
+   "title": "Register to follow the project",
+   "body": "Public notices from management are posted here and on the notice board in your investor dashboard. Register to see paperwork, reports and the construction status as they are published."
+  },
+  "bn": {
+   "title": "প্রকল্পের খবর পেতে রেজিস্টার করুন",
+   "body": "ম্যানেজমেন্টের পাবলিক নোটিশ এখানে এবং আপনার ইনভেস্টর ড্যাশবোর্ডের নোটিশ বোর্ডে প্রকাশ করা হয়। কাগজপত্র, রিপোর্ট আর নির্মাণের অবস্থা প্রকাশের সাথে সাথে দেখতে রেজিস্টার করুন।"
+  }
+ },
+ "items": [
+  {
+   "date": "2026-10-31",
+   "link": "#large",
+   "en": {
+    "title": "Talk to Sales for investments above ৳5 crore",
+    "body": "Leave your name and phone number and the sales team calls you back."
+   },
+   "bn": {
+    "title": "৳5 কোটির বেশি বিনিয়োগে সেলস টিমের সাথে কথা বলুন",
+    "body": "নাম আর ফোন নম্বর দিন, সেলস টিম আপনাকে কল করবে।"
+   }
+  },
+  {
+   "date": "2026-10-30",
+   "link": "#downloads",
+   "en": {
+    "title": "Brochure, investor guide and paperwork checklist",
+    "body": "Three PDFs are now available to download from this page."
+   },
+   "bn": {
+    "title": "ব্রোশিওর, ইনভেস্টর গাইড ও কাগজপত্রের চেকলিস্ট",
+    "body": "তিনটি পিডিএফ এখন এই পেজ থেকে ডাউনলোড করা যাচ্ছে।"
+   }
+  },
+  {
+   "date": "2026-10-28",
+   "link": "#own",
+   "en": {
+    "title": "10% off when you pay upfront",
+    "body": "৳495,000 per share, or ৳445,500 when paid in full. Installments are also available."
+   },
+   "bn": {
+    "title": "একবারে পরিশোধে 10% ছাড়",
+    "body": "প্রতি শেয়ার ৳495,000, একবারে পরিশোধে ৳445,500। কিস্তির সুবিধাও আছে।"
+   }
+  }
+ ],
+ "toasts": [
+  {
+   "href": "#refer",
+   "en": {
+    "title": "Referral bonus paid",
+    "body": "Abed Rahman received ৳5,000 in referral bonus.",
+    "btn": "Refer and earn"
+   },
+   "bn": {
+    "title": "রেফারেল বোনাস পরিশোধ",
+    "body": "আবেদ রহমান রেফারেল বোনাস হিসেবে ৳5,000 পেলেন।",
+    "btn": "রেফার করে আয় করুন"
+   }
+  },
+  {
+   "href": "/app/register",
+   "en": {
+    "title": "A new milestone",
+    "body": "We just crossed ৳40,000,000 in total investment.",
+    "btn": "Invest Now"
+   },
+   "bn": {
+    "title": "নতুন মাইলফলক",
+    "body": "আমরা এইমাত্র মোট ৳40,000,000 বিনিয়োগ ছাড়িয়েছি।",
+    "btn": "বিনিয়োগ করুন"
+   }
+  },
+  {
+   "href": "#invest",
+   "en": {
+    "title": "Just now",
+    "body": "Farzana from Chattogram bought 3 units of the ৳10,000 option.",
+    "btn": "See the option"
+   },
+   "bn": {
+    "title": "এইমাত্র",
+    "body": "চট্টগ্রামের ফারজানা ৳10,000 অপশনে 3 ইউনিট কিনলেন।",
+    "btn": "অপশনটি দেখুন"
+   }
+  },
+  {
+   "href": "#own",
+   "en": {
+    "title": "Property share booked",
+    "body": "A property share was booked from Dhaka a few minutes ago.",
+    "btn": "See property shares"
+   },
+   "bn": {
+    "title": "প্রপার্টি শেয়ার বুক হলো",
+    "body": "কয়েক মিনিট আগে ঢাকা থেকে একটি প্রপার্টি শেয়ার বুক হলো।",
+    "btn": "প্রপার্টি শেয়ার দেখুন"
+   }
+  },
+  {
+   "href": "/app/register",
+   "en": {
+    "title": "Today",
+    "body": "12 new investors joined Lakeside Pavilion today.",
+    "btn": "Join them"
+   },
+   "bn": {
+    "title": "আজ",
+    "body": "আজ 12 জন নতুন বিনিয়োগকারী লেকসাইড প্যাভিলিয়নে যুক্ত হলেন।",
+    "btn": "যুক্ত হোন"
+   }
+  }
+ ]
+}
