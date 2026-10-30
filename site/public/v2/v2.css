@@ -481,3 +481,7 @@ button.hero__card:hover { background: rgba(255,255,255,.95); }
 @keyframes bd-in { from { opacity: 0; } }
 @keyframes bd-out { to { opacity: 0; } }
 @media (prefers-reduced-motion: reduce) { .dlg[open], .dlg[open]::backdrop, .dlg.is-closing, .dlg.is-closing::backdrop { animation: none; } }
+
+.lead__done[hidden] { display: none; }
+.lead > div:first-child { align-items: flex-start; }
+.lead > div:first-child .lead__img { align-self: stretch; }
