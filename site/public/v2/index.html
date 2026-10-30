@@ -59,7 +59,6 @@
         <b>৳495,000 <i aria-hidden="true">→</i></b>
       </div>
     </button>
-    <button class="hero__sound" id="sound" type="button" aria-pressed="false" aria-label="Pause video" data-t="hero.pause">Pause</button>
     <div class="hero__bar" id="hero-bar">
       <div class="hero__tabs" role="tablist" aria-label="Choose your path">
         <button role="tab" aria-selected="true" aria-controls="hp-1" id="ht-1" data-t="hero.t1">Invest</button>
@@ -162,7 +161,7 @@
           <div><dt data-t="inv.amount">You invest</dt><dd id="u-amount">৳10,000</dd></div>
           <div class="is-accent"><dt data-t="inv.rate">Annual return</dt><dd id="u-rate">9%</dd></div>
         </dl>
-        <div class="tiers" aria-hidden="true"><span data-tier="9" class="is-on"><b>9%</b> ≤ ৳1,00,000</span><span data-tier="10"><b>10%</b> ৳1,10,000–2,30,000</span><span data-tier="11"><b>11%</b> ৳2,40,000–4,90,000</span></div>
+        <div class="tiers" role="group" aria-label="Return tiers"><button type="button" data-tier="9" data-units="1" class="is-on"><b>9%</b> ৳10,000–100,000</button><button type="button" data-tier="10" data-units="11"><b>10%</b> ৳110,000–230,000</button><button type="button" data-tier="11" data-units="24"><b>11%</b> ৳240,000–490,000</button></div>
       </form>
       <div class="row">
         <a class="btn btn--dark" href="/app/register" data-t="cta.invest">Invest Now</a>

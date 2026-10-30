@@ -82,14 +82,10 @@ function setLang(next) {
   renderAll();
 }
 
-// Hero video: pause control, and stop playback while the hero is off screen
+// Hero video: plays while the hero is on screen, pauses off screen and for reduced motion
 const video = $('hero-video');
-let userPaused = false;
-const setSound = () => { $('sound').textContent = video.paused ? say('hero.play') : say('hero.pause'); $('sound').setAttribute('aria-pressed', String(video.paused)); };
-$('sound').addEventListener('click', () => { userPaused = !video.paused; if (video.paused) video.play().catch(() => {}); else video.pause(); setSound(); });
-new IntersectionObserver(([e]) => { if (userPaused || reduced) return; if (e.isIntersecting) video.play().catch(() => {}); else video.pause(); }, { threshold: .1 }).observe(video);
+new IntersectionObserver(([e]) => { if (reduced) return; if (e.isIntersecting) video.play().catch(() => {}); else video.pause(); }, { threshold: .1 }).observe(video);
 if (reduced) video.pause();
-video.addEventListener('play', setSound); video.addEventListener('pause', setSound);
 
 // Hero path tabs
 const heroTabs = [...document.querySelectorAll('#hero-bar [role="tab"]')];
@@ -103,10 +99,12 @@ function renderUnits() {
   $('u-n').textContent = num(units);
   $('u-amount').textContent = taka(a);
   $('u-rate').textContent = num(r) + '%';
-  document.querySelectorAll('.tiers span').forEach(s => s.classList.toggle('is-on', Number(s.dataset.tier) === r));
+  document.querySelectorAll('.tiers button').forEach(s => { const on = Number(s.dataset.tier) === r; s.classList.toggle('is-on', on); s.setAttribute('aria-pressed', String(on)); });
   document.querySelector('#units [data-step="-1"]').disabled = units <= 1;
   document.querySelector('#units [data-step="1"]').disabled = units >= 49;
 }
+// Clicking a tier sets the units to the first amount in that tier
+document.querySelectorAll('.tiers button').forEach(b => b.addEventListener('click', () => { units = Number(b.dataset.units); renderUnits(); }));
 document.querySelectorAll('#units [data-step]').forEach(b => b.addEventListener('click', () => { units = Math.min(49, Math.max(1, units + Number(b.dataset.step))); renderUnits(); }));
 
 // Property shares
@@ -203,7 +201,7 @@ $('chat-open').addEventListener('click', () => toggleChat($('chat').hidden));
 $('chat-close').addEventListener('click', () => toggleChat(false));
 $('wa').href = $('wa-foot').href = 'https://wa.me/' + WHATSAPP;
 
-function renderAll() { renderUnits(); renderShares(); renderStatus(); renderReview(); renderChat(); setSound(); }
+function renderAll() { renderUnits(); renderShares(); renderStatus(); renderReview(); renderChat(); }
 
 // Lead form: stored with the same key as the main site until a backend exists
 $('lead').addEventListener('submit', e => {
