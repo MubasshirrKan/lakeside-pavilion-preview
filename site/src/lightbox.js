@@ -5,7 +5,7 @@ export function initLightbox() {
   const dlg = document.getElementById('lightbox'); if (!dlg || !dlg.showModal) return;
   const img = document.getElementById('lightbox-img'), cap = document.getElementById('lightbox-cap'), idx = document.getElementById('lightbox-index');
   const vid = document.getElementById('lightbox-video'); const useVideo = VIDEO_OK && vid && vid.dataset.src;
-  const pics = [...document.querySelectorAll('#wall-grid picture')];
+  const pics = [...document.querySelectorAll('#wall-grid picture'), ...document.querySelectorAll('.gallery__tile picture')];   // wall first: index 0 is the lobby video
   const items = pics.map(p => { const i = p.querySelector('img'); const webp = [...p.querySelectorAll('source')].find(s => s.type === 'image/webp'); const best = webp ? webp.srcset.split(',').map(s => s.trim().split(' ')).sort((a, b) => Number(b[1]) - Number(a[1]))[0][0] : i.currentSrc || i.src; return { src: best, alt: i.alt }; });
   let cur = 0;
   const show = n => {
