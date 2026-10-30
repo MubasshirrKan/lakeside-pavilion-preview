@@ -21,11 +21,12 @@
     <a href="#progress" data-t="nav.progress">Progress</a>
     <a href="#management" data-t="nav.management">Management</a>
     <a href="#contact" data-t="nav.contact">Contact</a>
+    <button class="nav__lang nav__lang--menu" id="lang-m" type="button">বাংলা</button>
   </nav>
   <div class="nav__right">
     <button class="nav__lang" id="lang" type="button">বাংলা</button>
     <a class="nav__signin" href="/app/login" data-t="nav.signin">Sign in</a>
-    <a class="btn btn--dark nav__cta" href="/app/register" data-t="cta.invest">Invest Now</a>
+    <a class="btn btn--dark nav__cta" href="/app/register" data-t="nav.cta">Invest Now</a>
     <button class="nav__menu" id="menu" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Menu"><span></span><span></span></button>
   </div>
 </header>
@@ -101,6 +102,19 @@
   <li><i aria-hidden="true">✓</i><span data-t="tr.5">Clear paperwork</span></li>
   <li><i aria-hidden="true">◔</i><span data-t="tr.6">Monthly engineer's reports</span></li>
 </ul>
+
+<section class="news reveal" id="news" aria-labelledby="news-h">
+  <div class="news__notice">
+    <p class="eyebrow" data-t="news.nEb">Public notice</p>
+    <h3 id="news-h" data-t="news.nTitle">For visitors and investors</h3>
+    <div class="news__body" id="notice-box"></div>
+    <a class="btn btn--glass" href="/app/community/notices" data-t="news.all">All notices <i aria-hidden="true">↗</i></a>
+  </div>
+  <div class="news__list">
+    <div class="news__head"><p class="tag" data-t="news.tag">Latest news</p><small><span data-t="news.updated">Updated</span> <time id="news-updated"></time></small></div>
+    <ul id="news-items"></ul>
+  </div>
+</section>
 
 <section class="sec" id="options">
   <div class="sec__head reveal">
@@ -288,6 +302,16 @@
   <div><p class="tag tag--light" data-t="club.tag">For shareholders</p><h2 data-t="club.title">The Lakeside Club.</h2><p data-t="club.lede">Your share opens the door, and the tea and coffee are on us.</p></div>
 </section>
 
+<section class="sec sec--tint" id="community">
+  <div class="sec__head reveal"><div><p class="tag" data-t="com.tag">Our community</p><h2 data-t="com.title">United, we make this project succeed.</h2></div><p class="lede" data-t="com.lede">Every investor, from ৳10,000 to ৳5 crore, is part of one community around one building. We keep every channel open and every number visible, because this only works when we all trust it.</p></div>
+  <div class="com">
+    <article class="com__card reveal"><i aria-hidden="true">☍</i><h3 data-t="com.1">One community</h3><p data-t="com.1b">Investors and shareholders share the same notice board, the same reports and the same dashboard. Big or small, everyone hears the same news at the same time.</p><a class="linkish" href="#news" data-t="com.notices">Read the notices →</a></article>
+    <article class="com__card com__card--dark reveal"><i aria-hidden="true">☏</i><h3 data-t="com.2">Always reachable</h3><p data-t="com.2b">Questions should not wait. Message us on WhatsApp, chat right here, or ask for a call back. Inside the dashboard you can open a support ticket, and every notice reaches you by SMS and email.</p><div class="com__links"><a class="btn btn--glass" id="com-wa" href="#" target="_blank" rel="noopener">WhatsApp</a><button class="btn btn--glass" type="button" data-chat data-t="com.chat">Chat</button><a class="btn btn--glass" href="#contact" data-t="com.call">Call me back</a></div></article>
+    <article class="com__card reveal"><i aria-hidden="true">◎</i><h3 data-t="com.3">Nothing hidden</h3><p data-t="com.3b">The construction status, the monthly engineer's report, the paperwork checklist and today's share price are published for everyone, and every notice stays on record.</p><a class="linkish" href="#progress" data-t="com.status">See the live status →</a></article>
+  </div>
+  <div class="com__cta reveal"><p data-t="com.ctaT">Join the people building Lakeside Pavilion.</p><a class="btn btn--dark" href="/app/register" data-t="com.join">Join the community</a></div>
+</section>
+
 <section class="sec" id="progress">
   <div class="sec__head reveal">
     <div><p class="tag"><i class="dot"></i><span data-t="st.tag">Live status</span></p><h2 data-t="st.title">Where the building is today.</h2></div>
@@ -419,7 +443,7 @@
       <a class="btn btn--glass" href="/app/register" data-t="cta.invest">Invest Now</a>
     </div>
     <nav aria-label="Invest"><h4 data-t="foot.h1">Invest</h4><a href="#invest" data-t="foot.l1">৳10,000 option</a><a href="#own" data-t="foot.l2">Property shares</a><a href="#large" data-t="foot.l3">Large investors</a><a href="#paths" data-t="foot.l4">Compare the two options</a><a href="#downloads" data-t="foot.l5">Brochure and guides</a></nav>
-    <nav aria-label="Project"><h4 data-t="foot.h2">Project</h4><a href="#project" data-t="foot.l6">Project details</a><a href="#inside" data-t="foot.l7">Explore the building</a><a href="/viewer/" data-t="cta.3d">View the 3D model</a><a href="#progress" data-t="foot.l8">Construction status</a><a href="#management" data-t="foot.l9">Management</a><a href="#faq" data-t="foot.l10">Questions</a></nav>
+    <nav aria-label="Project"><h4 data-t="foot.h2">Project</h4><a href="#project" data-t="foot.l6">Project details</a><a href="#inside" data-t="foot.l7">Explore the building</a><a href="/viewer/" data-t="cta.3d">View the 3D model</a><a href="#progress" data-t="foot.l8">Construction status</a><a href="#news" data-t="foot.l9">News and notices</a><a href="#community" data-t="foot.l10">Community</a><a href="#management" data-t="foot.l9">Management</a><a href="#faq" data-t="foot.l10">Questions</a></nav>
     <nav aria-label="Account"><h4 data-t="foot.h3">Account</h4><a href="/app/register" data-t="foot.l11">Create an account</a><a href="/app/login" data-t="nav.signin">Sign in</a><a href="#contact" data-t="foot.l12">Request a call</a><a id="wa-foot" href="#" target="_blank" rel="noopener">WhatsApp</a><a href="/" data-t="foot.old">Current design</a></nav>
   </div>
   <div class="foot__bottom">
