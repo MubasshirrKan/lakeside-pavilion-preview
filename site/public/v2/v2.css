@@ -226,7 +226,8 @@ dd { font-size: clamp(20px, 2.2vw, 26px); font-weight: 600; overflow-wrap: anywh
 .steps li::before { content: counter(s); flex: none; width: 30px; height: 30px; display: grid; place-items: center; border-radius: 50%; background: var(--pine); color: #fff; font-size: 13px; }
 
 .mg { display: grid; grid-template-columns: 1.2fr 1fr; gap: 24px; align-items: stretch; }
-.mg img { width: 100%; height: 100%; min-height: 300px; object-fit: cover; border-radius: var(--r); }
+.mg img { width: 100%; height: 100%; min-height: 300px; object-fit: cover; border-radius: var(--r); transition: opacity .25s; }
+.mg img.is-fading { opacity: 0; }
 .tabs { display: flex; gap: 8px; margin-bottom: 20px; flex-wrap: wrap; }
 .tabs button { padding: 8px 22px; border: 1px solid var(--pine); border-radius: 99px; background: none; font: 500 15px var(--font); color: var(--ink); cursor: pointer; transition: background .2s, color .2s; }
 .tabs [aria-selected="true"] { background: var(--pine); color: #fff; }
@@ -339,7 +340,8 @@ dd { font-size: clamp(20px, 2.2vw, 26px); font-weight: 600; overflow-wrap: anywh
 .faqs summary::-webkit-details-marker { display: none; }
 .faqs summary::after { content: '+'; position: absolute; right: 0; top: 12px; width: 28px; height: 28px; display: grid; place-items: center; border-radius: 50%; background: var(--tint); color: var(--pine); font-weight: 500; transition: transform .25s; }
 .faqs details[open] summary::after { content: '−'; transform: rotate(180deg); }
-.faqs details p { padding: 0 0 18px; color: var(--mute); font-size: 15px; }
+.faqs details p { padding: 0 0 18px; color: var(--mute); font-size: 15px; overflow: hidden; }
+.faqs details.is-anim p { pointer-events: none; }
 
 /* floating widget: WhatsApp and chat */
 .float { position: fixed; z-index: 60; right: 16px; bottom: 16px; display: flex; align-items: center; gap: 10px; }
