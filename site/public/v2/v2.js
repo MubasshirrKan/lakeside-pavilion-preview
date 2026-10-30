@@ -252,7 +252,8 @@ document.querySelectorAll('.faqs details').forEach(d => {
     }
   });
 });
-$('details-open').addEventListener('click', () => $('details').showModal());
+$('details-open').addEventListener('click', () => { toggleChat(false); document.querySelector('.float').hidden = true; $('details').showModal(); });
+$('details').addEventListener('close', () => { document.querySelector('.float').hidden = false; });
 
 let saved = null;
 try { saved = localStorage.getItem('lp:lang'); } catch {}
