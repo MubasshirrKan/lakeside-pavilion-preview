@@ -281,8 +281,21 @@ document.querySelectorAll('.faqs details').forEach(d => {
     }
   });
 });
-const openDialog = id => { toggleChat(false); document.querySelector('.float').hidden = true; $(id).showModal(); };
-['details', 'register', 'gate'].forEach(id => $(id).addEventListener('close', () => { document.querySelector('.float').hidden = false; }));
+const openDialog = id => { toggleChat(false); document.querySelector('.float').hidden = true; $(id).classList.remove('is-closing'); $(id).showModal(); };
+// Close with the exit animation: the native close (×, Escape, method="dialog") is intercepted and replayed after the animation
+const closeDialog = d => {
+  if (d.classList.contains('is-closing')) return;
+  if (reduced) { d.close(); return; }
+  d.classList.add('is-closing');
+  d.addEventListener('animationend', () => { d.classList.remove('is-closing'); d.close(); }, { once: true });
+};
+['details', 'register', 'gate'].forEach(id => {
+  const d = $(id);
+  d.addEventListener('close', () => { document.querySelector('.float').hidden = false; });
+  d.addEventListener('cancel', e => { e.preventDefault(); closeDialog(d); });
+  d.querySelectorAll('form[method="dialog"]').forEach(f => f.addEventListener('submit', e => { e.preventDefault(); closeDialog(d); }));
+  d.addEventListener('click', e => { if (e.target === d) closeDialog(d); });   // click on the backdrop
+});
 $('details-open').addEventListener('click', () => openDialog('details'));
 $('card-open').addEventListener('click', () => openDialog('register'));
 

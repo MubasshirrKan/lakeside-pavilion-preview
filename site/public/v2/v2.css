@@ -470,3 +470,14 @@ button.hero__card:hover { background: rgba(255,255,255,.95); }
 
 /* fact numbers made of several counted parts keep the big size */
 .facts strong span { font: inherit; color: inherit; }
+
+/* modal open and close animation: fade and scale, backdrop fades with it */
+.dlg[open] { animation: dlg-in .3s cubic-bezier(.2,.9,.3,1.2); }
+.dlg[open]::backdrop { animation: bd-in .3s ease; }
+.dlg.is-closing { animation: dlg-out .22s ease forwards; pointer-events: none; }
+.dlg.is-closing::backdrop { animation: bd-out .22s ease forwards; }
+@keyframes dlg-in { from { opacity: 0; transform: translateY(16px) scale(.96); } }
+@keyframes dlg-out { to { opacity: 0; transform: translateY(12px) scale(.97); } }
+@keyframes bd-in { from { opacity: 0; } }
+@keyframes bd-out { to { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .dlg[open], .dlg[open]::backdrop, .dlg.is-closing, .dlg.is-closing::backdrop { animation: none; } }
