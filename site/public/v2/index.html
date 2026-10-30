@@ -85,7 +85,7 @@
           <p class="hero__pname" data-t="hero.t3">Large investor</p>
           <div><small data-t="hero.p3a">Range</small><strong data-t="hero.p3av">৳2–5 crore</strong></div>
           <div><small data-t="hero.p3b">Role</small><strong data-t="hero.p3bv">Director of Sales</strong></div>
-          <div><small data-t="hero.p3c">Above ৳5 crore</small><strong data-t="hero.p3cv">Talk to Sales</strong></div>
+          <div><small data-t="hero.p3c">Above ৳5 crore</small><button type="button" class="linkish" data-sales data-t="hero.p3cv">Talk to Sales <i aria-hidden="true">→</i></button></div>
           <a class="btn btn--dark" href="#large" data-t="cta.details">See Details <i aria-hidden="true">→</i></a>
         </div>
       </div>
@@ -134,7 +134,7 @@
         <h3 data-t="opt.c3">Large investor</h3>
         <p class="listing__loc" data-t="opt.c3Loc">Land on booking, plus a Director of Sales role</p>
         <ul class="specs"><li data-t="opt.c3s1">Office space</li><li data-t="opt.c3s2">Monthly pay</li><li data-t="opt.c3s3">Sales commission</li></ul>
-        <div class="listing__foot"><span data-t="opt.c3Note">Above ৳5 crore</span><strong data-t="opt.c3Price">Talk to Sales</strong></div>
+        <div class="listing__foot"><span data-t="opt.c3Note">Above ৳5 crore</span><button type="button" class="linkish" data-sales data-t="opt.c3Price">Talk to Sales <i aria-hidden="true">→</i></button></div>
         <a class="listing__go" href="#large" aria-label="Large investor details"><i aria-hidden="true">↗</i></a>
       </div>
     </article>
@@ -280,7 +280,7 @@
     <li class="reveal" data-t="lg.7">9%–11% annual halal incentive after completion</li>
     <li class="reveal" data-t="lg.8">Listed on this website</li>
   </ul>
-  <p class="row reveal"><a class="btn btn--line" href="#contact" data-t="lg.cta">Talk to Sales, above ৳5 crore</a></p>
+  <p class="row reveal"><button class="btn btn--dark" type="button" data-sales data-t="lg.cta">Talk to Sales, above ৳5 crore</button></p>
 </section>
 
 <section class="club reveal">
@@ -483,6 +483,26 @@
   <div class="row row--tight">
     <a class="btn btn--dark" href="/app/register" data-t="rg.cta">Create your account</a>
     <a class="btn btn--line" href="/app/login" data-t="rg.signin">I already have one</a>
+  </div>
+  </div>
+</dialog>
+<dialog id="sales" class="dlg">
+  <img class="dlg__img" src="/img/interior-conference-1280.webp" width="1280" height="853" alt="">
+  <div class="dlg__body">
+  <form method="dialog"><button class="dlg__x" aria-label="Close">×</button></form>
+  <p class="tag" data-t="sl.tag">Above ৳5 crore</p>
+  <h3 data-t="sl.title">Talk to Sales</h3>
+  <p class="dlg__lede" data-t="sl.lede">Leave your name and phone number and our sales team will call you to discuss an investment above ৳5 crore.</p>
+  <form id="sales-form" class="gate" novalidate>
+    <label><span data-t="lead.name">Full name</span><input name="name" required autocomplete="name"></label>
+    <label><span data-t="lead.phone">Phone number</span><input name="phone" type="tel" required autocomplete="tel"></label>
+    <button class="btn btn--dark" type="submit" data-t="sl.cta">Ask Sales to call me</button>
+    <p class="fine" id="sales-err" role="alert" hidden data-t="sl.err">Please enter your name and phone number.</p>
+  </form>
+  <div class="lead__done lead__done--plain" id="sales-ok" hidden>
+    <svg class="tick" viewBox="0 0 80 80" aria-hidden="true"><circle class="tick__ring" cx="40" cy="40" r="36"/><path class="tick__mark" d="M24 41l11 11 21-23"/></svg>
+    <h3 data-t="sl.okT">Thank you.</h3>
+    <p data-t="sl.ok">Our sales team will contact you.</p>
   </div>
   </div>
 </dialog>

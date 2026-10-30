@@ -541,3 +541,29 @@ button.hero__card:hover { background: rgba(255,255,255,.95); }
   .foot { padding-bottom: 96px; }
 }
 
+/* text-styled buttons that open the Talk to Sales modal */
+.linkish { padding: 0; border: 0; background: none; font: 600 18px var(--font); color: var(--pine); cursor: pointer; text-decoration: underline; text-decoration-color: var(--lime); text-underline-offset: 4px; text-decoration-thickness: 2px; transition: text-decoration-color .2s; }
+.linkish:hover { text-decoration-color: var(--pine); }
+.linkish i { font-style: normal; display: inline-block; transition: transform .25s; }
+.linkish:hover i { transform: translateX(3px); }
+.listing__foot .linkish { font-size: 18px; white-space: nowrap; }
+@media (max-width: 767px) { .hero__panel .linkish { font-size: 16px; } }
+
+
+/* modals: never taller than the screen; the body scrolls, the close button sits over the image on phones */
+.dlg { max-height: calc(100svh - 32px); }
+.dlg__body { overflow-y: auto; max-height: calc(100svh - 32px); }
+.dlg__x { position: relative; z-index: 2; }
+@media (max-width: 767px) {
+  .dlg { grid-template-columns: 1fr; grid-template-rows: auto 1fr; width: calc(100vw - 20px); max-height: calc(100svh - 20px); margin: 10px auto; }
+  .dlg__img { height: 150px; min-height: 0; aspect-ratio: auto; }
+  .dlg__body { padding: 18px 18px 22px; gap: 4px; max-height: calc(100svh - 20px - 150px); }
+  .dlg__body > form[method="dialog"] { position: absolute; top: 10px; right: 10px; margin: 0; }
+  .dlg__x { width: 34px; height: 34px; background: rgba(255,255,255,.92); float: none; font-size: 20px; box-shadow: 0 4px 12px rgba(0,0,0,.2); }
+  .dlg__body h3 { font-size: 20px; }
+  .dlg__body table { font-size: 13px; }
+  .dlg__body ul { font-size: 13px; }
+  .dlg__lede { font-size: 14px; }
+  .dlg__body .btn { width: 100%; justify-self: stretch; }
+  .dlg__body .row { flex-direction: column; }
+}
