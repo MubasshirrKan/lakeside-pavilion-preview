@@ -355,8 +355,13 @@ dd { font-size: clamp(20px, 2.2vw, 26px); font-weight: 600; overflow-wrap: anywh
 .why__card:hover { transform: translateY(-5px); box-shadow: var(--shadow); }
 .why__card i { width: 48px; height: 48px; display: grid; place-items: center; border-radius: 14px; background: var(--lime); color: var(--pine); font-style: normal; font-size: 20px; }
 .why__card p { font-size: 14px; color: var(--mute); }
-.why__card--dark { background: var(--pine); color: #fff; border-color: var(--pine); }
-.why__card--dark p { color: rgba(255,255,255,.75); }
+/* no card is singled out; the one under the pointer turns dark */
+.why__card { transition: transform .3s, box-shadow .3s, background .3s, color .3s, border-color .3s; }
+.why__card:hover { background: var(--pine); color: #fff; border-color: var(--pine); }
+.why__card:hover p { color: rgba(255,255,255,.75); }
+.why__card i { transition: background .3s, color .3s; }
+.why__card:hover i { background: rgba(255,255,255,.14); color: var(--lime); }
+.why__card p { transition: color .3s; }
 
 /* how it works */
 .how { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; counter-reset: h; }
