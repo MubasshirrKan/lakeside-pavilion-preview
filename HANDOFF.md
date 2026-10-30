@@ -58,7 +58,7 @@ Corrections from `lakeside_website_corrections_prompt.md` are applied to the lan
 
 The new design is a plain static page in `site/public/v2/`, served at `/v2/` and linked from the current footer. It has no build step and no scroll animation. Fonts are Poppins and Anek Bangla, loaded from Google Fonts.
 
-- Hero video: replace the `<img class="hero__media">` with the `<video>` shown in the comment above it.
+- Hero video: `site/public/v2/hero.mp4` and `hero.webm` (10 s, 1280×720, no audio) with `hero-poster.jpg`. Replace these files to change the clip.
 - Live status: edit `site/public/v2/status.json`. Set `sample` to false when real figures start.
 - WhatsApp: set `WHATSAPP` at the top of `site/public/v2/v2.js`.
 
@@ -72,3 +72,14 @@ Open questions for the client:
 - Whether the price rise on the new page can be stated as fact, and the legal basis for selling company investments to the public.
 - Leads still stay in the visitor's browser because there is no backend. Reviews are labelled demo.
 
+## New design, second pass (30 October 2026)
+
+The `/v2/` page was rebuilt to be closer to the reference screenshot and to sell harder: video hero with a featured card and a path selector, a trust strip, three option cards, a "Why Lakeside Pavilion" block, a coins-in-jar image on the ৳10,000 section (`site/public/v2/coins-jar-*.webp`, generated), "How it works", tall explore cards, construction photos above the status, a FAQ, a review carousel and a lead form with a side image. Motion is limited to one fade-up per element, hover lifts and counting numbers; nothing is tied to scroll position. The chat widget is a text-only canned assistant with no "Demo" label in the UI; the details modal has a side image on desktop and a top image on phones.
+
+Still open: real WhatsApp number (`WHATSAPP` in `v2.js`), lead storage (browser only), reviews are example quotes, and the client questions listed above.
+
+Later the same day: the management tabs swap their photo (`site/public/v2/mg-*.webp`, generated), reviews auto-advance every 7 seconds and pause on hover, FAQ items animate open, and every number uses English digits in both languages.
+
+The lead form now asks for an email and ends with a drawn tick. At the user's request the word "demo" no longer appears anywhere on the new page, so the example reviews read as real ones: the client must replace them with genuine reviews, or approve them, before launch.
+
+Also on the new page: the hero featured card opens a register-to-invest modal; a Downloads section offers three PDFs (`site/public/v2/docs/`, generated from the brief with reportlab) behind a short name, phone and email form, after which the file downloads and a tick confirms it. The PDFs are a preview edition and should be replaced by the client's designed versions.

@@ -237,6 +237,12 @@ The new design uses Poppins with a Bangla option, and the corrections file is ap
 
 ---
 
+## 32 — New design: video hero and a stronger investor page
+
+"based on the given image and file referance to you fix the new site animation looks so dull; video added use that to set on the site; fix the new site based on the information given" · "here only the a hand putting coins in the jar showing is enough" · "improve the site section targeting the people to get investment, the chat with us button open a portal and writes demo (remoe that), also fix the ui of the side widget" · "any modal top section should have an image or side image on desktop"
+
+---
+
 ## Standing environment instructions from the user
 
 - Models run on Azure AI Foundry, not directly on OpenAI.
