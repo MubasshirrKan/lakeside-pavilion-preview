@@ -229,6 +229,8 @@ same style after finishing merge to main push to github
 
 Reference: screenshot of the auto-slide gallery. Interpreted as a photo grid under the slider, with the slider kept.
 
+31. "we will be providing another design style to the client based on the screen shot given, the link will be in the current sites footer" (new design, Poppins, Bangla font from Lipighor, sections listed in the session; corrections file applied to the current site)
+
 ## Standing environment instructions from the user
 
 - Models run on Azure AI Foundry, not directly on OpenAI.

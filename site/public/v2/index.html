@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lakeside Pavilion, Purbachal</title>
+<meta name="description" content="Invest from ৳10,000 or own real property in Dhaka at Lakeside Pavilion, a five-star twin-tower hotel and shopping complex in Purbachal.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Bangla:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap">
+<link rel="preload" as="image" href="/v2/hero-2560.webp" imagesrcset="/v2/hero-1280.webp 1280w, /v2/hero-2560.webp 2560w" imagesizes="100vw">
+<link rel="stylesheet" href="/v2/v2.css">
+</head>
+<body>
+<header class="nav" id="nav">
+  <a class="nav__logo" href="#top">Lakeside Pavilion</a>
+  <nav class="nav__links" id="nav-links" aria-label="Main">
+    <a href="#invest" data-t="nav.invest">Invest</a>
+    <a href="#project" data-t="nav.project">Project</a>
+    <a href="#own" data-t="nav.own">Own</a>
+    <a href="#progress" data-t="nav.progress">Progress</a>
+    <a href="#management" data-t="nav.management">Management</a>
+    <a href="#contact" data-t="nav.contact">Contact</a>
+  </nav>
+  <div class="nav__right">
+    <button class="nav__lang" id="lang" type="button">বাংলা</button>
+    <a class="nav__signin" href="/app/login" data-t="nav.signin">Sign in</a>
+    <a class="btn btn--dark nav__cta" href="/app/register" data-t="cta.invest">Invest Now</a>
+    <button class="nav__menu" id="menu" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Menu"><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero__frame">
+    <!-- Swap for the Gemini video: <video class="hero__media" src="/v2/hero.mp4" poster="/v2/hero-2560.webp" autoplay muted loop playsinline></video> -->
+    <img class="hero__media" src="/v2/hero-2560.webp" srcset="/v2/hero-1280.webp 1280w, /v2/hero-2560.webp 2560w" sizes="100vw" width="2560" height="1440" alt="Lakeside Pavilion twin towers beside the lake in Purbachal">
+    <div class="hero__copy">
+      <p class="tag" data-t="hero.tag">Purbachal, Dhaka</p>
+      <h1 data-t="hero.title">Own a part of Dhaka's lakeside landmark.</h1>
+      <p class="hero__lede" data-t="hero.lede">Invest from ৳10,000 and earn up to 11% a year, or own real property in Dhaka, the capital.</p>
+      <div class="hero__cta">
+        <a class="btn btn--dark" href="/app/register" data-t="cta.invest">Invest Now</a>
+        <a class="btn btn--glass" href="/viewer/" data-t="cta.3d">View the 3D model</a>
+      </div>
+    </div>
+    <aside class="hero__card">
+      <p class="eyebrow" data-t="hero.cardEb">Start here</p>
+      <strong>৳10,000</strong>
+      <span data-t="hero.card">Minimum investment</span>
+      <a href="#invest" data-t="cta.details">See Details</a>
+    </aside>
+    <div class="hero__bar">
+      <a href="#invest"><strong data-t="hero.b1">Invest in the company</strong><span data-t="hero.b1b">From ৳10,000, up to 11% a year until completion</span></a>
+      <a href="#own"><strong data-t="hero.b2">Own the property</strong><span data-t="hero.b2b">৳495,000 per share, 50 sq ft of real property</span></a>
+      <a href="/viewer/"><strong data-t="hero.b3">Explore in 3D</strong><span data-t="hero.b3b">Walk the towers before you decide</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="invest">
+  <div class="split">
+    <div class="split__img"><img src="/img/family-future-1280.webp" width="1280" height="853" loading="lazy" alt="A family's hands around a model of their future home"></div>
+    <div>
+      <p class="tag" data-t="inv.tag">Minimum investment</p>
+      <h2 data-t="inv.title">Start with ৳10,000.</h2>
+      <p class="lede" data-t="inv.lede">Invest in the company in units of ৳10,000 and earn an annual return until the project is completed. Add more units whenever you are ready.</p>
+      <form class="units" id="units" novalidate>
+        <div class="stepper">
+          <span data-t="inv.units">Units</span>
+          <div><button type="button" data-step="-1" aria-label="One unit fewer">−</button><output id="u-n">1</output><button type="button" data-step="1" aria-label="One unit more">+</button></div>
+        </div>
+        <dl aria-live="polite">
+          <div><dt data-t="inv.amount">You invest</dt><dd id="u-amount">৳10,000</dd></div>
+          <div><dt data-t="inv.rate">Annual return</dt><dd id="u-rate">9%</dd></div>
+        </dl>
+      </form>
+      <div class="row">
+        <a class="btn btn--dark" href="/app/register" data-t="cta.invest">Invest Now</a>
+        <button class="btn btn--line" type="button" id="details-open" data-t="cta.details">See Details</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec--tint" id="project">
+  <div class="sec__head">
+    <div><p class="tag" data-t="pro.tag">Project details</p><h2 data-t="pro.title">A five-star address beside the lake.</h2></div>
+    <p class="lede" data-t="pro.lede">A twin-tower hotel and shopping complex close to the Purbachal Diplomatic Zone and Sector 27, with a lake view.</p>
+  </div>
+  <ul class="facts">
+    <li><strong data-t="pro.f1">2 × 16</strong><span data-t="pro.f1b">Hotel towers and floors</span></li>
+    <li><strong data-t="pro.f2">320</strong><span data-t="pro.f2b">Rooms per tower, 20 per floor</span></li>
+    <li><strong data-t="pro.f3">7 + 2</strong><span data-t="pro.f3b">Base building floors plus business floors</span></li>
+    <li><strong data-t="pro.f4">840</strong><span data-t="pro.f4b">Car parking spaces, two-stage facility</span></li>
+    <li><strong data-t="pro.f5">105,000</strong><span data-t="pro.f5b">Sq ft base footprint, 250 × 420 ft</span></li>
+    <li><strong data-t="pro.f6">2</strong><span data-t="pro.f6b">Helipads, one on each tower, subject to approvals</span></li>
+  </ul>
+  <div class="cards">
+    <article class="pic"><img src="/img/interior-suite-1280.webp" loading="lazy" width="1280" height="853" alt="Hotel guest room"><div><h3 data-t="pro.c1">Guest rooms</h3><p data-t="pro.c1b">20 × 20 ft, king or twin, with lake-view glazing.</p></div></article>
+    <article class="pic"><img src="/img/interior-pool-1280.webp" loading="lazy" width="1280" height="853" alt="Infinity pool"><div><h3 data-t="pro.c2">Pool and gym</h3><p data-t="pro.c2b">On the top floor of the base building.</p></div></article>
+    <article class="pic"><img src="/img/interior-restaurant-1280.webp" loading="lazy" width="1280" height="853" alt="Restaurant"><div><h3 data-t="pro.c3">Dining</h3><p data-t="pro.c3b">Two dining halls and a coffee shop on the shared first floor.</p></div></article>
+  </div>
+  <p class="row"><a class="btn btn--dark" href="/viewer/" data-t="cta.3d">View the 3D model</a></p>
+</section>
+
+<section class="sec" id="paths">
+  <div class="sec__head sec__head--c"><div><p class="tag" data-t="path.tag">Two separate paths</p><h2 data-t="path.title">Invest in the company, or own the property.</h2></div></div>
+  <div class="paths">
+    <article class="path">
+      <p class="eyebrow" data-t="path.aEb">Company investment</p>
+      <h3 data-t="path.a">You invest in the public limited company.</h3>
+      <ul>
+        <li data-t="path.a1">From ৳10,000, in units of ৳10,000</li>
+        <li data-t="path.a2">9%, 10% or 11% a year by amount invested</li>
+        <li data-t="path.a3">Returns stop when the project is completed</li>
+        <li data-t="path.a4">No ownership of the project property</li>
+      </ul>
+    </article>
+    <article class="path path--dark">
+      <p class="eyebrow" data-t="path.bEb">Property ownership</p>
+      <h3 data-t="path.b">You own real property in Dhaka.</h3>
+      <ul>
+        <li data-t="path.b1">৳495,000 per share</li>
+        <li data-t="path.b2">50 sq ft of the property per share, approx. 0.020 decimal</li>
+        <li data-t="path.b3">9%–11% annual halal profit sharing, set by management</li>
+        <li data-t="path.b4">Profit starts after completion and the start of operations</li>
+      </ul>
+    </article>
+  </div>
+</section>
+
+<section class="sec sec--tint" id="own">
+  <div class="sec__head">
+    <div><p class="tag" data-t="own.tag">Property details</p><h2 data-t="own.title">Work out your property share.</h2></div>
+    <p class="lede" data-t="own.lede">Pay in installments, or pay upfront and save 10%.</p>
+  </div>
+  <div class="calc">
+    <form id="shares" novalidate>
+      <div class="stepper">
+        <span data-t="own.shares">Property shares</span>
+        <div><button type="button" data-step="-1" aria-label="One share fewer">−</button><output id="s-n">1</output><button type="button" data-step="1" aria-label="One share more">+</button></div>
+      </div>
+      <dl aria-live="polite">
+        <div><dt data-t="own.sqft">Property</dt><dd><span id="s-sqft">50</span> <span data-t="unit.sqft">sq ft</span></dd></div>
+        <div><dt data-t="own.decimal">Approx. decimal</dt><dd id="s-dec">0.020</dd></div>
+        <div><dt data-t="own.reg">Regular price</dt><dd id="s-reg">৳495,000</dd></div>
+        <div><dt data-t="own.up">Paid upfront (10% off)</dt><dd id="s-up">৳445,500</dd></div>
+      </dl>
+      <p class="fine" data-t="own.inst">An installment payment option is available at the regular price.</p>
+      <a class="btn btn--dark" href="/app/register" data-t="own.cta">Reserve a property share</a>
+    </form>
+    <div class="calc__img"><img src="/img/aerial-site-1280.webp" loading="lazy" width="1280" height="853" alt="Aerial view of the site"></div>
+  </div>
+</section>
+
+<section class="sec" id="large">
+  <div class="sec__head">
+    <div><p class="tag" data-t="lg.tag">৳2 crore to ৳5 crore</p><h2 data-t="lg.title">For large investors.</h2></div>
+    <p class="lede" data-t="lg.lede">Along with land allocated on booking, join as a Director of Sales.</p>
+  </div>
+  <ul class="ticks">
+    <li data-t="lg.1">Onboarded as Director of Sales</li>
+    <li data-t="lg.2">Exclusive premium office space with a table and chair</li>
+    <li data-t="lg.3">Responsibility for selling project shares</li>
+    <li data-t="lg.4">Monthly remuneration for this role</li>
+    <li data-t="lg.5">Sales commission on shares you sell</li>
+    <li data-t="lg.6">50–100 shares to sell, with more available</li>
+    <li data-t="lg.7">9%–11% annual halal incentive after completion</li>
+    <li data-t="lg.8">Listed on this website</li>
+  </ul>
+  <p class="row"><a class="btn btn--line" href="#contact" data-t="lg.cta">Talk to Sales, above ৳5 crore</a></p>
+</section>
+
+<section class="club">
+  <img src="/img/interior-coffee-1920.webp" loading="lazy" width="1920" height="1280" alt="A warm lounge with lake views">
+  <div><p class="tag tag--light" data-t="club.tag">For shareholders</p><h2 data-t="club.title">The Lakeside Club.</h2><p data-t="club.lede">Your share opens the door, and the tea and coffee are on us.</p></div>
+</section>
+
+<section class="sec" id="progress">
+  <div class="sec__head">
+    <div><p class="tag"><i class="dot"></i><span data-t="st.tag">Live status</span></p><h2 data-t="st.title">Where the building is today.</h2></div>
+    <div class="meter"><strong><span id="st-pct">–</span>%</strong><span data-t="st.overall">Overall progress</span><div class="meter__bar"><i id="st-bar"></i></div><small id="st-updated"></small></div>
+  </div>
+  <ol class="stages" id="stages"></ol>
+  <p class="fine" id="st-sample" hidden data-t="st.sample">Sample status. Real figures replace this once the monthly engineer's report starts.</p>
+</section>
+
+<section class="fomo">
+  <div>
+    <p class="tag" data-t="fomo.tag">Why invest early</p>
+    <h2 data-t="fomo.title">Prices rise as the towers rise.</h2>
+    <p data-t="fomo.lede">The share price is increasing day by day. Invest early to lock in today's price.</p>
+  </div>
+  <div class="fomo__price">
+    <span data-t="fomo.today">Today's price per share</span>
+    <strong data-t="fomo.price">৳495,000</strong>
+    <span data-t="fomo.up">৳445,500 when paid upfront</span>
+    <a class="btn btn--dark" href="/app/register" data-t="cta.invest">Invest Now</a>
+  </div>
+</section>
+
+<section class="sec sec--tint" id="paperwork">
+  <div class="split">
+    <div>
+      <p class="tag" data-t="pap.tag">Clear paperwork</p>
+      <h2 data-t="pap.title">Every step on record.</h2>
+      <p class="lede" data-t="pap.lede">Property buyers follow the Bangladesh purchase steps, tracked one by one in your dashboard.</p>
+      <ol class="steps">
+        <li data-t="pap.1">Booking and allotment</li>
+        <li data-t="pap.2">Title check and RAJUK approvals</li>
+        <li data-t="pap.3">Registered bainanama</li>
+        <li data-t="pap.4">Saf-kabala and registration</li>
+        <li data-t="pap.5">Mutation and handover</li>
+      </ol>
+    </div>
+    <div class="split__img"><img src="/img/paperwork-desk-1280.webp" loading="lazy" width="1280" height="853" alt="Documents on a desk"></div>
+  </div>
+</section>
+
+<section class="sec" id="management">
+  <div class="sec__head"><div><p class="tag" data-t="mg.tag">Management</p><h2 data-t="mg.title">Who looks after your investment.</h2></div></div>
+  <div class="tabs" role="tablist" aria-label="Management">
+    <button role="tab" aria-selected="true" aria-controls="mg-1" id="tab-1" data-t="mg.t1">Build</button>
+    <button role="tab" aria-selected="false" aria-controls="mg-2" id="tab-2" data-t="mg.t2">Operate</button>
+    <button role="tab" aria-selected="false" aria-controls="mg-3" id="tab-3" data-t="mg.t3">Report</button>
+  </div>
+  <div class="panel" role="tabpanel" id="mg-1" aria-labelledby="tab-1"><h3 data-t="mg.h1">One team builds it.</h3><p data-t="mg.p1">Lakeside Pavilion management builds the property with architects, structural engineers and a hotel operator working from one design. Names are published once the client confirms them.</p></div>
+  <div class="panel" role="tabpanel" id="mg-2" aria-labelledby="tab-2" hidden><h3 data-t="mg.h2">The same team runs it.</h3><p data-t="mg.p2">Management operates and maintains the property and prepares all paperwork, so you have one team to deal with.</p></div>
+  <div class="panel" role="tabpanel" id="mg-3" aria-labelledby="tab-3" hidden><h3 data-t="mg.h3">You see the reports.</h3><p data-t="mg.p3">An independent engineer's report is published to every investor each month, and it sets the progress figure on this page.</p></div>
+</section>
+
+<section class="sec sec--tint" id="reviews">
+  <div class="sec__head"><div><p class="tag" data-t="rev.tag">Customer reviews · Demo</p><h2 data-t="rev.title">What investors say.</h2></div><p class="lede" data-t="rev.note">Demo reviews: example people and quotes, not real investors.</p></div>
+  <div class="reviews">
+    <blockquote><p data-t="rev.1">I have watched Purbachal grow for years. A five-star hotel and a shopping destination by the lake, in one address.</p><footer><img src="/img/avatar-01-256.webp" width="44" height="44" loading="lazy" alt=""><span data-t="rev.1n">Rezaul Karim, Dhaka</span></footer></blockquote>
+    <blockquote><p data-t="rev.2">I started with the ৳10,000 option. What gave me confidence was how clearly the plan is laid out.</p><footer><img src="/img/avatar-02-256.webp" width="44" height="44" loading="lazy" alt=""><span data-t="rev.2n">Farzana Akter, Chattogram</span></footer></blockquote>
+    <blockquote><p data-t="rev.3">After thirty years in banking I read the structure before the pictures. The structure here is clear.</p><footer><img src="/img/avatar-03-256.webp" width="44" height="44" loading="lazy" alt=""><span data-t="rev.3n">Shirin Sultana, Rajshahi</span></footer></blockquote>
+  </div>
+</section>
+
+<section class="sec" id="contact">
+  <div class="lead">
+    <div><p class="tag" data-t="lead.tag">Get in touch</p><h2 data-t="lead.title">Ask us to call you.</h2><p class="lede" data-t="lead.lede">Leave your name and number and our team will contact you.</p></div>
+    <form id="lead" novalidate>
+      <label><span data-t="lead.name">Full name</span><input name="name" required autocomplete="name"></label>
+      <label><span data-t="lead.phone">Phone number</span><input name="phone" type="tel" required autocomplete="tel"></label>
+      <label><span data-t="lead.interest">I am interested in</span><select name="interest"><option value="company" data-t="lead.i1">The ৳10,000 investment</option><option value="property" data-t="lead.i2">A property share</option><option value="large" data-t="lead.i3">Large investor, ৳2 crore or above</option></select></label>
+      <button class="btn btn--dark" type="submit" data-t="lead.cta">Submit</button>
+      <p class="fine" id="lead-err" role="alert" hidden data-t="lead.err">Please enter your name and phone number.</p>
+      <p class="fine" id="lead-ok" role="status" hidden data-t="lead.ok">Thank you. Our team will contact you.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="foot__top">
+    <strong>Lakeside Pavilion</strong>
+    <nav aria-label="Footer"><a href="/app/register" data-t="cta.invest">Invest Now</a><a href="/viewer/" data-t="cta.3d">View the 3D model</a><a href="/app/login" data-t="nav.signin">Sign in</a><a href="/" data-t="foot.old">Current design</a></nav>
+  </div>
+  <p data-t="foot.note">Lakeside Pavilion is a concept under development. All images are artist's impressions and the finished building may differ. The rates shown are the terms of each option, not a guarantee. Offers are subject to applicable Bangladesh regulation and legal sign-off.</p>
+</footer>
+
+<div class="float">
+  <div class="chat" id="chat" hidden>
+    <header><strong data-t="chat.title">Chat with us</strong><span data-t="chat.demo">Demo</span><button type="button" id="chat-close" aria-label="Close">×</button></header>
+    <div class="chat__log" id="chat-log" aria-live="polite"></div>
+    <div class="chat__q" id="chat-q"></div>
+  </div>
+  <a class="float__wa" id="wa" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15L2 22l5.1-1.3A10 10 0 1 0 12 2Zm5.5 14c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .3-3.5-.7-3-1.2-4.9-4.2-5-4.4-.1-.2-1.2-1.6-1.2-3 0-1.4.7-2.1 1-2.4.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.2Z"/></svg></a>
+  <button class="float__chat" id="chat-open" type="button" data-t="chat.title">Chat with us</button>
+</div>
+
+<dialog id="details">
+  <form method="dialog"><button class="dlg__x" aria-label="Close">×</button></form>
+  <h3 data-t="dt.title">The ৳10,000 option</h3>
+  <table>
+    <thead><tr><th data-t="dt.a">Investment amount</th><th data-t="dt.b">Annual return</th></tr></thead>
+    <tbody><tr><td data-t="dt.r1">৳10,000–৳100,000</td><td data-t="dt.v1">9% per year</td></tr><tr><td data-t="dt.r2">৳110,000–৳230,000</td><td data-t="dt.v2">10% per year</td></tr><tr><td data-t="dt.r3">৳240,000–৳490,000</td><td data-t="dt.v3">11% per year</td></tr></tbody>
+  </table>
+  <ul>
+    <li data-t="dt.1">Minimum vesting period: 1 year</li>
+    <li data-t="dt.2">Maturity period: 3 years</li>
+    <li data-t="dt.3">Returns apply only until the project is completed</li>
+    <li data-t="dt.4">This option gives no ownership of the project property, so there are no further returns after completion</li>
+  </ul>
+  <a class="btn btn--dark" href="/app/register" data-t="cta.invest">Invest Now</a>
+</dialog>
+<script type="module" src="/v2/v2.js"></script>
+</body>
+</html>

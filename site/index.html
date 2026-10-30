@@ -29,11 +29,11 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
  {"@type":"Organization","@id":"https://lakesidepavilion.example/#org","name":"Lakeside Pavilion","url":"https://lakesidepavilion.example/","logo":"https://lakesidepavilion.example/img/hero-night-640.webp","address":{"@type":"PostalAddress","addressLocality":"Dhaka","addressCountry":"BD"},"areaServed":"BD","contactPoint":[{"@type":"ContactPoint","contactType":"sales","telephone":"+880-0000-000000","availableLanguage":["en","bn"]}]},
- {"@type":"RealEstateListing","@id":"https://lakesidepavilion.example/#listing","name":"Lakeside Pavilion, Purbachal","url":"https://lakesidepavilion.example/","image":"https://lakesidepavilion.example/img/hero-night-1920.webp","description":"Five-star twin-tower hotel and shopping destination beside a lake in Purbachal, Dhaka, close to the Diplomatic Zone and Sector 27: two 16-storey hotel towers on a seven-storey base building with two basement parking levels, on 400 katha (288,000 sq ft) of land divided into 33,000 equal shares.","datePosted":"2026-10-19","offers":{"@type":"Offer","priceCurrency":"BDT","availability":"https://schema.org/PreOrder","description":"Fractional shares from one share; indicative price shown on the page."},"about":{"@type":"Place","name":"Purbachal New Town","address":{"@type":"PostalAddress","addressLocality":"Purbachal, Dhaka","addressCountry":"BD"}}},
+ {"@type":"RealEstateListing","@id":"https://lakesidepavilion.example/#listing","name":"Lakeside Pavilion, Purbachal","url":"https://lakesidepavilion.example/","image":"https://lakesidepavilion.example/img/hero-night-1920.webp","description":"Five-star twin-tower hotel and shopping destination beside a lake in Purbachal, Dhaka, close to the Diplomatic Zone and Sector 27: two 16-storey hotel towers on a seven-storey base building with two basement parking levels, on 288,000 sq ft of land.","datePosted":"2026-10-19","offers":{"@type":"Offer","priceCurrency":"BDT","availability":"https://schema.org/PreOrder","description":"Fractional shares from one share; indicative price shown on the page."},"about":{"@type":"Place","name":"Purbachal New Town","address":{"@type":"PostalAddress","addressLocality":"Purbachal, Dhaka","addressCountry":"BD"}}},
  {"@type":"FAQPage","mainEntity":[
   {"@type":"Question","name":"What is the smallest amount I can invest?","acceptedAnswer":{"@type":"Answer","text":"You can start from a single share. The indicative share price is shown on this page and confirmed in the portal before you pay."}},
-  {"@type":"Question","name":"When can I sell my shares?","acceptedAnswer":{"@type":"Answer","text":"The Invest Small maturity period is to be determined and will be announced by management. Management buys shares back during the May and November windows. Early exit is possible after 90 days with a fee."}},
-  {"@type":"Question","name":"What does a full share include?","acceptedAnswer":{"@type":"Answer","text":"The property is divided into 33,000 equal shares at ৳495,000 each. Every share represents the same land area, about 8.73 sq ft (0.012121 katha) of the 400-katha site. Full-share buyers receive a free 2-night, 3-day stay when the hotel opens and early dividends, with details determined by management."}},
+  {"@type":"Question","name":"How does the ৳10,000 option work?","acceptedAnswer":{"@type":"Answer","text":"It is an investment in the company, in units of ৳10,000, with a minimum vesting period of 1 year and a maturity period of 3 years. Annual returns of 9%, 10% or 11%, by amount invested, apply only until the project is completed."}},
+  {"@type":"Question","name":"What does a property share include?","acceptedAnswer":{"@type":"Answer","text":"Each property share is priced at ৳495,000 and gives 50 sq ft of the property, approx. 0.020 decimal. Paying upfront earns a 10% discount, bringing the price to ৳445,500, and an installment option is available. Annual profit sharing of 9%–11%, determined by management, begins after the project is completed and starts operations."}},
   {"@type":"Question","name":"Is the return guaranteed?","acceptedAnswer":{"@type":"Answer","text":"No. All figures on this page are projections based on assumptions and are not guaranteed. Property values can fall as well as rise."}},
   {"@type":"Question","name":"Can non-resident Bangladeshis invest?","acceptedAnswer":{"@type":"Answer","text":"Yes. NRB investors complete KYC with a passport and invest through banking channels; the paperwork is handled in the portal."}},
   {"@type":"Question","name":"Who manages the property?","acceptedAnswer":{"@type":"Answer","text":"Lakeside Pavilion management builds, operates and maintains the property, handles buy-backs and prepares all paperwork."}}
@@ -132,7 +132,7 @@
       </figure>
       <figure class="trust-card" data-testi="1" data-region="bd" aria-hidden="true">
         <div class="trust-card__head"><span class="trust-card__portrait"><picture><source type="image/avif" srcset="/img/avatar-09-256.avif"><img src="/img/avatar-09-256.webp" width="64" height="64" alt="" loading="lazy"></picture></span><figcaption><strong data-i18n="trust.farzanaN">Farzana Akter</strong><span data-i18n="trust.farzanaR">Physician · Chattogram</span></figcaption><span class="trust-card__flag" data-i18n="trust.bd">Bangladesh</span></div>
-        <blockquote><p data-i18n="trust.farzanaQ">I started with Invest Small and I am working towards a full share. What gave me confidence was how clearly the plan is laid out, floor by floor.</p></blockquote>
+        <blockquote><p data-i18n="trust.farzanaQ">I started with the ৳10,000 option and I am working towards a property share. What gave me confidence was how clearly the plan is laid out, floor by floor.</p></blockquote>
       </figure>
       <figure class="trust-card" data-testi="2" data-region="bd" aria-hidden="true">
         <div class="trust-card__head"><span class="trust-card__portrait"><picture><source type="image/avif" srcset="/img/avatar-02-256.avif"><img src="/img/avatar-02-256.webp" width="64" height="64" alt="" loading="lazy"></picture></span><figcaption><strong data-i18n="trust.arifN">Arif Hossain</strong><span data-i18n="trust.arifR">Software engineer · Sylhet</span></figcaption><span class="trust-card__flag" data-i18n="trust.bd">Bangladesh</span></div>
@@ -219,80 +219,70 @@
   </div>
 </section>
 
-<!-- 3b OWN A PIECE OF THE PROPERTY (full shares; land and share figures from management) -->
+<!-- 3b OWN A PIECE OF THE PROPERTY (property shares) -->
 <section class="chapter light own" id="own" data-chapter-name="Own" data-chapter-index="00">
   <div class="wrap">
-    <p class="eyebrow reveal" data-i18n="own.eyebrow">Own a piece of the property</p>
+    <p class="eyebrow reveal" data-i18n="own.eyebrow">Own real property in Dhaka</p>
     <h2 class="h-xl h-xl--big reveal" data-i18n="own.title">A piece of the lake, with your name on it.</h2>
-    <p class="lede reveal" data-i18n="own.lede">Lakeside Pavilion stands on 400 katha of land, equal to 288,000 square feet, in Purbachal close to the Diplomatic Zone and Sector 27. The property is divided into 33,000 equal shares, and every share carries exactly the same slice of that land. A measured, equal part of the ground beneath a five-star twin-tower landmark.</p>
+    <p class="lede reveal" data-i18n="own.lede">Lakeside Pavilion stands on 288,000 square feet of land in Purbachal, close to the Diplomatic Zone and Sector 27. A property share is real ownership: each share is priced at ৳495,000 and gives you 50 sq ft of the property.</p>
 
     <div class="own__grid">
       <div class="own__stats reveal-group">
-        <div class="stat reveal"><p class="eyebrow" data-i18n="own.landEb">Total land</p><strong>400 <small data-i18n="unit.katha">katha</small></strong><span data-i18n="own.land">Equal to 288,000 sq ft</span></div>
-        <div class="stat stat--light reveal"><p class="eyebrow" data-i18n="own.sharesEb">Total shares</p><strong data-count="33000">33,000</strong><span data-i18n="own.shares">Equal shares, each carrying the same land area</span></div>
-        <div class="stat stat--light reveal"><p class="eyebrow" data-i18n="own.priceEb">Price per share</p><strong data-i18n="own.priceV">৳495,000</strong><span data-i18n="own.price">One full share</span></div>
-        <div class="stat reveal"><p class="eyebrow" data-i18n="own.perEb">Land per share</p><strong>≈ 8.73 <small data-i18n="unit.sqft">sq ft</small></strong><span data-i18n="own.per">≈ 0.012121 katha, identical for every share</span></div>
+        <div class="stat reveal"><p class="eyebrow" data-i18n="own.landEb">Total land</p><strong>288,000 <small data-i18n="unit.sqft">sq ft</small></strong><span data-i18n="own.land">In Purbachal, beside the lake</span></div>
+        <div class="stat stat--light reveal"><p class="eyebrow" data-i18n="own.priceEb">Price per share</p><strong data-i18n="own.priceV">৳495,000</strong><span data-i18n="own.price">One property share</span></div>
+        <div class="stat stat--light reveal"><p class="eyebrow" data-i18n="own.perEb">Property per share</p><strong>50 <small data-i18n="unit.sqft">sq ft</small></strong><span data-i18n="own.per">Approx. 0.020 decimal</span></div>
+        <div class="stat reveal"><p class="eyebrow" data-i18n="own.parkEb">Car parking</p><strong>840</strong><span data-i18n="own.park">Spaces in total, with a two-stage car parking facility</span></div>
       </div>
-      <figure class="own__plot reveal" aria-labelledby="own-plot-cap">
-        <div class="own__cells" id="own-cells" aria-hidden="true"></div>
-        <figcaption id="own-plot-cap"><span class="eyebrow" data-i18n="own.plotEb">400 katha · 33,000 equal shares</span><span data-i18n="own.plot">Every square is the same size. Every share is the same size. Pick yours below.</span></figcaption>
-      </figure>
+      <div class="ownprice card card--forest reveal">
+        <p class="eyebrow" data-i18n="own.payEb">Two ways to pay</p>
+        <h3 class="h-s" data-i18n="own.payTitle">Pay in installments, or upfront and save 10%.</h3>
+        <dl class="ownprice__rows">
+          <div><dt data-i18n="own.payReg">Regular price</dt><dd data-i18n="own.payRegV">৳495,000</dd></div>
+          <div><dt data-i18n="own.payDisc">Upfront payment discount (10%)</dt><dd data-i18n="own.payDiscV">−৳49,500</dd></div>
+          <div class="ownprice__total"><dt data-i18n="own.payNet">Price when paid upfront</dt><dd data-i18n="own.payNetV">৳445,500</dd></div>
+        </dl>
+        <p data-i18n="own.payInst">An installment payment option is available at the regular price.</p>
+      </div>
     </div>
 
     <form class="own__calc card reveal" id="own-calc" aria-labelledby="own-calc-title" novalidate>
       <div class="own__calc-head">
-        <p class="eyebrow" data-i18n="own.calcEb">Your piece</p>
-        <h3 class="h-m" id="own-calc-title" data-i18n="own.calcTitle">How much land do your shares hold?</h3>
+        <p class="eyebrow" data-i18n="own.calcEb">Share calculator</p>
+        <h3 class="h-m" id="own-calc-title" data-i18n="own.calcTitle">What do your shares give you?</h3>
       </div>
       <div class="own__calc-body">
-        <label class="field own__stepper"><span data-i18n="own.calcShares">Full shares</span>
-          <span class="own__step"><button type="button" class="own__btn" data-own-step="-1" aria-label="One share fewer">−</button><input type="number" id="own-n" min="1" max="33000" step="1" value="1" inputmode="numeric"><button type="button" class="own__btn" data-own-step="1" aria-label="One share more">+</button></span>
+        <label class="field own__stepper"><span data-i18n="own.calcShares">Property shares</span>
+          <span class="own__step"><button type="button" class="own__btn" data-own-step="-1" aria-label="One share fewer">−</button><input type="number" id="own-n" min="1" step="1" value="1" inputmode="numeric"><button type="button" class="own__btn" data-own-step="1" aria-label="One share more">+</button></span>
         </label>
         <dl class="own__out" aria-live="polite">
-          <div><dt data-i18n="own.outSqft">Land (sq ft)</dt><dd id="own-sqft">8.73</dd></div>
-          <div><dt data-i18n="own.outKatha">Land (katha)</dt><dd id="own-katha">0.012121</dd></div>
-          <div><dt data-i18n="own.outPrice">Price</dt><dd id="own-price">৳495,000</dd></div>
+          <div><dt data-i18n="own.outSqft">Property (sq ft)</dt><dd id="own-sqft">50</dd></div>
+          <div><dt data-i18n="own.outDecimal">Approx. decimal</dt><dd id="own-decimal">0.020</dd></div>
+          <div><dt data-i18n="own.outPrice">Regular price</dt><dd id="own-price">৳495,000</dd></div>
+          <div><dt data-i18n="own.outUpfront">Paid upfront</dt><dd id="own-upfront">৳445,500</dd></div>
         </dl>
       </div>
-      <p class="note" data-i18n="own.calcNote">Shown rounded. Calculated from the exact values (96/11 sq ft and 2/165 katha per share), so all 33,000 shares together equal the full 400 katha.</p>
     </form>
-
-    <details class="own__math reveal">
-      <summary data-i18n="own.mathSum">See the calculation</summary>
-      <div class="own__tablewrap">
-        <table class="own__table">
-          <thead><tr><th data-i18n="own.thItem">Item</th><th data-i18n="own.thCalc">Calculation</th><th data-i18n="own.thResult">Result</th></tr></thead>
-          <tbody>
-            <tr><td data-i18n="own.r1">Total land</td><td data-i18n="own.given">Given</td><td data-i18n="own.r1v">400 katha / 288,000 sq ft</td></tr>
-            <tr><td data-i18n="own.r2">Total shares</td><td data-i18n="own.given">Given</td><td>33,000</td></tr>
-            <tr><td data-i18n="own.r3">Land per share in katha</td><td>400 ÷ 33,000</td><td data-i18n="own.r3v">2/165 katha = 0.012121212… katha</td></tr>
-            <tr><td data-i18n="own.r4">Land per share in square feet</td><td>288,000 ÷ 33,000</td><td data-i18n="own.r4v">96/11 sq ft = 8.727272727… sq ft</td></tr>
-            <tr><td data-i18n="own.r5">Price per share</td><td data-i18n="own.given">Given</td><td>৳495,000</td></tr>
-          </tbody>
-        </table>
-      </div>
-    </details>
 
     <div class="own__compare reveal-group">
       <article class="card card--forest own__tier reveal">
-        <p class="eyebrow" data-i18n="own.fullEb">Full-share buyers</p>
+        <p class="eyebrow" data-i18n="own.fullEb">Property shareholders</p>
         <h3 class="h-s" data-i18n="own.fullTitle">Owners of the property, guests of the hotel.</h3>
         <ul class="own__perks">
-          <li><span class="own__ico" aria-hidden="true">01</span><div><strong data-i18n="own.p1">Ownership through your shareholding</strong><p data-i18n="own.p1b">Each share holds an equal part of the land, 96/11 sq ft (about 8.73 sq ft), the same for all 33,000 shares.</p></div></li>
+          <li><span class="own__ico" aria-hidden="true">01</span><div><strong data-i18n="own.p1">Real property ownership</strong><p data-i18n="own.p1b">Each share gives you 50 sq ft of the property, approx. 0.020 decimal.</p></div></li>
           <li><span class="own__ico" aria-hidden="true">02</span><div><strong data-i18n="own.p2">A free stay: 2 nights and 3 days</strong><p data-i18n="own.p2b">Complimentary accommodation when the hotel opens. Wake to the lake in the building you own a part of.</p></div></li>
-          <li><span class="own__ico" aria-hidden="true">03</span><div><strong data-i18n="own.p3">Early dividends</strong><p data-i18n="own.p3b">Full-share buyers receive early dividends, with the timing, terms and details determined by management.</p></div></li>
+          <li><span class="own__ico" aria-hidden="true">03</span><div><strong data-i18n="own.p3">9%–11% annual profit sharing</strong><p data-i18n="own.p3b">Halal income against your purchased share, at a rate determined by management. It begins after the project is completed and starts operations, not during construction.</p></div></li>
         </ul>
       </article>
       <article class="card own__tier own__tier--small reveal">
-        <p class="eyebrow" data-i18n="own.smallEb">Invest Small participants</p>
-        <h3 class="h-s" data-i18n="own.smallTitle">A smaller first step, at your own pace.</h3>
+        <p class="eyebrow" data-i18n="own.smallEb">Company investment</p>
+        <h3 class="h-s" data-i18n="own.smallTitle">Separate from property ownership.</h3>
         <ul class="ticks">
-          <li data-i18n="own.s1">Start from a smaller amount and add more whenever you can</li>
-          <li data-i18n="own.s2">Bought from and sold back to management at the published price</li>
-          <li data-i18n="own.s3">Maturity period to be determined by management</li>
-          <li data-i18n="own.s4">The free stay and early dividends are reserved for full-share buyers</li>
+          <li data-i18n="own.s1">Starts at ৳10,000, in units of ৳10,000</li>
+          <li data-i18n="own.s2">9%, 10% or 11% a year, by amount invested, until the project is completed</li>
+          <li data-i18n="own.s3">Minimum vesting 1 year, maturity 3 years</li>
+          <li data-i18n="own.s4">No ownership of the project property and no returns after completion</li>
         </ul>
-        <a class="pill" href="#invest" data-i18n="own.smallCta">Explore Invest Small</a>
+        <a class="pill" href="#invest" data-i18n="own.smallCta">See the ৳10,000 option</a>
       </article>
     </div>
 
@@ -302,41 +292,87 @@
       <li class="reveal"><strong data-i18n="own.f3">Pool and gym on top</strong><span data-i18n="own.f3b">Infinity pool on the base-building roof</span></li>
       <li class="reveal"><strong data-i18n="own.f4">A helipad on each tower</strong><span data-i18n="own.f4b">Subject to aviation and safety approvals</span></li>
     </ul>
-    <p class="note reveal" data-i18n="own.note">Concept-stage project: design facts are taken from the concept presentation and require architectural validation. Benefit details, including the terms of early dividends, are determined by management. Figures are not a guarantee of returns.</p>
-    <p class="reveal own__cta"><a class="pill" href="http://127.0.0.1:5173/register" data-platform="register" data-track="signup_started" data-i18n="own.cta">Reserve a full share</a></p>
+    <p class="note reveal" data-i18n="own.note">Concept-stage project: design facts are taken from the concept presentation and require architectural validation. Figures are not a guarantee of returns.</p>
+    <p class="reveal own__cta"><a class="pill" href="http://127.0.0.1:5173/register" data-platform="register" data-track="signup_started" data-i18n="own.cta">Reserve a property share</a></p>
   </div>
 </section>
 
 <!-- 4 INVEST SMALL (stat cards per t42.0s) -->
 <section class="chapter light" id="invest" data-chapter-name="Invest" data-chapter-index="00">
   <div class="wrap">
-    <p class="eyebrow reveal" data-i18n="invest.eyebrow">Invest Small</p>
+    <p class="eyebrow reveal" data-i18n="invest.eyebrow">Invest from ৳10,000</p>
     <h2 class="h-xl h-xl--big reveal" data-i18n="invest.title">Own a part of something big.</h2>
-    <p class="lede reveal" data-i18n="invest.lede">Not ready for a full share yet? Invest Small lets you take part from a smaller amount, from your phone, and add more whenever you can. Invest Small shares are bought from management and sold back to management, so you always know who is on the other side.</p>
+    <p class="lede reveal" data-i18n="invest.lede">This option is an investment in the company, not in the property. Start at ৳10,000, add units of ৳10,000, and earn an annual return until the project is completed.</p>
     <div class="stats stats--3 reveal-group">
-      <div class="stat reveal"><p class="eyebrow" data-i18n="invest.perShareEb">Per share</p><strong data-price>৳10,000</strong><span data-i18n="invest.perShare">Indicative Invest Small share price, confirmed in the portal before you pay</span></div>
-      <div class="stat stat--light reveal"><p class="eyebrow" data-i18n="invest.minEb">Minimum</p><strong>1 <small data-i18n="unit.share">share</small></strong><span data-i18n="invest.min">Start with one share and add more whenever you can</span></div>
-      <div class="stat reveal"><p class="eyebrow" data-i18n="invest.maturityEb">Maturity</p><strong class="stat__tbd" data-i18n="invest.maturityTbd">To be determined</strong><span data-i18n="invest.maturity">The Invest Small maturity period will be announced by management. Sell-backs run in the May and November windows.</span></div>
+      <div class="stat reveal"><p class="eyebrow" data-i18n="invest.perShareEb">Per unit</p><strong>৳10,000</strong><span data-i18n="invest.perShare">1 unit = ৳10,000, 2 units = ৳20,000, 3 units = ৳30,000</span></div>
+      <div class="stat stat--light reveal"><p class="eyebrow" data-i18n="invest.minEb">Minimum vesting</p><strong>1 <small data-i18n="unit.year">year</small></strong><span data-i18n="invest.min">The minimum vesting period</span></div>
+      <div class="stat reveal"><p class="eyebrow" data-i18n="invest.maturityEb">Maturity</p><strong>3 <small data-i18n="unit.years">years</small></strong><span data-i18n="invest.maturity">The maturity period</span></div>
     </div>
+
+    <div class="own__tablewrap reveal"><table class="own__table tiers">
+      <thead><tr><th data-i18n="tier.amount">Investment amount</th><th data-i18n="tier.rate">Annual return rate</th></tr></thead>
+      <tbody>
+        <tr><td data-i18n="tier.r1">৳10,000–৳100,000</td><td data-i18n="tier.v1">9% per year</td></tr>
+        <tr><td data-i18n="tier.r2">৳110,000–৳230,000</td><td data-i18n="tier.v2">10% per year</td></tr>
+        <tr><td data-i18n="tier.r3">৳240,000–৳490,000</td><td data-i18n="tier.v3">11% per year</td></tr>
+      </tbody>
+    </table></div>
 
     <form class="calc card reveal" id="calc" aria-labelledby="calc-title" novalidate>
       <div class="calc__head">
-        <p class="eyebrow" data-i18n="calc.eyebrow">Projection</p>
-        <h3 class="h-m" id="calc-title" data-i18n="calc.title">What could a share become?</h3>
+        <p class="eyebrow" data-i18n="calc.eyebrow">Choose your units</p>
+        <h3 class="h-m" id="calc-title" data-i18n="calc.title">How much would you like to invest?</h3>
       </div>
       <div class="calc__body">
         <div class="calc__inputs">
-          <label class="field"><span data-i18n="calc.amount">Amount (৳)</span><input type="number" name="amount" id="calc-amount" min="10000" step="10000" value="100000" inputmode="numeric"></label>
-          <label class="field field--range"><span data-i18n="calc.years">Years</span><input type="range" name="years" id="calc-years" min="1" max="10" value="5"><output id="calc-years-out">5</output></label>
-          <p class="calc__shares"><span data-i18n="calc.shares">Shares</span> <strong id="calc-shares">10</strong></p>
+          <label class="field own__stepper"><span data-i18n="calc.units">Units</span>
+            <span class="own__step"><button type="button" class="own__btn" data-unit-step="-1" aria-label="One unit fewer">−</button><input type="number" id="calc-units" min="1" max="49" step="1" value="1" inputmode="numeric"><button type="button" class="own__btn" data-unit-step="1" aria-label="One unit more">+</button></span>
+          </label>
         </div>
         <div class="calc__out" aria-live="polite">
-          <div><span class="calc__k" data-i18n="calc.low">Projected value, cautious</span><strong id="calc-low">৳ 133,823</strong><em data-i18n="calc.lowRate">6 % a year</em></div>
-          <div><span class="calc__k" data-i18n="calc.high">Projected value, optimistic</span><strong id="calc-high">৳ 176,234</strong><em data-i18n="calc.highRate">12 % a year</em></div>
+          <div><span class="calc__k" data-i18n="calc.amount">Investment amount</span><strong id="calc-amount">৳10,000</strong></div>
+          <div><span class="calc__k" data-i18n="calc.rate">Annual return rate</span><strong id="calc-rate">9%</strong><em data-i18n="calc.perYear">per year, until completion</em></div>
         </div>
       </div>
-      <p class="note" id="calc-note" data-i18n="calc.note">Projection only. Assumes 6 %–12 % annual appreciation of the management buy-back price, before fees and tax. Not a guarantee. Property values can fall as well as rise.</p>
+      <p class="note" id="calc-note" data-i18n="calc.note">These returns apply only until the project is completed. After completion this option pays no further returns, because it does not give ownership of the project property.</p>
     </form>
+  </div>
+</section>
+
+<!-- LARGE INVESTORS -->
+<section class="chapter sand" id="large" data-chapter-name="Large investors" data-chapter-index="00">
+  <div class="wrap">
+    <p class="eyebrow reveal" data-i18n="large.eyebrow">Large investors · ৳2 crore to ৳5 crore</p>
+    <h2 class="h-xl reveal" data-i18n="large.title">Invest at scale, and join the team that sells it.</h2>
+    <p class="lede reveal" data-i18n="large.lede">Alongside the land allocated to you on booking, large investors take an active role in the project.</p>
+    <ol class="large__list reveal-group">
+      <li class="reveal"><strong data-i18n="large.b1">Director of Sales</strong><span data-i18n="large.b1b">You are onboarded as a Director of Sales.</span></li>
+      <li class="reveal"><strong data-i18n="large.b2">Exclusive premium office space</strong><span data-i18n="large.b2b">Premium office space for your own use, including a table and chair.</span></li>
+      <li class="reveal"><strong data-i18n="large.b3">Sales responsibility</strong><span data-i18n="large.b3b">You are assigned responsibility for selling project shares.</span></li>
+      <li class="reveal"><strong data-i18n="large.b4">Monthly remuneration</strong><span data-i18n="large.b4b">Paid monthly for carrying out these sales responsibilities.</span></li>
+      <li class="reveal"><strong data-i18n="large.b5">Sales commission</strong><span data-i18n="large.b5b">An incentive or commission on the shares you sell.</span></li>
+      <li class="reveal"><strong data-i18n="large.b6">50–100 shares to sell</strong><span data-i18n="large.b6b">100 is the initial maximum, and more can be made available. This is a sales allocation, not a limit on your investment or ownership.</span></li>
+      <li class="reveal"><strong data-i18n="large.b7">9%–11% annual halal incentive</strong><span data-i18n="large.b7b">Received after the project is completed.</span></li>
+      <li class="reveal"><strong data-i18n="large.b8">Listed on the website</strong><span data-i18n="large.b8b">Large investors are listed on this website.</span></li>
+    </ol>
+    <form class="sales card reveal" id="sales-form" aria-labelledby="sales-title" novalidate>
+      <div><p class="eyebrow" data-i18n="large.salesEb">Above ৳5 crore</p><h3 class="h-s" id="sales-title" data-i18n="large.salesTitle">Talk to Sales</h3></div>
+      <label class="field"><span data-i18n="lead.name">Full name</span><input name="name" required autocomplete="name"></label>
+      <label class="field"><span data-i18n="lead.phone">Phone number</span><input name="phone" type="tel" required autocomplete="tel"></label>
+      <button class="pill" type="submit" data-i18n="large.salesCta">Ask Sales to call me</button>
+      <p class="note" id="sales-error" role="alert" hidden></p>
+      <p class="note" id="sales-ok" role="status" hidden data-i18n="large.salesOk">Thank you. Our sales team will contact you.</p>
+    </form>
+  </div>
+</section>
+
+<!-- LAKESIDE CLUB -->
+<section class="club dark" id="club" data-chapter-name="Lakeside Club" data-chapter-index="00">
+  <x-img slot="interior-coffee" alt="A warm lounge with lake views" class="club__img" sizes="100vw">
+  <div class="wrap club__copy">
+    <p class="eyebrow reveal" data-i18n="club.eyebrow">For shareholders only</p>
+    <h2 class="h-xl h-xl--big reveal" data-i18n="club.title">The Lakeside Club.</h2>
+    <p class="lede reveal" data-i18n="club.lede">Your share opens the door. Tea and coffee at the club are complimentary for shareholders, with the lake close by.</p>
   </div>
 </section>
 
@@ -514,30 +550,13 @@
 </section>
 
 <!-- 11 WITHDRAWAL FLEXIBILITY -->
-<section class="chapter light" id="withdraw" data-chapter-name="Exit" data-chapter-index="04">
+<section class="chapter light" id="withdraw" data-chapter-name="Timing" data-chapter-index="04">
   <div class="wrap">
-    <p class="eyebrow reveal" data-i18n="withdraw.eyebrow">Withdrawal flexibility</p>
-    <h2 class="h-xl reveal" data-i18n="withdraw.title">Hold to maturity. Or leave when it suits you.</h2>
-    <div class="exitline reveal" role="img" aria-label="Timeline: no exit before 90 days; early exit with 5 percent fee from 90 to 180 days; 2.5 percent fee from 180 days until maturity; the maturity period is to be determined; buy-back windows in May and November">
-      <svg class="exitline__svg" viewBox="0 0 1000 120" preserveAspectRatio="none" aria-hidden="true">
-        <line class="exitline__base" x1="0" y1="60" x2="1000" y2="60"/>
-        <line class="exitline__seg exitline__seg--lock" x1="0" y1="60" x2="247" y2="60"/>
-        <line class="exitline__seg exitline__seg--t1" x1="247" y1="60" x2="493" y2="60"/>
-        <line class="exitline__seg exitline__seg--t2" x1="493" y1="60" x2="1000" y2="60"/>
-        <g class="exitline__ticks"><line x1="0" y1="46" x2="0" y2="74"/><line x1="247" y1="46" x2="247" y2="74"/><line x1="493" y1="46" x2="493" y2="74"/><line x1="1000" y1="46" x2="1000" y2="74"/></g>
-        <g class="exitline__dots"><circle cx="0" cy="60" r="4"/><circle cx="247" cy="60" r="4"/><circle cx="493" cy="60" r="4"/><circle cx="1000" cy="60" r="4"/></g>
-      </svg>
-      <ul class="exitline__marks">
-        <li style="--x:0%"><strong data-i18n="withdraw.day0">Day 0</strong><span data-i18n="withdraw.buy">You buy</span></li>
-        <li style="--x:24.7%"><strong data-i18n="withdraw.day90">Day 90</strong><span data-i18n="withdraw.t1">Early exit opens · 5 % fee</span></li>
-        <li style="--x:49.3%"><strong data-i18n="withdraw.day180">Day 180</strong><span data-i18n="withdraw.t2">Fee drops to 2.5 %</span></li>
-        <li style="--x:100%"><strong data-i18n="withdraw.mTbd">Maturity</strong><span data-i18n="withdraw.mature">Period to be determined · no fee after</span></li>
-      </ul>
-    </div>
+    <p class="eyebrow reveal" data-i18n="withdraw.eyebrow">When each option pays</p>
+    <h2 class="h-xl reveal" data-i18n="withdraw.title">Two options, two clear timelines.</h2>
     <div class="windows reveal-group">
-      <div class="card reveal"><p class="eyebrow" data-i18n="withdraw.w">Buy-back windows</p><h3 class="h-s">May · November</h3><p data-i18n="withdraw.wB">Twice a year management buys back matured shares at the published price. Request from the portal, receive to your bank or MFS wallet.</p></div>
-      <div class="card reveal"><p class="eyebrow" data-i18n="withdraw.e">Early exit</p><h3 class="h-s" data-i18n="withdraw.eT">After 90 days</h3><p data-i18n="withdraw.eB">Sell before maturity with a small fee. Nothing before 90 days unless hardship is approved.</p></div>
-      <div class="card card--forest reveal"><p class="eyebrow" data-i18n="withdraw.p">Price</p><h3 class="h-s" data-i18n="withdraw.pT">Invest Small: price-based</h3><p data-i18n="withdraw.pB">For Invest Small, your buy-back price is management's published price on the day you sell, and no dividends are promised. Early dividends are a full-share benefit.</p></div>
+      <div class="card reveal"><p class="eyebrow" data-i18n="withdraw.w">৳10,000 option</p><h3 class="h-s" data-i18n="withdraw.wT">Returns end at completion</h3><p data-i18n="withdraw.wB">Annual returns of 9%, 10% or 11% by amount invested apply only until the project is completed. Minimum vesting is 1 year and maturity is 3 years.</p></div>
+      <div class="card card--forest reveal"><p class="eyebrow" data-i18n="withdraw.p">Property shares</p><h3 class="h-s" data-i18n="withdraw.pT">Profit starts after completion</h3><p data-i18n="withdraw.pB">Annual profit sharing of 9%–11%, determined by management, begins after the project is completed and starts operations.</p></div>
     </div>
   </div>
 </section>
@@ -559,7 +578,7 @@
       <div class="orb" aria-hidden="true"><span></span><span></span><span></span></div>
       <ol class="transcript" aria-label="Sample conversation" data-sample="true">
         <li class="transcript__u"><span data-i18n="ai.q1">What is the smallest amount I can invest, and when can I sell?</span></li>
-        <li class="transcript__a"><span data-i18n="ai.a1">You can start from one share. The Invest Small maturity period is to be determined, and management buys shares back in the May and November windows. Shall I show the projection for your amount?</span></li>
+        <li class="transcript__a"><span data-i18n="ai.a1">You can start from ৳10,000, one unit of the company investment. Minimum vesting is 1 year and maturity is 3 years. Shall I show the rate for your amount?</span></li>
         <li class="transcript__u"><span data-i18n="ai.q2">আমি কি প্রবাস থেকে বিনিয়োগ করতে পারি?</span></li>
         <li class="transcript__a"><span data-i18n="ai.a2">হ্যাঁ। পাসপোর্ট দিয়ে কেওয়াইসি সম্পন্ন করে ব্যাংকিং চ্যানেলে বিনিয়োগ করা যায়। কাগজপত্র পোর্টালেই সামলানো হয়।</span></li>
       </ol>
@@ -690,10 +709,10 @@
     <p class="eyebrow reveal" data-i18n="faq.eyebrow">Questions</p>
     <h2 class="h-xl reveal" data-i18n="faq.title">Asked often. Answered plainly.</h2>
     <div class="faqs reveal-group">
-      <details class="faq reveal" data-faq="minimum"><summary data-i18n="faq.q1">What is the smallest amount I can invest?</summary><p data-i18n="faq.a1">One share. The indicative share price is shown above and confirmed in the portal before any payment.</p></details>
-      <details class="faq reveal" data-faq="sell"><summary data-i18n="faq.q2">When can I sell?</summary><p data-i18n="faq.a2">The Invest Small maturity period is to be determined and will be announced by management. Management buys back in May and November. After 90 days you can exit early with a 5 % fee, dropping to 2.5 % after 180 days.</p></details>
-      <details class="faq reveal" data-faq="full-share"><summary data-i18n="faq.q9">What does a full share include?</summary><p data-i18n="faq.a9">The property is divided into 33,000 equal shares at ৳495,000 each, and every share represents the same land area: about 8.73 sq ft (0.012121 katha) of the 400-katha site. Full-share buyers also receive a free 2-night, 3-day stay when the hotel opens and early dividends, with details determined by management. These benefits are for full-share buyers, not Invest Small participants.</p></details>
-      <details class="faq reveal" data-faq="guarantee"><summary data-i18n="faq.q3">Is the return guaranteed?</summary><p data-i18n="faq.a3">No. Every figure on this page is a projection. Property values can fall as well as rise, and buy-back prices follow management's published valuation.</p></details>
+      <details class="faq reveal" data-faq="minimum"><summary data-i18n="faq.q1">What is the smallest amount I can invest?</summary><p data-i18n="faq.a1">৳10,000, which is one unit of the company investment option. A property share is priced at ৳495,000.</p></details>
+      <details class="faq reveal" data-faq="sell"><summary data-i18n="faq.q2">How does the ৳10,000 option work?</summary><p data-i18n="faq.a2">It is an investment in the company, in units of ৳10,000. Minimum vesting is 1 year and maturity is 3 years. Annual returns of 9%, 10% or 11%, by amount invested, apply only until the project is completed. It gives no ownership of the project property, so there are no further returns after completion.</p></details>
+      <details class="faq reveal" data-faq="full-share"><summary data-i18n="faq.q9">What does a property share include?</summary><p data-i18n="faq.a9">Each share is priced at ৳495,000 and gives 50 sq ft of the property, approx. 0.020 decimal. Paying upfront earns a 10% discount, bringing the price to ৳445,500, and an installment option is available. Shareholders receive a free 2-night, 3-day stay when the hotel opens and access to the Lakeside Club. Annual profit sharing of 9%–11%, determined by management, is halal income that begins after the project is completed and starts operations.</p></details>
+      <details class="faq reveal" data-faq="guarantee"><summary data-i18n="faq.q3">Is the return guaranteed?</summary><p data-i18n="faq.a3">No. The rates shown are the terms of each option, not a guarantee. Property share profit is determined by management within the 9%–11% range, and it begins only after the project is completed and starts operations.</p></details>
       <details class="faq reveal" data-faq="nrb"><summary data-i18n="faq.q4">I live abroad. Can I invest?</summary><p data-i18n="faq.a4">Yes. Non-resident Bangladeshis complete KYC with a passport and invest through banking channels. Sending proceeds abroad needs a bank or legal opinion, which we help arrange.</p></details>
       <details class="faq reveal" data-faq="payments"><summary data-i18n="faq.q5">How do I pay?</summary><p data-i18n="faq.a5">bKash, Nagad, Rocket, Upay, cards and net banking through a gateway, bank transfer by BEFTN, NPSB or RTGS, or offline at the office. Every payment is verified by a person before it counts.</p></details>
       <details class="faq reveal" data-faq="whole-unit"><summary data-i18n="faq.q6">Can I buy a whole unit instead?</summary><p data-i18n="faq.a6">Yes. Whole units follow the Bangladesh purchase steps above, tracked step by step in the owner portal with a document vault.</p></details>
@@ -786,6 +805,7 @@
           <li><a href="/legal/privacy" data-i18n="footer.privacy">Privacy</a></li>
           <li><a href="/legal/terms" data-i18n="footer.terms">Terms</a></li>
           <li><a href="/legal/risk" data-i18n="footer.risk">Risk disclosure</a></li>
+          <li><a href="/v2/" data-track="new_design_opened" data-i18n="footer.newDesign">View the new design</a></li>
         </ul>
       </div>
       <p class="footer__risk note" data-i18n="footer.riskNote">Lakeside Pavilion is a concept under development. All photographs are artist's impressions generated for illustration; the finished building may differ. Figures described as projections are not guaranteed and property values can fall as well as rise. Shares are offered subject to applicable Bangladesh regulation and legal sign-off. © 2026 Lakeside Pavilion. All rights reserved.</p>

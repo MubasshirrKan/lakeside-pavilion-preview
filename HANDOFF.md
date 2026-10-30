@@ -51,3 +51,24 @@ When committing through the GitHub API, stop on errors and check the diff before
 2. **Translate screen-reader labels.** The nav button and gallery control labels are English only.
 3. **Refresh the docs.** `site/MOTION-SPEC.md` still describes the removed chapters.
 4. **Clean up unused media.** `site/public/video/mist.mp4` is no longer used by the page.
+
+## Corrections and new design (30 October 2026)
+
+Corrections from `lakeside_website_corrections_prompt.md` are applied to the landing page, its Bangla text and the chat knowledge pack: no total share count, no katha, 50 sq ft and approx. 0.020 decimal per share, 840 parking spaces, ৳495,000 with a 10% upfront price of ৳445,500, the Lakeside Club, 9%–11% profit after completion, the ৳10,000 units with tiers, and the ৳2 crore to ৳5 crore option with Talk to Sales.
+
+The new design is a plain static page in `site/public/v2/`, served at `/v2/` and linked from the current footer. It has no build step and no scroll animation. Fonts are Poppins and Anek Bangla, loaded from Google Fonts.
+
+- Hero video: replace the `<img class="hero__media">` with the `<video>` shown in the comment above it.
+- Live status: edit `site/public/v2/status.json`. Set `sample` to false when real figures start.
+- WhatsApp: set `WHATSAPP` at the top of `site/public/v2/v2.js`.
+
+Removed from the current site because they conflict with the brief: early dividends for property shares, the 6%–12% projection, and the 90-day exit, early-exit fees and May and November buy-back windows.
+
+Open questions for the client:
+- 50 sq ft and 0.020 decimal do not match as a conversion: 0.020 decimal is about 8.7 sq ft.
+- How the 3-year maturity works if the project completes earlier, and how principal is repaid.
+- Installment schedule, land allocation, remuneration and commission are not supplied.
+- Real WhatsApp number, phone number, company name and team names.
+- Whether the price rise on the new page can be stated as fact, and the legal basis for selling company investments to the public.
+- Leads still stay in the visitor's browser because there is no backend. Reviews are labelled demo.
+

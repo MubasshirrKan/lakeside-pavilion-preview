@@ -1,26 +1,26 @@
 import { track, getAttribution, decorateUrl } from './track.js';
 import { PLATFORM_PATHS, platformUrl } from './config.js';
 
-// --- Share rules (indicative; management publishes the live price in the portal) ---
-export const RULES = { sharePrice: 10000, lowRate: 0.06, highRate: 0.12, maturityMonths: 12, windows: ['May', 'November'] };
-const fmt = new Intl.NumberFormat('en-IN', { maximumFractionDigits: 0 });
-const money = n => '৳ ' + fmt.format(Math.round(n));
+// --- ৳10,000 company investment: units and the annual return tiers ---
+export const UNIT = { price: 10000, max: 49 };
+export const tierRate = amount => amount <= 100000 ? 9 : amount <= 230000 ? 10 : 11;
 
 export function initCalculator() {
   const form = document.getElementById('calc'); if (!form) return;
-  const amount = form.querySelector('#calc-amount'), years = form.querySelector('#calc-years'), yOut = form.querySelector('#calc-years-out');
-  const shares = form.querySelector('#calc-shares'), low = form.querySelector('#calc-low'), high = form.querySelector('#calc-high');
+  const input = form.querySelector('#calc-units'), amount = form.querySelector('#calc-amount'), rate = form.querySelector('#calc-rate');
+  const clamp = v => Math.min(UNIT.max, Math.max(1, Math.round(Number(v) || 1)));
   let t;
   const update = (fromUser) => {
-    const a = Math.max(0, Number(amount.value) || 0), y = Number(years.value) || 1;
-    yOut.value = y; yOut.textContent = y;
-    shares.textContent = fmt.format(Math.floor(a / RULES.sharePrice));
-    low.textContent = money(a * Math.pow(1 + RULES.lowRate, y));
-    high.textContent = money(a * Math.pow(1 + RULES.highRate, y));
-    if (fromUser) { clearTimeout(t); t = setTimeout(() => track('calculator_used', { amount: a, years: y }), 800); }
+    const units = clamp(input.value), a = units * UNIT.price, loc = document.documentElement.lang === 'bn' ? 'bn-BD' : 'en-US';
+    amount.textContent = '৳' + a.toLocaleString(loc);
+    rate.textContent = tierRate(a).toLocaleString(loc) + '%';
+    if (fromUser) { clearTimeout(t); t = setTimeout(() => track('calculator_used', { units }), 800); }
   };
-  amount.addEventListener('input', () => update(true)); years.addEventListener('input', () => update(true));
+  input.addEventListener('input', () => update(true));
+  input.addEventListener('change', () => { input.value = String(clamp(input.value)); update(true); });
+  form.querySelectorAll('[data-unit-step]').forEach(b => b.addEventListener('click', () => { input.value = String(clamp(Number(input.value) + Number(b.dataset.unitStep))); update(true); }));
   form.addEventListener('submit', e => e.preventDefault());
+  window.addEventListener('lp:lang', () => update(false));
   update(false);
 }
 
@@ -56,6 +56,20 @@ export function initLeadForm() {
     track('lead_submitted', { interest: lead.interest, budget: lead.budget, contactTime: lead.contactTime, kind: 'enquiry' });
     form.querySelectorAll('input, select, button').forEach(el => { if (el.type !== 'submit') el.disabled = true; });
     form.querySelector('button[type="submit"]').hidden = true; ok.hidden = false;
+  });
+}
+
+export function initSalesForm() {
+  const form = document.getElementById('sales-form'); if (!form) return;
+  const err = document.getElementById('sales-error'), ok = document.getElementById('sales-ok');
+  form.addEventListener('submit', e => {
+    e.preventDefault();
+    if (!validate(form, err)) return;
+    const d = Object.fromEntries(new FormData(form).entries());
+    saveLead({ kind: 'talk-to-sales', name: d.name.trim(), phone: d.phone.trim() });
+    track('lead_submitted', { kind: 'talk-to-sales' });
+    form.querySelectorAll('input, button').forEach(el => { el.disabled = true; });
+    ok.hidden = false;
   });
 }
 

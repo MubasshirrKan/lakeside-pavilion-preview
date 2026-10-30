@@ -1,0 +1,17 @@
+{
+  "sample": true,
+  "updated": "2026-10-30",
+  "overall": 3,
+  "stages": [
+    { "key": "s1", "weight": 3, "state": "current" },
+    { "key": "s2", "weight": 10, "state": "next" },
+    { "key": "s3", "weight": 10, "state": "next" },
+    { "key": "s4", "weight": 10, "state": "next" },
+    { "key": "s5", "weight": 10, "state": "next" },
+    { "key": "s6", "weight": 25, "state": "next" },
+    { "key": "s7", "weight": 10, "state": "next" },
+    { "key": "s8", "weight": 8, "state": "next" },
+    { "key": "s9", "weight": 9, "state": "next" },
+    { "key": "s10", "weight": 5, "state": "next" }
+  ]
+}
