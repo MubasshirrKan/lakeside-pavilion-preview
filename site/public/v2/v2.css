@@ -400,3 +400,19 @@ dd { font-size: clamp(20px, 2.2vw, 26px); font-weight: 600; overflow-wrap: anywh
   .how li { grid-template-columns: 1fr; }
   .faqwrap { grid-template-columns: 1fr; }
 }
+
+/* lead form success state with a drawn tick */
+.lead__done { display: grid; justify-items: center; text-align: center; gap: 8px; padding: clamp(32px, 4vw, 56px) 24px; background: #fff; border: 1px solid var(--line); border-radius: var(--r); box-shadow: var(--shadow); opacity: 0; transform: translateY(8px); transition: opacity .4s, transform .4s; }
+.lead__done.is-on { opacity: 1; transform: none; }
+.lead__done h3 { font-size: 24px; margin-top: 8px; }
+.lead__done p { color: var(--mute); }
+.tick { width: 88px; height: 88px; }
+.tick__ring { fill: var(--lime); stroke: var(--pine); stroke-width: 2.5; stroke-dasharray: 227; stroke-dashoffset: 227; transform: rotate(-90deg); transform-origin: 50% 50%; }
+.tick__mark { fill: none; stroke: var(--pine); stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 50; stroke-dashoffset: 50; }
+.is-on .tick__ring { animation: draw .6s ease forwards; }
+.is-on .tick__mark { animation: draw .45s ease .45s forwards; }
+.is-on .tick { animation: pop .5s cubic-bezier(.2,1.4,.4,1) .85s; }
+@keyframes draw { to { stroke-dashoffset: 0; } }
+@keyframes pop { 50% { transform: scale(1.12); } }
+@media (prefers-reduced-motion: reduce) { .tick__ring, .tick__mark { stroke-dashoffset: 0; animation: none; } .lead__done { transition: none; opacity: 1; transform: none; } }
+

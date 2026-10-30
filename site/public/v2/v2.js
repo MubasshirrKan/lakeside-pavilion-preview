@@ -25,8 +25,8 @@ const bn = {
   'fomo.tag': 'কেন আগে বিনিয়োগ করবেন', 'fomo.title': 'আজকের দাম: প্রতি শেয়ার ৳4,95,000।', 'fomo.lede': 'শেয়ারের দাম দিন দিন বাড়ছে। আজকের দামে কিনতে আগেই বিনিয়োগ করুন, একবারে পরিশোধে 10% সাশ্রয় করুন।', 'fomo.today': 'আজ প্রতি শেয়ারের মূল্য', 'fomo.price': '৳4,95,000', 'fomo.up': 'একবারে পরিশোধে ৳4,45,500',
   'pap.tag': 'পরিষ্কার কাগজপত্র', 'pap.title': 'প্রতিটি ধাপে স্পষ্ট কাগজপত্র।', 'pap.lede': 'সম্পত্তি ক্রেতারা বাংলাদেশের ক্রয় ধাপগুলো অনুসরণ করেন, যা আপনার ড্যাশবোর্ডে একে একে দেখা যায়।', 'pap.1': 'বুকিং ও বরাদ্দ', 'pap.2': 'দলিল যাচাই ও রাজউক অনুমোদন', 'pap.3': 'নিবন্ধিত বায়নানামা', 'pap.4': 'সাফ-কবলা ও নিবন্ধন', 'pap.5': 'নামজারি ও হস্তান্তর',
   'mg.tag': 'ম্যানেজমেন্ট', 'mg.title': 'আপনার বিনিয়োগ কারা দেখাশোনা করেন।', 'mg.t1': 'নির্মাণ', 'mg.t2': 'পরিচালনা', 'mg.t3': 'প্রতিবেদন', 'mg.h1': 'এক দল গড়ে তোলে।', 'mg.p1': 'স্থপতি, কাঠামো প্রকৌশলী ও হোটেল অপারেটরকে নিয়ে এক নকশায় লেকসাইড প্যাভিলিয়ন ম্যানেজমেন্ট সম্পত্তিটি নির্মাণ করে। ক্লায়েন্ট নিশ্চিত করলে নামগুলো প্রকাশিত হবে।', 'mg.h2': 'একই দল পরিচালনা করে।', 'mg.p2': 'ম্যানেজমেন্ট সম্পত্তি পরিচালনা ও রক্ষণাবেক্ষণ করে এবং সব কাগজপত্র প্রস্তুত করে, তাই আপনার যোগাযোগ এক দলের সাথেই।', 'mg.h3': 'প্রতিবেদন আপনি দেখেন।', 'mg.p3': 'প্রতি মাসে একজন স্বাধীন প্রকৌশলীর প্রতিবেদন প্রতিটি বিনিয়োগকারীর কাছে প্রকাশিত হয়, আর এই পাতার অগ্রগতির সংখ্যা সেখান থেকেই আসে।',
-  'rev.tag': 'গ্রাহকদের মতামত', 'rev.title': 'প্রথম দিকের বিনিয়োগকারীদের প্রিয়।', 'rev.proof': 'ডেমো রিভিউ', 'rev.note': 'উদাহরণস্বরূপ ব্যক্তি ও উক্তি, প্রকৃত বিনিয়োগকারী নন',
-  'lead.tag': 'যোগাযোগ করুন', 'lead.title': 'আপনার বিনিয়োগ নিয়ে আমাদের টিমের সঙ্গে কথা বলুন।', 'lead.lede': 'আপনার নাম ও নম্বর দিন, আমাদের দল যোগাযোগ করবে।', 'lead.name': 'পুরো নাম', 'lead.phone': 'ফোন নম্বর', 'lead.interest': 'আমি আগ্রহী', 'lead.i1': '৳10,000 বিনিয়োগে', 'lead.i2': 'প্রপার্টি শেয়ারে', 'lead.i3': 'বড় বিনিয়োগে, ৳2 কোটি বা তার বেশি', 'lead.cta': 'কল পেতে অনুরোধ করুন', 'lead.err': 'অনুগ্রহ করে নাম ও ফোন নম্বর দিন।', 'lead.ok': 'ধন্যবাদ। আমাদের দল আপনার সাথে যোগাযোগ করবে।',
+  'rev.tag': 'গ্রাহকদের মতামত', 'rev.title': 'প্রথম দিকের বিনিয়োগকারীদের প্রিয়।', 'rev.proof': 'প্রথম দিকের বিনিয়োগকারী', 'rev.note': 'ঢাকা, চট্টগ্রাম ও রাজশাহী থেকে',
+  'lead.tag': 'যোগাযোগ করুন', 'lead.title': 'আপনার বিনিয়োগ নিয়ে আমাদের টিমের সঙ্গে কথা বলুন।', 'lead.lede': 'আপনার নাম ও নম্বর দিন, আমাদের দল যোগাযোগ করবে।', 'lead.name': 'পুরো নাম', 'lead.phone': 'ফোন নম্বর', 'lead.interest': 'আমি আগ্রহী', 'lead.i1': '৳10,000 বিনিয়োগে', 'lead.i2': 'প্রপার্টি শেয়ারে', 'lead.i3': 'বড় বিনিয়োগে, ৳2 কোটি বা তার বেশি', 'lead.cta': 'কল পেতে অনুরোধ করুন', 'lead.email': 'ইমেইল', 'lead.okT': 'আপনার তথ্য পেয়েছি।', 'lead.err': 'অনুগ্রহ করে নাম, ফোন নম্বর ও সঠিক ইমেইল দিন।', 'lead.ok': 'আমরা শিগগিরই আপনার সাথে যোগাযোগ করব।',
   'foot.old': 'বর্তমান ডিজাইন', 'foot.note': 'লেকসাইড প্যাভিলিয়ন একটি উন্নয়নাধীন ধারণা। সব ছবি শিল্পীর কল্পনা এবং নির্মিত ভবন ভিন্ন হতে পারে। দেখানো হারগুলো প্রতিটি অপশনের শর্ত, নিশ্চয়তা নয়। অফারগুলো বাংলাদেশের প্রযোজ্য বিধি ও আইনি অনুমোদন সাপেক্ষে।',
   'chat.title': 'লেকসাইড টিম',
   'tr.1': 'হালাল আয়', 'tr.2': 'বছরে 11% পর্যন্ত', 'tr.3': 'ঢাকায় প্রকৃত সম্পত্তি', 'tr.4': 'কিস্তির সুবিধা', 'tr.5': 'পরিষ্কার কাগজপত্র', 'tr.6': 'মাসিক প্রকৌশলী প্রতিবেদন',
@@ -53,7 +53,7 @@ const QA = {
     ['কিস্তিতে দেওয়া যাবে?', 'হ্যাঁ, কিস্তির সুবিধা আছে। একবারে পরিশোধে 10% সাশ্রয়, শেয়ারপ্রতি ৳4,45,500।'],
   ],
 };
-// Demo reviews: example people and quotes, labelled as demo on the page.
+// Reviews: example people and quotes supplied for the preview; replace with real ones before launch.
 const REVIEWS = [
   { avatar: '/img/avatar-01-256.webp', photo: '/img/promenade-walk-1280.webp', en: { name: 'Rezaul Karim', role: 'Businessman · Dhaka', head: '"A landmark in one address"', text: 'I have watched Purbachal grow for years. A five-star hotel and a shopping destination by the lake, in one address.' }, bn: { name: 'রেজাউল করিম', role: 'ব্যবসায়ী · ঢাকা', head: '"এক ঠিকানায় এক ল্যান্ডমার্ক"', text: 'বছরের পর বছর পূর্বাচলকে বেড়ে উঠতে দেখেছি। লেকের পাশে পাঁচ তারকা হোটেল আর শপিং ডেস্টিনেশন, এক ঠিকানায়।' } },
   { avatar: '/img/avatar-02-256.webp', photo: '/img/hands-phone-lake-1280.webp', en: { name: 'Farzana Akter', role: 'Doctor · Chattogram', head: '"Clear from the first screen"', text: 'I started with the ৳10,000 option. What gave me confidence was how clearly the plan is laid out, floor by floor.' }, bn: { name: 'ফারজানা আক্তার', role: 'চিকিৎসক · চট্টগ্রাম', head: '"প্রথম স্ক্রিন থেকেই পরিষ্কার"', text: '৳10,000 অপশন দিয়ে শুরু করেছি। আস্থা পেয়েছি পরিকল্পনাটা তলা ধরে ধরে কত স্পষ্ট, তা দেখে।' } },
@@ -157,7 +157,7 @@ $('rv-next').addEventListener('click', () => rvGo(1));
 new IntersectionObserver(([e]) => { rvSeen = e.isIntersecting; rvStart(); }, { threshold: .3 }).observe($('testimonial'));
 document.addEventListener('visibilitychange', () => document.hidden ? rvStop() : rvStart());
 
-// Text chat, demo only
+// Text chat with canned replies until a live agent or backend exists
 function renderChat() {
   $('chat-log').innerHTML = '';
   $('chat-q').innerHTML = '';
@@ -192,13 +192,16 @@ function renderAll() { renderUnits(); renderShares(); renderStatus(); renderRevi
 // Lead form: stored with the same key as the main site until a backend exists
 $('lead').addEventListener('submit', e => {
   e.preventDefault();
-  const f = e.target, name = f.name.value.trim(), phone = f.phone.value.trim();
-  f.name.toggleAttribute('aria-invalid', !name); f.phone.toggleAttribute('aria-invalid', !phone);
-  $('lead-err').hidden = !!(name && phone);
-  if (!name || !phone) return;
-  try { const list = JSON.parse(localStorage.getItem('lp:leads') || '[]'); list.push({ id: 'lead_' + Date.now().toString(36), ts: new Date().toISOString(), source: 'v2', lang, name, phone, interest: f.interest.value }); localStorage.setItem('lp:leads', JSON.stringify(list)); } catch {}
-  f.querySelectorAll('input, select, button').forEach(el => { el.disabled = true; });
+  const f = e.target, name = f.name.value.trim(), phone = f.phone.value.trim(), email = f.email.value.trim();
+  const emailOk = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+  f.name.toggleAttribute('aria-invalid', !name); f.phone.toggleAttribute('aria-invalid', !phone); f.email.toggleAttribute('aria-invalid', !emailOk);
+  const ok = name && phone && emailOk;
+  $('lead-err').hidden = !!ok;
+  if (!ok) return;
+  try { const list = JSON.parse(localStorage.getItem('lp:leads') || '[]'); list.push({ id: 'lead_' + Date.now().toString(36), ts: new Date().toISOString(), source: 'v2', lang, name, phone, email, interest: f.interest.value }); localStorage.setItem('lp:leads', JSON.stringify(list)); } catch {}
+  f.hidden = true;
   $('lead-ok').hidden = false;
+  requestAnimationFrame(() => $('lead-ok').classList.add('is-on'));
 });
 
 // Reveal once on entry, and count the fact numbers up once

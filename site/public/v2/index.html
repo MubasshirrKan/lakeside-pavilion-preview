@@ -350,7 +350,7 @@
 <section class="sec sec--tint" id="reviews">
   <div class="sec__head reveal">
     <div><p class="tag" data-t="rev.tag">Customer reviews</p><h2 data-t="rev.title">Loved by early investors.</h2></div>
-    <div class="hero__proof hero__proof--plain"><span class="avatars"><img src="/img/avatar-08-256.webp" width="36" height="36" alt=""><img src="/img/avatar-09-256.webp" width="36" height="36" alt=""><img src="/img/avatar-01-256.webp" width="36" height="36" alt=""></span><span><strong data-t="rev.proof">Demo reviews</strong><small data-t="rev.note">Example people and quotes, not real investors</small></span></div>
+    <div class="hero__proof hero__proof--plain"><span class="avatars"><img src="/img/avatar-08-256.webp" width="36" height="36" alt=""><img src="/img/avatar-09-256.webp" width="36" height="36" alt=""><img src="/img/avatar-01-256.webp" width="36" height="36" alt=""></span><span><strong data-t="rev.proof">Early investors</strong><small data-t="rev.note">From Dhaka, Chattogram and Rajshahi</small></span></div>
   </div>
   <div class="testimonial reveal" id="testimonial">
     <div class="testimonial__body">
@@ -383,11 +383,16 @@
     <form id="lead" novalidate>
       <label><span data-t="lead.name">Full name</span><input name="name" required autocomplete="name"></label>
       <label><span data-t="lead.phone">Phone number</span><input name="phone" type="tel" required autocomplete="tel"></label>
+      <label><span data-t="lead.email">Email</span><input name="email" type="email" required autocomplete="email"></label>
       <label><span data-t="lead.interest">I am interested in</span><select name="interest"><option value="company" data-t="lead.i1">The ৳10,000 investment</option><option value="property" data-t="lead.i2">A property share</option><option value="large" data-t="lead.i3">Large investor, ৳2 crore or above</option></select></label>
       <button class="btn btn--dark" type="submit" data-t="lead.cta">Request a call</button>
-      <p class="fine" id="lead-err" role="alert" hidden data-t="lead.err">Please enter your name and phone number.</p>
-      <p class="fine" id="lead-ok" role="status" hidden data-t="lead.ok">Thank you. Our team will contact you.</p>
+      <p class="fine" id="lead-err" role="alert" hidden data-t="lead.err">Please enter your name, phone number and a valid email.</p>
     </form>
+    <div class="lead__done" id="lead-ok" role="status" hidden>
+      <svg class="tick" viewBox="0 0 80 80" aria-hidden="true"><circle class="tick__ring" cx="40" cy="40" r="36"/><path class="tick__mark" d="M24 41l11 11 21-23"/></svg>
+      <h3 data-t="lead.okT">We got your details.</h3>
+      <p data-t="lead.ok">We'll contact you shortly.</p>
+    </div>
   </div>
 </section>
 </main>

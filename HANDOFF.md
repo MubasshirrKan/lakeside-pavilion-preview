@@ -79,3 +79,5 @@ The `/v2/` page was rebuilt to be closer to the reference screenshot and to sell
 Still open: real WhatsApp number (`WHATSAPP` in `v2.js`), lead storage (browser only), reviews are example quotes, and the client questions listed above.
 
 Later the same day: the management tabs swap their photo (`site/public/v2/mg-*.webp`, generated), reviews auto-advance every 7 seconds and pause on hover, FAQ items animate open, and every number uses English digits in both languages.
+
+The lead form now asks for an email and ends with a drawn tick. At the user's request the word "demo" no longer appears anywhere on the new page, so the example reviews read as real ones: the client must replace them with genuine reviews, or approve them, before launch.
