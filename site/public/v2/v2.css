@@ -201,11 +201,17 @@ dd { font-size: clamp(20px, 2.2vw, 26px); font-weight: 600; overflow-wrap: anywh
 .ticks li { padding: 12px 0 12px 30px; border-bottom: 1px solid var(--line); position: relative; }
 .ticks li::before { content: ''; position: absolute; left: 0; top: 19px; width: 14px; height: 14px; border-radius: 50%; background: var(--lime); border: 1px solid var(--pine); }
 
-.club { position: relative; margin: 0 12px; min-height: 72vh; display: flex; align-items: flex-end; border-radius: var(--r); overflow: hidden; color: #fff; }
+.club { position: relative; margin: 0 12px; min-height: 78vh; display: grid; align-content: end; border-radius: var(--r); overflow: hidden; color: #fff; }
 .club img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .club::after { content: ''; position: absolute; inset: 0; background: linear-gradient(to top, rgba(12,34,40,.85), rgba(12,34,40,.05) 70%); }
-.club div { position: relative; z-index: 1; padding: clamp(24px, 5vw, 64px); max-width: 620px; }
-.club p:last-child { margin-top: 10px; font-size: 18px; }
+.club__copy { position: relative; z-index: 1; padding: clamp(24px, 5vw, 64px) clamp(24px, 5vw, 64px) 18px; max-width: 620px; }
+.club__copy p:last-child { margin-top: 10px; font-size: 18px; }
+.club__facts { position: relative; z-index: 1; display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; padding: 0 clamp(24px, 5vw, 64px); }
+.club__facts li { padding: 16px 18px; border-radius: 18px; background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.18); backdrop-filter: blur(10px); display: grid; gap: 6px; }
+.club__facts small { font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--lime); }
+.club__facts strong { font-size: 15px; font-weight: 500; line-height: 1.4; }
+.club__note { position: relative; z-index: 1; padding: 12px clamp(24px, 5vw, 64px) clamp(20px, 3vw, 32px); font-size: 12px; color: rgba(255,255,255,.65); }
+@media (max-width: 767px) { .club__facts { grid-template-columns: 1fr; } .club { min-height: 0; } }
 
 .dot { width: 9px; height: 9px; border-radius: 50%; background: #2fa84f; animation: pulse 1.8s infinite; }
 @keyframes pulse { 50% { opacity: .35; } }
@@ -516,7 +522,8 @@ button.hero__card:hover { background: rgba(255,255,255,.95); }
 .dl img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
 .dl div { padding: 18px 20px 20px; display: grid; gap: 8px; align-content: start; }
 .dl p { font-size: 14px; color: var(--mute); }
-.dl .btn { justify-self: start; margin-top: 6px; min-height: 42px; padding: 0 20px; font-size: 14px; }
+.dl .btn { justify-self: start; margin-top: 6px; min-height: 44px; padding: 0 6px 0 20px; font-size: 14px; }
+.dl .btn i { width: 30px; height: 30px; display: grid; place-items: center; border-radius: 50%; background: #fff; color: var(--pine); font-size: 14px; }
 .dl .btn:hover i { transform: translateY(3px); }
 .gate { display: grid; gap: 12px; margin-top: 6px; }
 .gate label { display: grid; gap: 4px; font-size: 14px; font-weight: 500; }
