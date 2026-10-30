@@ -50,15 +50,15 @@
         <span><strong data-t="hero.proof">Early investors joining</strong><small data-t="hero.proofB">From Dhaka, Chattogram and abroad</small></span>
       </div>
     </div>
-    <aside class="hero__card">
+    <button class="hero__card" id="card-open" type="button" aria-haspopup="dialog" aria-controls="register">
       <img src="/img/aerial-site-640.webp" width="88" height="88" alt="">
       <div>
         <p class="eyebrow" data-t="hero.cardEb">★ Featured option</p>
         <strong data-t="hero.cardT">Property share</strong>
         <span data-t="hero.cardS">50 sq ft of real property in Dhaka</span>
-        <b>৳495,000</b>
+        <b>৳495,000 <i aria-hidden="true">→</i></b>
       </div>
-    </aside>
+    </button>
     <button class="hero__sound" id="sound" type="button" aria-pressed="false" aria-label="Pause video" data-t="hero.pause">Pause</button>
     <div class="hero__bar" id="hero-bar">
       <div class="hero__tabs" role="tablist" aria-label="Choose your path">
@@ -437,6 +437,26 @@
     <li data-t="dt.4">This option gives no ownership of the project property, so there are no further returns after completion</li>
   </ul>
   <a class="btn btn--dark" href="/app/register" data-t="cta.invest">Invest Now</a>
+  </div>
+</dialog>
+<dialog id="register" class="dlg">
+  <img class="dlg__img" src="/img/aerial-site-1280.webp" width="1280" height="853" alt="">
+  <div class="dlg__body">
+  <form method="dialog"><button class="dlg__x" aria-label="Close">×</button></form>
+  <p class="tag" data-t="rg.tag">Property share</p>
+  <h3 data-t="rg.title">Register to invest in Lakeside Pavilion.</h3>
+  <p class="dlg__lede" data-t="rg.lede">Create your free account, complete KYC with your NID or passport, and reserve your property share from your dashboard.</p>
+  <ul>
+    <li data-t="rg.1">৳495,000 per share, or ৳445,500 paid upfront</li>
+    <li data-t="rg.2">50 sq ft of real property in Dhaka, approx. 0.020 decimal</li>
+    <li data-t="rg.3">Installment payment option available</li>
+    <li data-t="rg.4">9%–11% annual halal profit after completion, set by management</li>
+    <li data-t="rg.5">Lakeside Club access and a free 2-night stay when the hotel opens</li>
+  </ul>
+  <div class="row row--tight">
+    <a class="btn btn--dark" href="/app/register" data-t="rg.cta">Create your account</a>
+    <a class="btn btn--line" href="/app/login" data-t="rg.signin">I already have one</a>
+  </div>
   </div>
 </dialog>
 <script type="module" src="/v2/v2.js"></script>

@@ -429,3 +429,13 @@ dd { font-size: clamp(20px, 2.2vw, 26px); font-weight: 600; overflow-wrap: anywh
 
 /* no floating buttons while a modal is open */
 body:has(dialog[open]) .float { display: none; }
+
+/* the hero featured card is a button that opens the register modal */
+button.hero__card { border: 0; font: inherit; color: inherit; text-align: left; cursor: pointer; }
+button.hero__card:hover { background: rgba(255,255,255,.95); }
+.hero__card b i { font-style: normal; font-size: 14px; margin-left: 4px; transition: transform .25s; }
+.hero__card:hover b i { transform: translateX(4px); }
+.dlg__lede { color: var(--mute); font-size: 15px; margin-bottom: 8px; }
+.row--tight { margin-top: 4px; }
+.dlg__body .row .btn { justify-self: auto; }
+
