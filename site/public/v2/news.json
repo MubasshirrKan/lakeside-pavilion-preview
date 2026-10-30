@@ -48,5 +48,72 @@
     "body": "প্রতি শেয়ার ৳495,000, একবারে পরিশোধে ৳445,500। কিস্তির সুবিধাও আছে।"
    }
   }
+ ],
+ "toasts": [
+  {
+   "href": "#refer",
+   "en": {
+    "title": "Referral bonus paid",
+    "body": "Abed Rahman received ৳5,000 in referral bonus.",
+    "btn": "Refer and earn"
+   },
+   "bn": {
+    "title": "রেফারেল বোনাস পরিশোধ",
+    "body": "আবেদ রহমান রেফারেল বোনাস হিসেবে ৳5,000 পেলেন।",
+    "btn": "রেফার করে আয় করুন"
+   }
+  },
+  {
+   "href": "/app/register",
+   "en": {
+    "title": "A new milestone",
+    "body": "We just crossed ৳40,000,000 in total investment.",
+    "btn": "Invest Now"
+   },
+   "bn": {
+    "title": "নতুন মাইলফলক",
+    "body": "আমরা এইমাত্র মোট ৳40,000,000 বিনিয়োগ ছাড়িয়েছি।",
+    "btn": "বিনিয়োগ করুন"
+   }
+  },
+  {
+   "href": "#invest",
+   "en": {
+    "title": "Just now",
+    "body": "Farzana from Chattogram bought 3 units of the ৳10,000 option.",
+    "btn": "See the option"
+   },
+   "bn": {
+    "title": "এইমাত্র",
+    "body": "চট্টগ্রামের ফারজানা ৳10,000 অপশনে 3 ইউনিট কিনলেন।",
+    "btn": "অপশনটি দেখুন"
+   }
+  },
+  {
+   "href": "#own",
+   "en": {
+    "title": "Property share booked",
+    "body": "A property share was booked from Dhaka a few minutes ago.",
+    "btn": "See property shares"
+   },
+   "bn": {
+    "title": "প্রপার্টি শেয়ার বুক হলো",
+    "body": "কয়েক মিনিট আগে ঢাকা থেকে একটি প্রপার্টি শেয়ার বুক হলো।",
+    "btn": "প্রপার্টি শেয়ার দেখুন"
+   }
+  },
+  {
+   "href": "/app/register",
+   "en": {
+    "title": "Today",
+    "body": "12 new investors joined Lakeside Pavilion today.",
+    "btn": "Join them"
+   },
+   "bn": {
+    "title": "আজ",
+    "body": "আজ 12 জন নতুন বিনিয়োগকারী লেকসাইড প্যাভিলিয়নে যুক্ত হলেন।",
+    "btn": "যুক্ত হোন"
+   }
+  }
  ]
 }
