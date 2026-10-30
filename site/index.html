@@ -50,12 +50,34 @@
 <header class="top" id="top">
   <a class="top__wordmark" href="#hero" aria-label="Lakeside Pavilion, back to top">Lakeside Pavilion</a>
   <span class="top__chapter" aria-live="polite"><span class="top__index" id="chapter-index">00</span> <span class="top__name" id="chapter-name" data-i18n="nav.home">Home</span></span>
+  <nav class="top__nav" aria-label="Main">
+    <a href="#gallery" data-nav-link data-i18n="nav.gallery">Gallery</a>
+    <a href="#invest" data-nav-link data-i18n="nav.invest">Invest</a>
+    <a href="#inside" data-nav-link data-i18n="nav.property">Property</a>
+    <a href="#progress" data-nav-link data-i18n="nav.progress">Progress</a>
+    <a href="#faq" data-nav-link data-i18n="nav.faq">FAQ</a>
+    <a href="#lead" data-nav-link data-i18n="nav.lead">Enquire</a>
+  </nav>
   <div class="top__right">
     <button class="lang" id="lang-toggle" type="button" aria-label="বাংলায় দেখুন" data-lang-label>বাংলা</button>
     <a class="top__signin" href="http://127.0.0.1:5173/login" data-platform="login" data-track="signin_click" data-i18n="cta.signin">Sign in</a>
     <a class="pill pill--fixed" id="cta-start" href="http://127.0.0.1:5173/register" data-platform="register" data-track="signup_started" data-i18n="cta.start">Start investing</a>
+    <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-panel"><span></span><span></span><span></span></button>
   </div>
 </header>
+<div class="navpanel" id="nav-panel" hidden>
+  <a href="#gallery" data-nav-link data-i18n="nav.gallery">Gallery</a>
+  <a href="#invest" data-nav-link data-i18n="nav.invest">Invest</a>
+  <a href="#inside" data-nav-link data-i18n="nav.property">Property</a>
+  <a href="#progress" data-nav-link data-i18n="nav.progress">Progress</a>
+  <a href="#faq" data-nav-link data-i18n="nav.faq">FAQ</a>
+  <a href="#lead" data-nav-link data-i18n="nav.lead">Enquire</a>
+  <div class="navpanel__foot">
+    <button class="lang" id="lang-toggle-menu" type="button">বাংলা</button>
+    <a class="top__signin" href="http://127.0.0.1:5173/login" data-platform="login" data-track="signin_click" data-i18n="cta.signin">Sign in</a>
+    <a class="pill" href="http://127.0.0.1:5173/register" data-platform="register" data-track="signup_started" data-i18n="cta.start">Start investing</a>
+  </div>
+</div>
 
 <nav class="chapters" id="chapter-menu" aria-label="Chapters">
   <span class="chapters__eyebrow eyebrow" data-i18n="nav.chapters">The story</span>
@@ -155,49 +177,36 @@
 </div>
 </section>
 
-<!-- 2 MIST → STATEMENT (t04.5s / t06.0s / t40.5s) -->
-<section class="mistchapter dark" id="create" data-chapter-name="Create" data-chapter-index="00">
-<div class="stick">
-  <div class="mistchapter__media" aria-hidden="true">
-    <div class="layer mistvideo" data-video data-video-loop="xfade" aria-hidden="true">
-      <video muted playsinline preload="none" poster="/img/mist-02-1920.webp" data-src="/video/mist.mp4"></video>
-    </div>
-    <x-img slot="mist-01" pclass="layer mistlayer mistlayer--1" alt="" sizes="100vw">
-    <x-img slot="mist-02" pclass="layer mistlayer mistlayer--2" alt="" sizes="100vw">
-    <x-img slot="mist-03" pclass="layer mistlayer mistlayer--3" alt="" sizes="100vw">
-    <div class="fog fog--1"></div><div class="fog fog--2"></div>
-    <div class="grade"></div>
-  </div>
-  <div class="mistchapter__caption">
-    <p class="eyebrow eyebrow--spaced" data-i18n="mist.eyebrow">Follow the lake</p>
+<!-- 2 GALLERY: auto-sliding photographs (replaces the scroll-driven mist and towers chapters) -->
+<section class="gallery dark" id="gallery" data-chapter-name="Gallery" data-chapter-index="00">
+  <div class="gallery__head">
+    <p class="eyebrow" data-i18n="mist.eyebrow">Follow the lake</p>
     <p class="italic-caption" data-i18n="mist.caption">Step out onto the water.</p>
   </div>
-  <div class="statement" id="statement-create">
-    <span class="goldline goldline--v goldline--l" aria-hidden="true"></span>
-    <span class="goldline goldline--v goldline--r" aria-hidden="true"></span>
-    <span class="goldline goldline--h goldline--t" aria-hidden="true"></span>
-    <span class="goldline goldline--h goldline--b" aria-hidden="true"></span>
+  <div class="gallery__box" id="gallery-box" role="region" aria-roledescription="carousel" aria-label="Photo gallery" tabindex="0">
+    <div class="gallery__track">
+      <figure class="gallery__slide"><x-img slot="push-in-01" pclass="layer" alt="Lakeside Pavilion seen from the far shore, the towers rising out of morning haze" sizes="100vw"></figure>
+      <figure class="gallery__slide"><x-img slot="push-in-02" pclass="layer" alt="The twin towers and podium closer across the lake" sizes="100vw"></figure>
+      <figure class="gallery__slide"><x-img slot="push-in-03" pclass="layer" alt="The towers and planted podium from the lakefront" sizes="100vw"></figure>
+      <figure class="gallery__slide"><x-img slot="push-in-04" pclass="layer" alt="The curved tower and planted podium terraces above the lakeside walk" sizes="100vw"></figure>
+      <figure class="gallery__slide"><x-img slot="mist-01" pclass="layer" alt="The towers in thick morning mist over the lake" sizes="100vw"></figure>
+      <figure class="gallery__slide"><x-img slot="mist-02" pclass="layer" alt="Lake mist around the twin towers and sky bridge" sizes="100vw"></figure>
+      <figure class="gallery__slide"><x-img slot="mist-03" pclass="layer" alt="The mist lifting from the towers and the lake plaza" sizes="100vw"></figure>
+      <figure class="gallery__slide"><x-img slot="pool-walkway" pclass="layer" alt="The walkway between the two central pools" sizes="100vw"></figure>
+      <figure class="gallery__slide"><x-img slot="aerial-site" pclass="layer" alt="Aerial view of the Lakeside Pavilion site" sizes="100vw"></figure>
+    </div>
+    <div class="gallery__caption">
+      <p class="eyebrow" data-i18n="towers.eyebrow">Two towers · one lake</p>
+      <p class="caption__line" data-i18n="towers.line">Sixteen storeys, drawn around the water.</p>
+    </div>
+    <button class="gallery__arrow gallery__arrow--prev" type="button" data-gallery-prev aria-label="Previous photo">&#8592;</button>
+    <button class="gallery__arrow gallery__arrow--next" type="button" data-gallery-next aria-label="Next photo">&#8594;</button>
+    <div class="gallery__dots"></div>
+  </div>
+  <div class="gallery__statement">
     <h2 class="statement__line" data-i18n="create.line">Create the future with us.</h2>
     <p class="statement__sub" data-i18n="create.sub">A twin-tower lakeside landmark in Purbachal, owned a share at a time.</p>
   </div>
-</div>
-</section>
-
-<!-- 3 TOWERS EMERGE / PUSH-IN (t07.5s) -->
-<section class="towers dark" id="towers" data-chapter-name="Towers" data-chapter-index="00">
-<div class="stick">
-  <div class="towers__media">
-    <x-img slot="push-in-01" pclass="layer push push--1" alt="Lakeside Pavilion seen from the far shore, the towers rising out of morning haze" sizes="100vw">
-    <x-img slot="push-in-02" pclass="layer push push--2" alt="" sizes="100vw">
-    <x-img slot="push-in-03" pclass="layer push push--3" alt="" sizes="100vw">
-    <x-img slot="push-in-04" pclass="layer push push--4" alt="" sizes="100vw">
-    <div class="grade"></div>
-  </div>
-  <div class="caption caption--bl">
-    <p class="eyebrow" data-i18n="towers.eyebrow">Two towers · one lake</p>
-    <p class="caption__line" data-i18n="towers.line">Sixteen storeys, drawn around the water.</p>
-  </div>
-</div>
 </section>
 
 <!-- 3b OWN A PIECE OF THE PROPERTY (full shares; land and share figures from management) -->

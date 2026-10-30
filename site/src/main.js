@@ -10,6 +10,8 @@ import { initVoice } from './voice.js';
 import { initChat } from './chat.js';
 import { initTrust } from './trust.js';
 import { initOwn } from './own.js';
+import { initGallery } from './gallery.js';
+import { initNav } from './nav.js';
 
 document.body.classList.remove('no-js');
 const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -19,7 +21,7 @@ track('page_view', { reduced_motion: reduced, viewport: `${innerWidth}x${innerHe
 initScrollDepth();
 initLang();
 initCalculator(); initLeadForm(); initDownloads(); initFaqTracking(); initViewerLinks(VIEWER_URL); initPlatformLinks(); initLightbox(); initVideos();
-initTrust({ reduced }); initOwn({ reduced });
+initTrust({ reduced }); initOwn({ reduced }); initGallery({ reduced }); initNav();
 
 // Lenis smooth scroll (MOTION-SPEC §A): disabled under prefers-reduced-motion.
 let lenis = null;
@@ -34,7 +36,7 @@ document.addEventListener('click', e => {
   const a = e.target.closest('a[href^="#"]'); if (!a) return;
   const target = document.querySelector(a.getAttribute('href')); if (!target) return;
   e.preventDefault();
-  if (lenis) lenis.scrollTo(target, { offset: 0, duration: 1.6 }); else target.scrollIntoView({ behavior: reduced ? 'auto' : 'smooth' });
+  if (lenis) lenis.scrollTo(target, { offset: target.matches('.chapter, .gallery') ? -64 : 0, duration: 1.6 }); else target.scrollIntoView({ behavior: reduced ? 'auto' : 'smooth' });
 });
 
 initMotion({ reduced });

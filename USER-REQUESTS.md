@@ -182,6 +182,35 @@ Implement a continuous floor-targeted approach followed by entry into the select
 
 Automatically cut away camera-side enclosing walls and the ceiling when the viewer is outside/above a room; retain interior furnishings and readable spatial context.
 
+## 25 — Landing page: auto-slide gallery instead of the scroll image change
+
+```text
+for this website's part i don't need the scroll slide change or image change animation put them in a auto slide box gallery;
+put a gallery option under the main hero section (top section)
+```
+
+Reference: screenshot of the mist chapter on the landing page.
+
+## 26 — Landing page: navigation bar
+
+```text
+provide a website nav bar, both for mobile and pc, make sure it is visible on scroll
+```
+
+## 27 — Change directly on GitHub
+
+```text
+change live in the github merge to the main keeping track of what you do on the github
+```
+
+## 28 — Towers section: no scroll image change either
+
+```text
+from the first image to second image added, don't need the scroll image change here too
+```
+
+Reference: screenshots of the towers push-in chapter ("Two towers · one lake").
+
 ## Standing environment instructions from the user
 
 - Models run on Azure AI Foundry, not directly on OpenAI.

@@ -31,49 +31,6 @@ function hero() {
   scrub(s, tl);
 }
 
-// T2b–T4 mist chapter → statement. Three photographs (thick → medium → thin mist) cross-fade as the user scrolls,
-// each drifting up in scale so the towers keep emerging; then the near-black statement with gold lines.
-function mistChapter() {
-  const s = q('#create'); if (!s) return;
-  const l1 = q('.mistlayer--1', s), l2 = q('.mistlayer--2', s), l3 = q('.mistlayer--3', s);
-  const tl = gsap.timeline({ defaults: { ease: 'none' } });
-  // Sequence (fix-2): thick-mist photograph → gives way to the living fog clip (mist.mp4, framed exactly like mist-02) → the
-  // medium photograph takes over in the same framing → the thin photograph. Nothing fades in at a different scale than the layer under it.
-  tl.fromTo(l1, { scale: 1.12 }, { scale: 1.06, duration: 0.2 }, 0)
-    .to(l1, { opacity: 0, duration: 0.07, ease: EASE_INOUT }, 0.05)   // short dissolve: the two framings differ, so the overlap is kept brief
-    .fromTo(l2, { opacity: 0, scale: 1 }, { opacity: 1, scale: 1, duration: 0.1, ease: EASE_INOUT }, 0.32).to(l2, { scale: 1.04, duration: 0.3 }, 0.32)
-    .fromTo(l3, { opacity: 0, scale: 1.06 }, { opacity: 1, scale: 1.06, duration: 0.12, ease: EASE_INOUT }, 0.48).to(l3, { scale: 1.0, duration: 0.3 }, 0.48)
-    .fromTo(q('.fog--1', s), { xPercent: -4, opacity: .8 }, { xPercent: 4, opacity: 0, duration: 0.6 }, 0)
-    .fromTo(q('.fog--2', s), { xPercent: 3, opacity: .8 }, { xPercent: -3, opacity: 0, duration: 0.6 }, 0)
-    .fromTo(q('.eyebrow--spaced', s), { opacity: 0 }, { opacity: 0.7, duration: 0.08, ease: 'power2.out' }, 0.05)            // T2b
-    .fromTo(q('.italic-caption', s), { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.08, ease: EASE_OUT }, 0.14)      // T3
-    .to(q('.italic-caption', s), { y: -6, duration: 0.35 }, 0.22)                                                           // T3b
-    .to(q('.mistchapter__caption', s), { opacity: 0, duration: 0.08, ease: EASE_IN }, 0.52)                                  // T4b
-    .to(q('.mistchapter__media', s), { opacity: 0, duration: 0.12, ease: EASE_IN }, 0.62)                                    // T4a
-    .fromTo(q('.statement', s), { opacity: 0 }, { opacity: 1, duration: 0.1, ease: 'power2.out' }, 0.7)
-    .fromTo(qa('.goldline--v', s), { scaleY: 0 }, { scaleY: 1, duration: 0.2, ease: EASE_INOUT, stagger: 0.03 }, 0.74)
-    .fromTo(qa('.goldline--h', s), { scaleX: 0 }, { scaleX: 1, duration: 0.2, ease: EASE_INOUT, stagger: 0.03 }, 0.8)
-    .fromTo(q('.statement__line', s), { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: 0.1, ease: EASE_OUT }, 0.78)
-    .fromTo(q('.statement__sub', s), { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: 0.1, ease: EASE_OUT }, 0.84);
-  scrub(s, tl);
-}
-
-// T5–T6 towers push-in
-function towers() {
-  const s = q('#towers'); if (!s) return;
-  const p = n => q(`.push--${n}`, s);
-  const tl = gsap.timeline({ defaults: { ease: 'none' } });
-  tl.fromTo(p(1), { scale: 1 }, { scale: 1.6, duration: 0.42, ease: EASE_IN }, 0)
-    .to(p(1), { opacity: 0, duration: 0.1 }, 0.32)
-    .fromTo(p(2), { opacity: 0, scale: 1.08 }, { opacity: 1, scale: 1.08, duration: 0.1 }, 0.3).to(p(2), { scale: 1.3, duration: 0.3, ease: 'power1.in' }, 0.3)
-    .to(p(2), { opacity: 0, duration: 0.1 }, 0.56)
-    .fromTo(p(3), { opacity: 0, scale: 1.06 }, { opacity: 1, scale: 1.06, duration: 0.1 }, 0.54).to(p(3), { scale: 1.25, duration: 0.3, ease: 'power1.in' }, 0.54)
-    .to(p(3), { opacity: 0, duration: 0.1 }, 0.8)
-    .fromTo(p(4), { opacity: 0, scale: 1.12 }, { opacity: 1, scale: 1.12, duration: 0.1 }, 0.78).to(p(4), { scale: 1.0, duration: 0.22, ease: 'power2.out' }, 0.78)
-    .fromTo(q('.caption__line', s), { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: 0.08, ease: EASE_OUT }, 0.86);
-  scrub(s, tl);
-}
-
 // T8–T10 curved wall + sleep
 function wall() {
   const s = q('#inside'); if (!s) return;
@@ -256,7 +213,7 @@ export function initMotion({ reduced }) {
   reveal(); chrome();
   qa('[data-letters]').forEach(splitLetters);
   if (reduced) { document.body.classList.add('reduced'); qa('[data-letters] .ch').forEach(c => c.classList.add('is-on')); return; }
-  hero(); mistChapter(); towers(); wall(); day(); arrive(); finale();
+  hero(); wall(); day(); arrive(); finale();
   addEventListener('load', () => ScrollTrigger.refresh());
 }
 export { ScrollTrigger, gsap };
