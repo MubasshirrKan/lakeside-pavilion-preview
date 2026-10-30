@@ -1,6 +1,6 @@
 # Lakeside Pavilion — handoff
 
-Last updated: 2026-10-30. Update this file whenever work is merged to `main`.
+Last updated: 2026-10-31. Update this file whenever work is merged to `main`.
 
 ## Current state
 
@@ -13,6 +13,8 @@ Last updated: 2026-10-30. Update this file whenever work is merged to `main`.
 
 | PR | Merged | What changed |
 |---|---|---|
+| [#13](https://github.com/MubasshirrKan/lakeside-pavilion-preview/pull/13) | 2026-10-31 | New design: client headline, news and notice box, community, affiliate section, offer notifications, icon set, no generated faces |
+| [#12](https://github.com/MubasshirrKan/lakeside-pavilion-preview/pull/12) | 2026-10-31 | Handoff and request log for #11 |
 | [#11](https://github.com/MubasshirrKan/lakeside-pavilion-preview/pull/11) | 2026-10-30 | New design: sliding hero selector, fixed Invest Now on phones, Talk to Sales modal, phone modal layout |
 | [#10](https://github.com/MubasshirrKan/lakeside-pavilion-preview/pull/10) | 2026-10-30 | New design: video hero, investor sections, chat redesign, downloads behind a lead form, full footer |
 | [#9](https://github.com/MubasshirrKan/lakeside-pavilion-preview/pull/9) | 2026-10-30 | Client corrections applied to the current site; first version of the new design at `/v2/` |
@@ -91,3 +93,14 @@ Also on the new page: the hero featured card opens a register-to-invest modal; a
 Hero path selector: the three options slide and auto-advance every 5 seconds; on phones the tabs are replaced by the option name inside each card and dots. Phones also get a fixed Invest Now button beside the WhatsApp and chat buttons.
 
 Every "Talk to Sales" on the new page opens a modal that takes a full name and phone number, as the brief asks, and stores it as a `talk-to-sales` lead. Modals on phones show a short image on top, a close button over it, and a scrolling body.
+
+## New design, third pass (31 October 2026, PR #13)
+
+- **Hero headline** is the client's line: ঢাকা পূর্বাচলে ফাইভ স্টার হোটেলে হালাল ইনভেস্টমেন্টের সুযোগ / "A halal investment opportunity in a five-star hotel in Purbachal, Dhaka". The five-star hotel claim appears only here; the brief does not mention it, so the client should confirm it or it should be carried into the project facts.
+- **News and public notice** box under the hero and the **notification toasts** both read `site/public/v2/news.json` (`notice`, `items`, `toasts`), in both languages. Edit that file to post a notice; no page change needed. The current items are placeholders and the toasts are invented social proof (names, "৳40,000,000", "12 investors today"): replace with real events before launch or remove them, or they are misleading.
+- **Notifications**: Windows-style toast bottom-right on desktop, iOS-style banner on phones; the lucky-customer offer first, then random news items every 45 s, at most four per visit. The offer's "Contact us" opens a name + phone modal stored as a `lucky-offer` lead. `?offer` in the URL shows one at once. A dashed **Show notification (test)** button sits in the footer legal row: remove it (`#offer-test` in index.html, v2.css, v2.js) before launch.
+- **Affiliate section** (`#refer`): ৳1,000 per referral, no cap, slider calculator. The portal's own affiliate rules (`app/src/data/rules.ts`) are percentage based with Bronze/Silver/Gold tiers, so the two disagree; the client must confirm which is right. The photo (`refer-*.webp`) is generated: hands only, phone screens rendered from `scratchpad` HTML and composited in.
+- **Community section** with Transparency as the centrepiece card. **Lakeside Club** detail cards use only the brief's two facts (shareholder access, complimentary tea and coffee).
+- **No generated human faces**: the client's rule. Management photo regenerated with backs to camera, contact photo swapped to the lobby, proof strips use project thumbnails. Exception, at the client's request: reviewer headshots and the "Early investors" strip use the main site's portraits (`/img/avatar-*.webp`). Two main-site photos still contain a tiny distant figure (`interior-coffee`, `interior-pool`); regenerate if the rule is applied strictly.
+- **Icon set**: `site/public/v2/icons/*.png`, one generated sheet cut into 12 transparent icons, used on the Why cards, community cards, referral section and the Live status and large-investor tags. The trust strip keeps its glyphs by the client's choice.
+- Also: hero tabs fixed (a stale handler collapsed the panels), Large investor card lists all eight benefits, How it works fixed at tablet width, live sheen and pulse on the progress bar, animated hammer, stepped price curve on the fomo card, detailed example reviews (still to be replaced by real ones), phone nav with Invest Now in the bar and the language toggle in the menu.
