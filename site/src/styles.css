@@ -656,6 +656,12 @@ body.nav-open { overflow: hidden; }
 .gallery__dot { position: relative; width: 24px; height: 28px; }
 .gallery__dot::after { content: ""; position: absolute; left: 50%; top: 50%; width: 8px; height: 8px; margin: -4px; border-radius: 50%; background: rgba(246,242,234,.55); transition: background 200ms, transform 200ms; }
 .gallery__dot.is-active::after { background: var(--gold-light); transform: scale(1.3); }
+.gallery__grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--gap); margin-top: var(--gap); }
+.gallery__tile { position: relative; display: block; aspect-ratio: 4 / 3; overflow: hidden; border-radius: var(--radius); background: var(--forest); cursor: zoom-in; }
+.gallery__tile img { transition: transform 600ms var(--ease-out); }
+.gallery__tile:hover img, .gallery__tile:focus-visible img { transform: scale(1.05); }
+@media (max-width: 767px) { .gallery__grid { grid-template-columns: repeat(2, 1fr); } }
+@media (prefers-reduced-motion: reduce) { .gallery__tile img { transition: none; } }
 .gallery__statement { text-align: center; display: grid; justify-items: center; margin-top: clamp(48px, 6vw, 90px); }
 body.no-js .gallery__track { overflow-x: auto; scroll-snap-type: x mandatory; } body.no-js .gallery__slide { scroll-snap-align: start; }
 body.no-js .gallery__arrow, body.no-js .gallery__dots { display: none; }

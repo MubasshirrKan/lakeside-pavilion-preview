@@ -217,6 +217,18 @@ Reference: screenshots of the towers push-in chapter ("Two towers · one lake").
 update the handoff on github
 ```
 
+## 30 — Grid gallery in the gallery section
+
+```text
+add gird gallery here
+```
+
+```text
+same style after finishing merge to main push to github
+```
+
+Reference: screenshot of the auto-slide gallery. Interpreted as a photo grid under the slider, with the slider kept.
+
 ## Standing environment instructions from the user
 
 - Models run on Azure AI Foundry, not directly on OpenAI.
