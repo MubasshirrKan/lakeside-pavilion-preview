@@ -243,6 +243,14 @@ The new design uses Poppins with a Bangla option, and the corrections file is ap
 
 ---
 
+## 33 — New design: hero selector, phone Invest Now, Talk to Sales
+
+"auto move smoothly and show the other option on phone no mutily tab, on tab with header on top showing all this" · "on mobile version all time show a button to invest" · "no certain foused, on hover change the color" · "make this button active" (Talk to Sales) · "model in mobile need fixing"
+
+Merged in PR #11.
+
+---
+
 ## Standing environment instructions from the user
 
 - Models run on Azure AI Foundry, not directly on OpenAI.

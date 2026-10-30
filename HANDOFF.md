@@ -13,6 +13,10 @@ Last updated: 2026-10-30. Update this file whenever work is merged to `main`.
 
 | PR | Merged | What changed |
 |---|---|---|
+| [#11](https://github.com/MubasshirrKan/lakeside-pavilion-preview/pull/11) | 2026-10-30 | New design: sliding hero selector, fixed Invest Now on phones, Talk to Sales modal, phone modal layout |
+| [#10](https://github.com/MubasshirrKan/lakeside-pavilion-preview/pull/10) | 2026-10-30 | New design: video hero, investor sections, chat redesign, downloads behind a lead form, full footer |
+| [#9](https://github.com/MubasshirrKan/lakeside-pavilion-preview/pull/9) | 2026-10-30 | Client corrections applied to the current site; first version of the new design at `/v2/` |
+| [#8](https://github.com/MubasshirrKan/lakeside-pavilion-preview/pull/8) | 2026-10-30 | Handoff updated with the grid and the #5 incident |
 | [#7](https://github.com/MubasshirrKan/lakeside-pavilion-preview/pull/7) | 2026-10-30 | 8-photo grid under the gallery slider |
 | [#6](https://github.com/MubasshirrKan/lakeside-pavilion-preview/pull/6) | 2026-10-30 | Restored three site files emptied by #5 |
 | [#5](https://github.com/MubasshirrKan/lakeside-pavilion-preview/pull/5) | 2026-10-30 | Failed grid attempt; see Incident below |
@@ -70,7 +74,7 @@ Open questions for the client:
 - Installment schedule, land allocation, remuneration and commission are not supplied.
 - Real WhatsApp number, phone number, company name and team names.
 - Whether the price rise on the new page can be stated as fact, and the legal basis for selling company investments to the public.
-- Leads still stay in the visitor's browser because there is no backend. Reviews are labelled demo.
+- Leads still stay in the visitor's browser because there is no backend. Reviews are example quotes and are no longer labelled as such.
 
 ## New design, second pass (30 October 2026)
 
