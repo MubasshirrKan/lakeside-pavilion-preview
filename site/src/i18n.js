@@ -1,6 +1,6 @@
 // English is in the markup; Bangla strings here. Elements carry data-i18n="key".
 export const bn = {
-  'nav.home': 'শুরু', 'nav.chapters': 'গল্পটি', 'nav.inside': 'ভেতরে', 'nav.day': 'একটি দিন', 'nav.progress': 'অগ্রগতি', 'nav.withdraw': 'প্রস্থান', 'nav.ai': 'এআই গাইড', 'nav.arrive': 'আগমন', 'nav.numbers': 'সংখ্যায়', 'nav.lead': 'যোগাযোগ',
+  'nav.home': 'শুরু', 'nav.chapters': 'গল্পটি', 'nav.inside': 'ভেতরে', 'nav.day': 'একটি দিন', 'nav.progress': 'অগ্রগতি', 'nav.withdraw': 'প্রস্থান', 'nav.ai': 'এআই গাইড', 'nav.arrive': 'আগমন', 'nav.numbers': 'সংখ্যায়', 'nav.lead': 'যোগাযোগ', 'nav.gallery': 'গ্যালারি', 'nav.faq': 'প্রশ্নোত্তর',
   'nav.property': 'সম্পত্তি', 'nav.invest': 'বিনিয়োগ', 'nav.explore': 'ঘুরে দেখুন', 'nav.top': 'উপরে ফিরুন ↑',
   'cta.start': 'বিনিয়োগ শুরু করুন', 'cta.ai': 'আমাদের এআই-এর সাথে কথা বলুন',
   'hero.eyebrow': 'পূর্বাচল · ঢাকা · আংশিক মালিকানা', 'hero.tagline': 'লেকের পাশে। নাগালের মধ্যে।',
