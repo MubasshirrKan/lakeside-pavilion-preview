@@ -211,6 +211,12 @@ from the first image to second image added, don't need the scroll image change h
 
 Reference: screenshots of the towers push-in chapter ("Two towers · one lake").
 
+## 29 — Handoff
+
+```text
+update the handoff on github
+```
+
 ## Standing environment instructions from the user
 
 - Models run on Azure AI Foundry, not directly on OpenAI.

@@ -43,6 +43,8 @@ Open `http://127.0.0.1:4175`. Run `npm run test:preview` for browser smoke tests
 Chromium, or locally installed Microsoft Edge/Chrome). The sections below describe the original
 local development setup; its API and private source files are not needed for this preview.
 
+Current status, recent changes and open items are in `HANDOFF.md`.
+
 ## Open the viewer
 
 Double-click **Start Viewer.command**. It starts a local server and opens **Microsoft Edge** at http://127.0.0.1:4173. Keep the Terminal window open while viewing. The built viewer and fonts are local; internet access is not required. Node.js must be installed (it is installed on this Mac).
@@ -178,7 +180,7 @@ Only `server/.env` (copy of `server/.env.example`; `chmod 600`; never committed,
 Everything below works offline except the AI chat, the voice guide and transcription, which need the API server with keys. Try each surface at desktop width and at phone width (390 px); everything should work in English and Bangla (toggle top right) and in light/dark.
 
 **Landing (5174)**
-- Scroll the whole page: hero video/photo, mist cross-fade, interiors, pools, map, FAQ, footer wordmark with readable links underneath.
+- Scroll the whole page: hero video/photo, nav bar, auto-slide gallery, interiors, pools, map, FAQ, footer wordmark with readable links underneath.
 - Links: "Start investing" / hero CTA → platform `/register` with `?ref=&utm_*`; "Sign in" → `/login`; property cards → `/market/<slug>`; community / leaderboard teasers; footer → guide, contact, support. Confirm the platform's brand logo and the login page's "Back to site" bring you back.
 - Voice guide ("Talk to our AI"): allow the mic, ask "What is the minimum investment?"; the orb should listen (teal), think (gold), answer and show both transcripts. Speak Bangla and expect Bangla back; interrupt while it speaks; say "My name is … and my number is 017…" then end the call — the lead is saved (and, once the site posts to `/api/leads`, appears in Admin → Leads within a minute).
 - Text chat ("Ask anything") in both languages; the brochure gate and the lead form.
