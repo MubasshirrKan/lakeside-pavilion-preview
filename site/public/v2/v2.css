@@ -72,7 +72,7 @@ html[lang="bn"] h1, html[lang="bn"] h2 { letter-spacing: 0; line-height: 1.25; }
 .avatars { display: flex; }
 .ava { display: inline-grid; place-items: center; width: 56px; height: 56px; border-radius: 14px; background: var(--pine); color: #fff; font-size: 16px; font-weight: 600; letter-spacing: .02em; }
 .ava[data-tone="2"] { background: #2e6b5e; } .ava[data-tone="3"] { background: #6b8e3a; } .ava[data-tone="4"] { background: #b07a3c; }
-.ava--s { width: 36px; height: 36px; border-radius: 50%; border: 2px solid #fff; margin-right: -10px; font-size: 11px; }
+.avatars img { width: 36px; height: 36px; border-radius: 50%; border: 2px solid #fff; margin-right: -10px; object-fit: cover; background: var(--tint); }
 .hero__card { position: absolute; top: 112px; right: clamp(20px, 5vw, 72px); display: flex; gap: 14px; align-items: center; padding: 14px; width: 320px; background: rgba(255,255,255,.82); backdrop-filter: blur(14px); border-radius: 20px; box-shadow: var(--shadow); transition: transform .3s; }
 .hero__card:hover { transform: translateY(-3px); }
 .hero__card img { width: 88px; height: 88px; border-radius: 14px; object-fit: cover; }
