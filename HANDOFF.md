@@ -81,3 +81,5 @@ Still open: real WhatsApp number (`WHATSAPP` in `v2.js`), lead storage (browser 
 Later the same day: the management tabs swap their photo (`site/public/v2/mg-*.webp`, generated), reviews auto-advance every 7 seconds and pause on hover, FAQ items animate open, and every number uses English digits in both languages.
 
 The lead form now asks for an email and ends with a drawn tick. At the user's request the word "demo" no longer appears anywhere on the new page, so the example reviews read as real ones: the client must replace them with genuine reviews, or approve them, before launch.
+
+Also on the new page: the hero featured card opens a register-to-invest modal; a Downloads section offers three PDFs (`site/public/v2/docs/`, generated from the brief with reportlab) behind a short name, phone and email form, after which the file downloads and a tick confirms it. The PDFs are a preview edition and should be replaced by the client's designed versions.

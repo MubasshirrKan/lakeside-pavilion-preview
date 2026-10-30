@@ -439,3 +439,34 @@ button.hero__card:hover { background: rgba(255,255,255,.95); }
 .row--tight { margin-top: 4px; }
 .dlg__body .row .btn { justify-self: auto; }
 
+/* downloads */
+.dls { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.dl { display: grid; grid-template-rows: auto 1fr; background: #fff; border: 1px solid var(--line); border-radius: var(--r); overflow: hidden; transition: transform .3s, box-shadow .3s; }
+.dl:hover { transform: translateY(-5px); box-shadow: var(--shadow); }
+.dl img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+.dl div { padding: 18px 20px 20px; display: grid; gap: 8px; align-content: start; }
+.dl p { font-size: 14px; color: var(--mute); }
+.dl .btn { justify-self: start; margin-top: 6px; min-height: 42px; padding: 0 20px; font-size: 14px; }
+.dl .btn:hover i { transform: translateY(3px); }
+.gate { display: grid; gap: 12px; margin-top: 6px; }
+.gate label { display: grid; gap: 4px; font-size: 14px; font-weight: 500; }
+.gate input { width: 100%; height: 46px; padding: 0 14px; background: var(--bg); border: 1px solid var(--line); border-radius: 12px; font: 400 15px var(--font); color: var(--ink); }
+.gate [aria-invalid="true"] { border-color: #b3261e; }
+.gate .btn { justify-self: start; }
+.gate[hidden] { display: none; }
+.lead__done--plain { border: 0; box-shadow: none; padding: 16px 0 0; grid-column: auto; grid-row: auto; }
+.lead__done--plain a { color: var(--pine); font-weight: 500; }
+@media (max-width: 767px) { .dls { grid-template-columns: 1fr; } }
+
+/* lead section: both columns the same height, success card centred in its column */
+.lead { align-items: stretch; }
+.lead > div:first-child { display: flex; flex-direction: column; }
+.lead__img { flex: 1; min-height: 240px; aspect-ratio: auto; }
+.lead form { align-content: center; }
+.lead__done { align-self: stretch; align-content: center; height: 100%; }
+.lead__done .btn { margin-top: 14px; }
+.lead__done p { max-width: 36ch; }
+@media (max-width: 767px) { .lead__img { aspect-ratio: 16 / 9; flex: none; } .lead__done { height: auto; } }
+
+/* fact numbers made of several counted parts keep the big size */
+.facts strong span { font: inherit; color: inherit; }

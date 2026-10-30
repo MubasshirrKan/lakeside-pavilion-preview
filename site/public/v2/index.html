@@ -180,8 +180,8 @@
   <ul class="facts">
     <li class="reveal"><strong><span data-count="2">2</span> × <span data-count="16">16</span></strong><span data-t="pro.f1b">Hotel towers and floors</span></li>
     <li class="reveal"><strong data-count="320">320</strong><span data-t="pro.f2b">Rooms per tower, 20 per floor</span></li>
-    <li class="reveal"><strong><span data-count="7">7</span> + <span data-count="2">2</span></strong><span data-t="pro.f3b">Base building floors plus business floors</span></li>
-    <li class="reveal"><strong data-count="840">840</strong><span data-t="pro.f4b">Car parking spaces, two-stage facility</span></li>
+    <li class="reveal"><strong><span data-count="7">7</span> + <span data-count="2">2</span></strong><span data-t="pro.f3b">Base building floors plus 2 business-centre floors</span></li>
+    <li class="reveal"><strong data-count="840">840</strong><span data-t="pro.f4b">Car parking spaces, two-stage facility on 2 basement levels</span></li>
     <li class="reveal"><strong data-count="105000">105,000</strong><span data-t="pro.f5b">Sq ft base footprint, 250 × 420 ft</span></li>
     <li class="reveal"><strong data-count="2">2</strong><span data-t="pro.f6b">Helipads, one on each tower, subject to approvals</span></li>
   </ul>
@@ -363,6 +363,18 @@
   </div>
 </section>
 
+<section class="sec sec--tint" id="downloads">
+  <div class="sec__head reveal">
+    <div><p class="tag" data-t="dl.tag">Downloads</p><h2 data-t="dl.title">Take the details with you.</h2></div>
+    <p class="lede" data-t="dl.lede">Three short PDFs: the brochure, the investor guide and the paperwork checklist.</p>
+  </div>
+  <div class="dls">
+    <article class="dl reveal"><img src="/img/hero-day-640.webp" width="640" height="360" loading="lazy" alt=""><div><h3 data-t="dl.1">Brochure</h3><p data-t="dl.1b">The project, the towers and the two ways to invest.</p><button class="btn btn--dark" type="button" data-dl="brochure" data-t="dl.btn">Download PDF <i aria-hidden="true">↓</i></button></div></article>
+    <article class="dl reveal"><img src="/img/notebook-plan-640.webp" width="640" height="427" loading="lazy" alt=""><div><h3 data-t="dl.2">Investor guide to Lakeside Pavilion</h3><p data-t="dl.2b">Units, shares, returns and timelines, explained plainly.</p><button class="btn btn--dark" type="button" data-dl="investor-guide" data-t="dl.btn">Download PDF <i aria-hidden="true">↓</i></button></div></article>
+    <article class="dl reveal"><img src="/img/paperwork-desk-640.webp" width="640" height="427" loading="lazy" alt=""><div><h3 data-t="dl.3">Paperwork checklist</h3><p data-t="dl.3b">Every document and step for a property share, in order.</p><button class="btn btn--dark" type="button" data-dl="paperwork-checklist" data-t="dl.btn">Download PDF <i aria-hidden="true">↓</i></button></div></article>
+  </div>
+</section>
+
 <section class="sec" id="faq">
   <div class="faqwrap">
     <div class="reveal"><p class="tag" data-t="faq.tag">Questions</p><h2 data-t="faq.title">Asked often. Answered plainly.</h2><p class="lede" data-t="faq.lede">Anything else, ask in the chat or leave your number below.</p><img class="faq__img" src="/img/morning-cha-1280.webp" width="1280" height="853" loading="lazy" alt="Morning tea by the lake"></div>
@@ -391,7 +403,8 @@
     <div class="lead__done" id="lead-ok" role="status" hidden>
       <svg class="tick" viewBox="0 0 80 80" aria-hidden="true"><circle class="tick__ring" cx="40" cy="40" r="36"/><path class="tick__mark" d="M24 41l11 11 21-23"/></svg>
       <h3 data-t="lead.okT">We got your details.</h3>
-      <p data-t="lead.ok">We'll contact you shortly.</p>
+      <p data-t="lead.ok">We'll contact you shortly. In the meantime you can open your account and look around.</p>
+      <a class="btn btn--dark" href="/app/register" data-t="lead.next">Create your account</a>
     </div>
   </div>
 </section>
@@ -456,6 +469,27 @@
   <div class="row row--tight">
     <a class="btn btn--dark" href="/app/register" data-t="rg.cta">Create your account</a>
     <a class="btn btn--line" href="/app/login" data-t="rg.signin">I already have one</a>
+  </div>
+  </div>
+</dialog>
+<dialog id="gate" class="dlg">
+  <img class="dlg__img" src="/img/notebook-plan-1280.webp" width="1280" height="853" alt="">
+  <div class="dlg__body">
+  <form method="dialog"><button class="dlg__x" aria-label="Close">×</button></form>
+  <p class="tag" data-t="gate.tag">Download</p>
+  <h3 id="gate-title">Brochure</h3>
+  <p class="dlg__lede" data-t="gate.lede">Tell us where to reach you and the PDF will start downloading.</p>
+  <form id="gate-form" class="gate" novalidate>
+    <label><span data-t="lead.name">Full name</span><input name="name" required autocomplete="name"></label>
+    <label><span data-t="lead.phone">Phone number</span><input name="phone" type="tel" required autocomplete="tel"></label>
+    <label><span data-t="lead.email">Email</span><input name="email" type="email" required autocomplete="email"></label>
+    <button class="btn btn--dark" type="submit" data-t="gate.cta">Download now</button>
+    <p class="fine" id="gate-err" role="alert" hidden data-t="lead.err">Please enter your name, phone number and a valid email.</p>
+  </form>
+  <div class="lead__done lead__done--plain" id="gate-ok" hidden>
+    <svg class="tick" viewBox="0 0 80 80" aria-hidden="true"><circle class="tick__ring" cx="40" cy="40" r="36"/><path class="tick__mark" d="M24 41l11 11 21-23"/></svg>
+    <h3 data-t="gate.okT">Your download has started.</h3>
+    <p><span data-t="gate.ok">If it did not start,</span> <a id="gate-link" href="#" download data-t="gate.link">click here</a>. <span data-t="gate.ok2">We'll also be in touch.</span></p>
   </div>
   </div>
 </dialog>
