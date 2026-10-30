@@ -47,7 +47,7 @@
         <a class="btn btn--glass" href="/viewer/" data-t="cta.3d">View the 3D model <i aria-hidden="true">↗</i></a>
       </div>
       <div class="hero__proof">
-        <span class="avatars"><img src="/img/avatar-04-256.webp" width="36" height="36" alt=""><img src="/img/avatar-05-256.webp" width="36" height="36" alt=""><img src="/img/avatar-06-256.webp" width="36" height="36" alt=""><img src="/img/avatar-07-256.webp" width="36" height="36" alt=""></span>
+        <span class="avatars"><span class="ava ava--s" data-tone="1">RK</span><span class="ava ava--s" data-tone="2">SS</span><span class="ava ava--s" data-tone="3">MH</span><span class="ava ava--s" data-tone="4">NA</span></span>
         <span><strong data-t="hero.proof">Investors are already joining</strong><small data-t="hero.proofB">From Dhaka, Chattogram and abroad</small></span>
       </div>
     </div>
@@ -297,6 +297,28 @@
   <p class="row reveal"><button class="btn btn--dark" type="button" data-sales data-t="lg.cta">Talk to Sales, above ৳5 crore</button></p>
 </section>
 
+<section class="sec" id="refer">
+  <div class="refer reveal">
+    <figure class="refer__img"><img src="/v2/refer-1280.webp" srcset="/v2/refer-640.webp 640w, /v2/refer-1280.webp 1280w" sizes="(max-width: 767px) 100vw, 50vw" width="1280" height="960" loading="lazy" alt="Two friends at a lakeside cafe sharing a referral link on a phone, with a small gift box between them"><span class="refer__badge"><b>৳1,000</b><small data-t="ref.badge">per referral</small></span></figure>
+    <div class="refer__body">
+      <p class="tag" data-t="ref.tag">Affiliate programme</p>
+      <h2 data-t="ref.title">Refer a friend, get ৳1,000. No limit.</h2>
+      <p class="lede" data-t="ref.lede">Every investor gets a personal referral link in the dashboard. For every friend who joins through your link, a ৳1,000 gift is credited to you. Ten friends, ৳10,000. A hundred friends, ৳100,000. There is no cap on how much you can earn.</p>
+      <ol class="refer__steps">
+        <li><b>1</b><span data-t="ref.s1">Copy your link from the Affiliate tab in your dashboard</span></li>
+        <li><b>2</b><span data-t="ref.s2">Share it with friends, family and colleagues</span></li>
+        <li><b>3</b><span data-t="ref.s3">Receive ৳1,000 for every single person who joins</span></li>
+      </ol>
+      <div class="refer__calc">
+        <label for="refs"><span data-t="ref.calcL">If you refer</span> <b id="refs-n">10</b> <span data-t="ref.people">people</span></label>
+        <input id="refs" type="range" min="1" max="100" value="10" aria-label="Number of referrals">
+        <output for="refs"><span data-t="ref.earn">you receive</span> <strong id="refs-amt">৳10,000</strong></output>
+      </div>
+      <div class="hero__cta"><a class="btn btn--dark" href="/app/affiliate" data-t="ref.cta">Get my referral link</a><a class="btn btn--line" href="/app/register" data-t="ref.cta2">Create an account</a></div>
+    </div>
+  </div>
+</section>
+
 <section class="club reveal">
   <img src="/img/interior-coffee-1920.webp" loading="lazy" width="1920" height="1280" alt="A warm lounge with lake views">
   <div><p class="tag tag--light" data-t="club.tag">For shareholders</p><h2 data-t="club.title">The Lakeside Club.</h2><p data-t="club.lede">Your share opens the door, and the tea and coffee are on us.</p></div>
@@ -379,7 +401,7 @@
 <section class="sec sec--tint" id="reviews">
   <div class="sec__head reveal">
     <div><p class="tag" data-t="rev.tag">Customer reviews</p><h2 data-t="rev.title">Loved by early investors.</h2></div>
-    <div class="hero__proof hero__proof--plain"><span class="avatars"><img src="/img/avatar-08-256.webp" width="36" height="36" alt=""><img src="/img/avatar-09-256.webp" width="36" height="36" alt=""><img src="/img/avatar-01-256.webp" width="36" height="36" alt=""></span><span><strong data-t="rev.proof">Early investors</strong><small data-t="rev.note">From Dhaka, Chattogram and Rajshahi</small></span></div>
+    <div class="hero__proof hero__proof--plain"><span class="avatars"><span class="ava ava--s" data-tone="1">TI</span><span class="ava ava--s" data-tone="2">JR</span><span class="ava ava--s" data-tone="3">AB</span></span><span><strong data-t="rev.proof">Early investors</strong><small data-t="rev.note">From Dhaka, Chattogram and Rajshahi</small></span></div>
   </div>
   <div class="testimonial reveal" id="testimonial">
     <div class="testimonial__track" id="rv-track"></div>
@@ -415,7 +437,7 @@
 
 <section class="sec" id="contact">
   <div class="lead reveal">
-    <div><p class="tag" data-t="lead.tag">Get in touch</p><h2 data-t="lead.title">Talk to our team about your investment.</h2><p class="lede" data-t="lead.lede">Leave your name and number and our team will contact you.</p><img class="lead__img" src="/img/nrb-call-1280.webp" loading="lazy" width="1280" height="853" alt="A person on a call"></div>
+    <div><p class="tag" data-t="lead.tag">Get in touch</p><h2 data-t="lead.title">Talk to our team about your investment.</h2><p class="lede" data-t="lead.lede">Leave your name and number and our team will contact you.</p><img class="lead__img" src="/img/morning-cha-1280.webp" loading="lazy" width="1280" height="853" alt="A person on a call"></div>
     <form id="lead" novalidate>
       <label><span data-t="lead.name">Full name</span><input name="name" required autocomplete="name"></label>
       <label><span data-t="lead.phone">Phone number</span><input name="phone" type="tel" required autocomplete="tel"></label>
@@ -442,7 +464,7 @@
       <address><span data-t="foot.addr">Purbachal New Town, Dhaka, Bangladesh</span><br><a href="tel:+8800000000000">+880 0000 000000</a><br><a href="mailto:hello@lakesidepavilion.example">hello@lakesidepavilion.example</a></address>
       <a class="btn btn--glass" href="/app/register" data-t="cta.invest">Invest Now</a>
     </div>
-    <nav aria-label="Invest"><h4 data-t="foot.h1">Invest</h4><a href="#invest" data-t="foot.l1">৳10,000 option</a><a href="#own" data-t="foot.l2">Property shares</a><a href="#large" data-t="foot.l3">Large investors</a><a href="#paths" data-t="foot.l4">Compare the two options</a><a href="#downloads" data-t="foot.l5">Brochure and guides</a></nav>
+    <nav aria-label="Invest"><h4 data-t="foot.h1">Invest</h4><a href="#invest" data-t="foot.l1">৳10,000 option</a><a href="#own" data-t="foot.l2">Property shares</a><a href="#large" data-t="foot.l3">Large investors</a><a href="#paths" data-t="foot.l4">Compare the two options</a><a href="#downloads" data-t="foot.l5">Brochure and guides</a><a href="#refer" data-t="foot.l11">Refer and earn</a></nav>
     <nav aria-label="Project"><h4 data-t="foot.h2">Project</h4><a href="#project" data-t="foot.l6">Project details</a><a href="#inside" data-t="foot.l7">Explore the building</a><a href="/viewer/" data-t="cta.3d">View the 3D model</a><a href="#progress" data-t="foot.l8">Construction status</a><a href="#news" data-t="foot.l9">News and notices</a><a href="#community" data-t="foot.l10">Community</a><a href="#management" data-t="foot.l9">Management</a><a href="#faq" data-t="foot.l10">Questions</a></nav>
     <nav aria-label="Account"><h4 data-t="foot.h3">Account</h4><a href="/app/register" data-t="foot.l11">Create an account</a><a href="/app/login" data-t="nav.signin">Sign in</a><a href="#contact" data-t="foot.l12">Request a call</a><a id="wa-foot" href="#" target="_blank" rel="noopener">WhatsApp</a><a href="/" data-t="foot.old">Current design</a></nav>
   </div>
@@ -458,7 +480,7 @@
 <div class="float">
   <div class="chat" id="chat" hidden role="dialog" aria-labelledby="chat-title">
     <header>
-      <span class="chat__ava"><img src="/img/avatar-07-256.webp" width="40" height="40" alt=""><i aria-hidden="true"></i></span>
+      <span class="chat__ava"><b aria-hidden="true">LP</b><i aria-hidden="true"></i></span>
       <div><strong id="chat-title" data-t="chat.title">Lakeside team</strong><small data-t="chat.sub">Typically replies within minutes</small></div>
       <button type="button" id="chat-close" aria-label="Close">×</button>
     </header>
@@ -510,6 +532,40 @@
   </div>
   </div>
 </dialog>
+<div class="toast" id="offer" role="status" aria-live="polite" hidden>
+  <span class="toast__icon" aria-hidden="true"><i></i></span>
+  <div class="toast__text">
+    <p class="toast__app"><span>Lakeside Pavilion</span><time data-t="of.now">now</time></p>
+    <p class="toast__title" data-t="of.title">A special offer for you</p>
+    <p class="toast__body" data-t="of.body">As a lucky customer, a special offer will be arranged just for you.</p>
+  </div>
+  <button class="toast__x" id="offer-x" type="button" aria-label="Dismiss">×</button>
+  <div class="toast__actions">
+    <button class="btn btn--dark" id="offer-go" type="button" data-t="of.go">Contact us</button>
+      </div>
+</div>
+
+<dialog id="offer-dlg" class="dlg">
+  <img class="dlg__img" src="/img/interior-coffee-1280.webp" width="1280" height="853" alt="">
+  <div class="dlg__body">
+  <form method="dialog"><button class="dlg__x" aria-label="Close">×</button></form>
+  <p class="tag" data-t="of.tag">Lucky customer</p>
+  <h3 data-t="of.dTitle">A special offer, just for you.</h3>
+  <p class="dlg__lede" data-t="of.dLede">You have been picked as one of our lucky customers. Leave your name and phone number and a member of our team will call you to arrange a special offer on your investment or property share. The offer is made for you alone and is not published anywhere on this site.</p>
+  <form id="offer-form" class="gate" novalidate>
+    <label><span data-t="lead.name">Full name</span><input name="name" required autocomplete="name"></label>
+    <label><span data-t="lead.phone">Phone number</span><input name="phone" type="tel" required autocomplete="tel"></label>
+    <button class="btn btn--dark" type="submit" data-t="of.cta">Call me about my offer</button>
+    <p class="fine" id="offer-err" role="alert" hidden data-t="sl.err">Please enter your name and phone number.</p>
+  </form>
+  <div class="lead__done lead__done--plain" id="offer-ok" hidden>
+    <svg class="tick" viewBox="0 0 80 80" aria-hidden="true"><circle class="tick__ring" cx="40" cy="40" r="36"/><path class="tick__mark" d="M24 41l11 11 21-23"/></svg>
+    <h3 data-t="sl.okT">Thank you.</h3>
+    <p data-t="of.ok">Our team will call you shortly with your offer.</p>
+  </div>
+  </div>
+</dialog>
+
 <dialog id="sales" class="dlg">
   <img class="dlg__img" src="/img/interior-conference-1280.webp" width="1280" height="853" alt="">
   <div class="dlg__body">

@@ -4,7 +4,7 @@ const WHATSAPP = '8800000000000';   // placeholder, same as the footer number on
 
 const bn = {
   'nav.invest': 'বিনিয়োগ', 'nav.project': 'প্রকল্প', 'nav.own': 'মালিকানা', 'nav.progress': 'অগ্রগতি', 'nav.management': 'ম্যানেজমেন্ট', 'nav.contact': 'যোগাযোগ', 'nav.signin': 'সাইন ইন',
-  'cta.invest': 'এখনই বিনিয়োগ করুন', 'nav.cta': 'বিনিয়োগ করুন', 'cta.3d': '3ডি মডেল দেখুন', 'cta.details': 'বিস্তারিত দেখুন', 'cta.explore': 'ঘুরে দেখুন',
+  'cta.invest': 'এখনই বিনিয়োগ করুন', 'nav.cta': 'বিনিয়োগ করুন', 'ref.badge': 'প্রতি রেফারেলে', 'ref.tag': 'অ্যাফিলিয়েট প্রোগ্রাম', 'ref.title': 'বন্ধুকে রেফার করুন, ৳1,000 পান। কোনো সীমা নেই।', 'ref.lede': 'প্রত্যেক বিনিয়োগকারী ড্যাশবোর্ডে নিজের রেফারেল লিংক পান। আপনার লিংকে যে বন্ধুই যুক্ত হোন, আপনার অ্যাকাউন্টে ৳1,000 উপহার জমা হয়। দশজন হলে ৳10,000, একশজন হলে ৳100,000। কত আয় করবেন, তার কোনো সীমা নেই।', 'ref.s1': 'ড্যাশবোর্ডের অ্যাফিলিয়েট ট্যাব থেকে আপনার লিংক কপি করুন', 'ref.s2': 'বন্ধু, পরিবার আর সহকর্মীদের সাথে শেয়ার করুন', 'ref.s3': 'যে-ই যুক্ত হোন, প্রতিজনের জন্য ৳1,000 পান', 'ref.calcL': 'আপনি যদি রেফার করেন', 'ref.people': 'জনকে', 'ref.earn': 'আপনি পাবেন', 'ref.cta': 'আমার রেফারেল লিংক নিন', 'ref.cta2': 'অ্যাকাউন্ট খুলুন', 'foot.l11': 'রেফার করে আয় করুন', 'cta.3d': '3ডি মডেল দেখুন', 'cta.details': 'বিস্তারিত দেখুন', 'cta.explore': 'ঘুরে দেখুন',
   'hero.tag': 'পূর্বাচল, ঢাকা', 'hero.title': 'ঢাকা পূর্বাচলে ফাইভ স্টার হোটেলে হালাল ইনভেস্টমেন্টের সুযোগ', 'hero.lede': '৳10,000 থেকে শুরু করুন, বছরে 11% পর্যন্ত রিটার্ন পান। অথবা ৳495,000-এর একটি শেয়ার কিনে পূর্বাচলে লেকের পাশে 50 বর্গফুট প্রপার্টির মালিক হোন। দুটো আলাদা অপশন, আপনারটা বেছে নিন।',
   'hero.proof': 'বিনিয়োগকারীরা যুক্ত হচ্ছেন এখনই', 'hero.proofB': 'ঢাকা, চট্টগ্রাম ও প্রবাস থেকে', 'hero.cardEb': '★ বাছাই করা অপশন', 'hero.cardT': 'প্রপার্টি শেয়ার', 'hero.cardS': 'ঢাকায় 50 বর্গফুট প্রকৃত সম্পত্তি', 'hero.pause': 'বিরতি', 'hero.play': 'চালান',
   'hero.t1': 'বিনিয়োগ', 'hero.t2': 'মালিকানা', 'hero.t3': 'বড় বিনিয়োগকারী', 'hero.p1a': 'সর্বনিম্ন', 'hero.p1b': 'বার্ষিক রিটার্ন', 'hero.p1c': 'মেয়াদপূর্তি', 'hero.p1cv': '3 বছর', 'hero.p2a': 'প্রতি শেয়ার', 'hero.p2b': 'আপনার মালিকানা', 'hero.p2bv': '50 বর্গফুট', 'hero.p2c': 'একবারে পরিশোধে', 'hero.p3a': 'পরিসর', 'hero.p3av': '৳2–5 কোটি', 'hero.p3b': 'ভূমিকা', 'hero.p3bv': 'ডিরেক্টর অব সেলস', 'hero.p3c': '৳5 কোটির বেশি', 'hero.p3cv': 'সেলস টিমের সাথে কথা বলুন',
@@ -20,7 +20,7 @@ const bn = {
   'own.tag': 'সম্পত্তির বিবরণ', 'own.title': 'ঢাকায় বাস্তব সম্পত্তির মালিক হোন।', 'own.lede': 'কিস্তিতে দিন, অথবা একবারে দিয়ে 10% সাশ্রয় করুন।', 'own.shares': 'প্রপার্টি শেয়ার', 'own.sqft': 'সম্পত্তি', 'unit.sqft': 'বর্গফুট', 'own.decimal': 'আনুমানিক ডেসিমাল', 'own.reg': 'নিয়মিত মূল্য', 'own.up': 'একবারে পরিশোধে (10% ছাড়)', 'own.inst': 'নিয়মিত মূল্যে কিস্তিতে পরিশোধের সুবিধা আছে।', 'own.cta': 'প্রপার্টি শেয়ার সংরক্ষণ করুন', 'own.park': 'কার পার্কিং স্পেস, দুই ধাপের সুবিধা',
   'lg.tag': '৳2 কোটি থেকে ৳5 কোটি', 'lg.title': 'বড় বিনিয়োগকারীদের জন্য।', 'lg.lede': 'বুকিংয়ের সময় বরাদ্দ জমির পাশাপাশি ডিরেক্টর অব সেলস হিসেবে যোগ দিন।', 'lg.1': 'ডিরেক্টর অব সেলস হিসেবে যুক্ত হবেন', 'lg.2': 'টেবিল ও চেয়ারসহ এক্সক্লুসিভ প্রিমিয়াম অফিস স্পেস', 'lg.3': 'প্রকল্পের শেয়ার বিক্রয়ের দায়িত্ব', 'lg.4': 'এই দায়িত্বের জন্য মাসিক পারিশ্রমিক', 'lg.5': 'বিক্রি করা শেয়ারে বিক্রয় কমিশন', 'lg.6': 'বিক্রয়ের জন্য 50–100 শেয়ার, চাইলে আরও', 'lg.7': 'প্রকল্প সম্পন্নের পর 9%–11% বার্ষিক হালাল ইনসেনটিভ', 'lg.8': 'এই ওয়েবসাইটে তালিকাভুক্তি', 'lg.cta': '৳5 কোটির বেশি হলে সেলস টিমের সাথে কথা বলুন',
   'club.tag': 'শেয়ারহোল্ডারদের জন্য', 'club.title': 'লেকসাইড ক্লাব।', 'club.lede': 'আপনার শেয়ারই খুলে দেয় দরজা, আর চা ও কফি আমাদের পক্ষ থেকে।',
-  'st.tag': 'লাইভ অবস্থা', 'st.title': 'ভবনটি আজ কোথায়।', 'st.overall': 'সামগ্রিক অগ্রগতি', 'st.sample': 'নমুনা অবস্থা। মাসিক প্রকৌশলী প্রতিবেদন শুরু হলে প্রকৃত তথ্য আসবে। নির্মাণের ছবিগুলো পরিকল্পিত ধারা, সম্পন্ন কাজ নয়।', 'st.updated': 'হালনাগাদ', 'st.c1': 'পাইলিং ও বেসমেন্ট', 'st.c2': 'পোডিয়াম ও টাওয়ার কোর', 'st.c3': 'টপড আউট, ফাসাদ বসছে',
+  'st.tag': 'লাইভ অবস্থা',  'st.title': 'বর্তমান কাজের আপডেট', 'of.now': 'এখন', 'of.title': 'আপনার জন্য বিশেষ অফার', 'of.body': 'লাকি কাস্টমার হিসেবে শুধুমাত্র আপনার জন্য বিশেষ অফারের ব্যবস্থা করা হবে।', 'of.go': 'যোগাযোগ করুন', 'of.tag': 'লাকি কাস্টমার', 'of.dTitle': 'শুধুমাত্র আপনার জন্য একটি বিশেষ অফার।', 'of.dLede': 'আপনি আমাদের লাকি কাস্টমারদের একজন হিসেবে নির্বাচিত হয়েছেন। আপনার নাম আর ফোন নম্বর দিন, আমাদের টিমের একজন আপনাকে কল করে আপনার বিনিয়োগ বা প্রপার্টি শেয়ারের জন্য বিশেষ অফারের ব্যবস্থা করবেন। এই অফার শুধু আপনার জন্য, সাইটের কোথাও প্রকাশ করা হয় না।', 'of.cta': 'আমার অফার নিয়ে কল করুন', 'of.ok': 'আমাদের টিম শিগগিরই আপনার অফার নিয়ে কল করবে।', 'st.overall': 'সামগ্রিক অগ্রগতি', 'st.sample': 'নমুনা অবস্থা। মাসিক প্রকৌশলী প্রতিবেদন শুরু হলে প্রকৃত তথ্য আসবে। নির্মাণের ছবিগুলো পরিকল্পিত ধারা, সম্পন্ন কাজ নয়।', 'st.updated': 'হালনাগাদ', 'st.c1': 'পাইলিং ও বেসমেন্ট', 'st.c2': 'পোডিয়াম ও টাওয়ার কোর', 'st.c3': 'টপড আউট, ফাসাদ বসছে',
   s1: 'অনুমোদন, সাইট প্রস্তুতি, মাটি পরীক্ষা', s2: 'পাইলিং ও পাইল ক্যাপ', s3: 'খনন, রিটেইনিং ওয়াল, পানি নিষ্কাশন', s4: 'বেসমেন্ট কাঠামো B2, B1', s5: 'পোডিয়াম কাঠামো ও ট্রান্সফার স্ল্যাব', s6: 'টাওয়ার A ও B কাঠামো', s7: 'ভবন সার্ভিস, লিফট', s8: 'ফাসাদ ও আবরণ', s9: 'অভ্যন্তরীণ ফিনিশ ও ফিট-আউট', s10: 'বাহ্যিক কাজ, পরীক্ষা, হস্তান্তর',
   'fomo.tag': 'কেন আগে বিনিয়োগ করবেন', 'fomo.title': 'আজকের দাম: প্রতি শেয়ার ৳4,95,000।', 'fomo.lede': 'শেয়ারের দাম দিন দিন বাড়ছে। আজকের দামে কিনতে আগেই বিনিয়োগ করুন, একবারে পরিশোধে 10% সাশ্রয় করুন।', 'fomo.today': 'আজ প্রতি শেয়ারের মূল্য', 'fomo.price': '৳4,95,000', 'fomo.up': 'একবারে পরিশোধে ৳4,45,500',
   'pap.tag': 'পরিষ্কার কাগজপত্র', 'pap.title': 'প্রতিটি ধাপে স্পষ্ট কাগজপত্র।', 'pap.lede': 'সম্পত্তি ক্রেতারা বাংলাদেশের ক্রয় ধাপগুলো অনুসরণ করেন, যা আপনার ড্যাশবোর্ডে একে একে দেখা যায়।', 'pap.1': 'বুকিং ও বরাদ্দ', 'pap.2': 'দলিল যাচাই ও রাজউক অনুমোদন', 'pap.3': 'নিবন্ধিত বায়নানামা', 'pap.4': 'সাফ-কবলা ও নিবন্ধন', 'pap.5': 'নামজারি ও হস্তান্তর',
@@ -58,9 +58,15 @@ const QA = {
 };
 // Reviews: example people and quotes supplied for the preview; replace with real ones before launch.
 const REVIEWS = [
-  { avatar: '/img/avatar-04-256.webp', photo: '/img/promenade-walk-1280.webp', en: { name: 'Rezaul Karim', role: 'Businessman · Dhaka', head: '"A landmark in one address"', text: 'I have watched Purbachal grow for years. A five-star hotel and a shopping destination by the lake, in one address.' }, bn: { name: 'রেজাউল করিম', role: 'ব্যবসায়ী · ঢাকা', head: '"এক ঠিকানায় এক ল্যান্ডমার্ক"', text: 'বছরের পর বছর পূর্বাচলকে বেড়ে উঠতে দেখেছি। লেকের পাশে পাঁচ তারকা হোটেল আর শপিং ডেস্টিনেশন, এক ঠিকানায়।' } },
-  { avatar: '/img/avatar-03-256.webp', photo: '/img/hands-phone-lake-1280.webp', en: { name: 'Farzana Akter', role: 'Doctor · Chattogram', head: '"Clear from the first screen"', text: 'I started with the ৳10,000 option. What gave me confidence was how clearly the plan is laid out, floor by floor.' }, bn: { name: 'ফারজানা আক্তার', role: 'চিকিৎসক · চট্টগ্রাম', head: '"প্রথম স্ক্রিন থেকেই পরিষ্কার"', text: '৳10,000 অপশন দিয়ে শুরু করেছি। আস্থা পেয়েছি পরিকল্পনাটা তলা ধরে ধরে কত স্পষ্ট, তা দেখে।' } },
-  { avatar: '/img/avatar-05-256.webp', photo: '/img/paperwork-desk-1280.webp', en: { name: 'Shirin Sultana', role: 'Retired banker · Rajshahi', head: '"Structure before pictures"', text: 'After thirty years in banking I read the structure before the pictures. The structure here is clear.' }, bn: { name: 'শিরিন সুলতানা', role: 'অবসরপ্রাপ্ত ব্যাংকার · রাজশাহী', head: '"ছবির আগে কাঠামো"', text: 'ত্রিশ বছর ব্যাংকে কাটিয়ে আমি ছবির আগে কাঠামো পড়ি। এখানে কাঠামোটা পরিষ্কার।' } },
+  { ini: 'RK', tone: 1, photo: '/img/pano-lakefront-day-1280.webp',
+    en: { name: 'Rezaul Karim', role: 'Businessman · Dhaka', head: '"A landmark in one address"', text: 'I have watched Purbachal grow for fifteen years and waited for a project worth putting my name on. Lakeside Pavilion is that project: a five-star hotel, a shopping destination and the lake at the doorstep, all in one address. I took two property shares and paid upfront for the 10% discount; the paperwork was finished in one sitting. With the monthly engineer\'s report in my dashboard I never have to call anyone to know what happened on site.' },
+    bn: { name: 'রেজাউল করিম', role: 'ব্যবসায়ী · ঢাকা', head: '"এক ঠিকানায় এক ল্যান্ডমার্ক"', text: 'পনেরো বছর ধরে পূর্বাচলকে বেড়ে উঠতে দেখেছি, আর এমন একটা প্রকল্পের অপেক্ষায় ছিলাম যেখানে নিজের নাম রাখা যায়। লেকসাইড প্যাভিলিয়ন সেই প্রকল্প: পাঁচ তারকা হোটেল, শপিং ডেস্টিনেশন আর দোরগোড়ায় লেক, সব এক ঠিকানায়। দুটো প্রপার্টি শেয়ার নিয়েছি, 10% ছাড়ের জন্য একবারে পরিশোধ করেছি, কাগজপত্র এক বৈঠকেই শেষ। ড্যাশবোর্ডে মাসিক ইঞ্জিনিয়ার রিপোর্ট থাকায় সাইটে কী হলো জানতে কাউকে ফোন করতে হয় না।' } },
+  { ini: 'FA', tone: 2, photo: '/img/hands-phone-lake-1280.webp',
+    en: { name: 'Farzana Akter', role: 'Doctor · Chattogram', head: '"Clear from the first screen"', text: 'I am not an investor by habit, so I started small: three units of the ৳10,000 option. What gave me confidence was how clearly everything is laid out. Which option gives ownership and which does not, when returns start and when they stop, floor by floor what is being built. I asked four questions in the chat and got straight answers, not sales talk. Six months in, I have added units twice.' },
+    bn: { name: 'ফারজানা আক্তার', role: 'চিকিৎসক · চট্টগ্রাম', head: '"প্রথম স্ক্রিন থেকেই পরিষ্কার"', text: 'অভ্যাসে আমি বিনিয়োগকারী নই, তাই ছোট করে শুরু করেছি: ৳10,000 অপশনে তিন ইউনিট। আস্থা পেয়েছি সবকিছু কত পরিষ্কারভাবে সাজানো, তা দেখে। কোন অপশনে মালিকানা আছে আর কোনটায় নেই, রিটার্ন কবে শুরু আর কবে শেষ, তলা ধরে ধরে কী তৈরি হচ্ছে। চ্যাটে চারটা প্রশ্ন করেছিলাম, সোজা উত্তর পেয়েছি, বিক্রির কথা নয়। ছয় মাসে দুবার ইউনিট বাড়িয়েছি।' } },
+  { ini: 'SS', tone: 3, photo: '/img/paperwork-desk-1280.webp',
+    en: { name: 'Shirin Sultana', role: 'Retired banker · Rajshahi', head: '"Structure before pictures"', text: 'After thirty years in banking I read the structure before the pictures. Here the structure is clear: a public limited company, a separate property share with a defined 50 sq ft per share, a published price, a written profit-sharing range, and no promise that is not on paper. I went through the paperwork checklist line by line with my son before we booked a share in his name. It is the first project where I did not have to ask for a document twice.' },
+    bn: { name: 'শিরিন সুলতানা', role: 'অবসরপ্রাপ্ত ব্যাংকার · রাজশাহী', head: '"ছবির আগে কাঠামো"', text: 'ত্রিশ বছর ব্যাংকে কাটিয়ে আমি ছবির আগে কাঠামো পড়ি। এখানে কাঠামোটা পরিষ্কার: একটি পাবলিক লিমিটেড কোম্পানি, আলাদা প্রপার্টি শেয়ার যেখানে প্রতি শেয়ারে 50 বর্গফুট নির্ধারিত, প্রকাশিত দাম, লিখিত মুনাফা ভাগের পরিসর, আর কাগজে নেই এমন কোনো প্রতিশ্রুতি নেই। ছেলের নামে শেয়ার বুক করার আগে কাগজপত্রের চেকলিস্ট লাইন ধরে ধরে তার সাথে মিলিয়েছি। এটাই প্রথম প্রকল্প যেখানে কোনো কাগজ দুবার চাইতে হয়নি।' } },
 ];
 
 let lang = 'en';
@@ -159,8 +165,8 @@ function renderReview() {
   REVIEWS.forEach((r, i) => {
     const t = r[lang];
     const s = document.createElement('article'); s.className = 'testimonial__slide'; s.setAttribute('aria-hidden', String(i !== review));
-    s.innerHTML = `<div class="testimonial__body"><div class="testimonial__who"><img src="${r.avatar}" width="56" height="56" alt=""><div><strong></strong><span></span></div><span class="stars" aria-label="5 stars">★★★★★</span></div><h3></h3><p></p></div><img class="testimonial__img" src="${r.photo}" width="1280" height="853" loading="lazy" alt="">`;
-    s.querySelector('strong').textContent = t.name; s.querySelector('.testimonial__who span').textContent = t.role; s.querySelector('h3').textContent = t.head; s.querySelector('p').textContent = t.text;
+    s.innerHTML = `<div class="testimonial__body"><div class="testimonial__who"><span class="ava" data-tone="${r.tone}">${r.ini}</span><div><strong></strong><span></span></div><span class="stars" aria-label="5 stars">★★★★★</span></div><h3></h3><p></p></div><img class="testimonial__img" src="${r.photo}" width="1280" height="853" loading="lazy" alt="">`;
+    s.querySelector('strong').textContent = t.name; s.querySelector('.testimonial__who div span').textContent = t.role; s.querySelector('h3').textContent = t.head; s.querySelector('p').textContent = t.text;
     track.append(s);
   });
   $('rv-dots').innerHTML = REVIEWS.map((_, i) => `<i class="${i === review ? 'is-on' : ''}"></i>`).join('');
@@ -228,6 +234,12 @@ const fmtDate = iso => new Date(iso + 'T00:00:00').toLocaleDateString('en-GB', {
 fetch('/v2/news.json', { cache: 'no-store' }).then(r => r.json()).then(d => { news = d; renderNews(); }).catch(() => { $('news').hidden = true; });
 
 
+
+// Referral calculator: ৳1,000 per referral, no cap
+const REF_GIFT = 1000;
+const renderRefs = () => { const n = +$('refs').value; $('refs-n').textContent = num(n); $('refs-amt').textContent = '৳' + num(n * REF_GIFT); };
+$('refs').addEventListener('input', renderRefs); renderRefs();
+
 // Lead form: stored with the same key as the main site until a backend exists
 $('lead').addEventListener('submit', e => {
   e.preventDefault();
@@ -284,6 +296,32 @@ $('sales-form').addEventListener('submit', e => {
   try { const list = JSON.parse(localStorage.getItem('lp:leads') || '[]'); list.push({ id: 'lead_' + Date.now().toString(36), ts: new Date().toISOString(), source: 'v2', kind: 'talk-to-sales', lang, name, phone }); localStorage.setItem('lp:leads', JSON.stringify(list)); } catch {}
   f.hidden = true; $('sales-ok').hidden = false;
   requestAnimationFrame(() => $('sales-ok').classList.add('is-on'));
+});
+
+
+// Lucky-customer notification: iOS banner on phones, Windows-style toast on desktop. Shown once per session,
+// after 12 s or once the visitor scrolls past the hero. Add ?offer to the URL to preview it at once.
+const toast = $('offer');
+let toastTimer = null;
+const hideToast = () => { clearTimeout(toastTimer); if (toast.hidden) return; toast.classList.add('is-hiding'); setTimeout(() => { toast.hidden = true; toast.classList.remove('is-hiding'); }, 320); };
+const showToast = () => { if (toast.dataset.shown) return; toast.dataset.shown = '1'; try { sessionStorage.setItem('lp:offer', '1'); } catch {} toast.hidden = false; toastTimer = setTimeout(hideToast, 20000); };
+let offerSeen = false; try { offerSeen = !!sessionStorage.getItem('lp:offer'); } catch {}
+if (new URLSearchParams(location.search).has('offer')) showToast();
+else if (!offerSeen) { setTimeout(showToast, 12000); addEventListener('scroll', () => { if (scrollY > innerHeight * .6) showToast(); }, { passive: true }); }
+$('offer-x').addEventListener('click', hideToast);
+let swipeY = 0;
+toast.addEventListener('touchstart', e => { swipeY = e.touches[0].clientY; }, { passive: true });
+toast.addEventListener('touchend', e => { if (swipeY - e.changedTouches[0].clientY > 40) hideToast(); }, { passive: true });
+$('offer-go').addEventListener('click', () => { hideToast(); openDialog('offer-dlg'); });
+$('offer-form').addEventListener('submit', e => {
+  e.preventDefault();
+  const f = e.target, name = f.name.value.trim(), phone = f.phone.value.trim();
+  f.name.toggleAttribute('aria-invalid', !name); f.phone.toggleAttribute('aria-invalid', !phone);
+  $('offer-err').hidden = !!(name && phone);
+  if (!name || !phone) return;
+  try { const list = JSON.parse(localStorage.getItem('lp:leads') || '[]'); list.push({ id: 'lead_' + Date.now().toString(36), ts: new Date().toISOString(), source: 'v2', kind: 'lucky-offer', lang, name, phone }); localStorage.setItem('lp:leads', JSON.stringify(list)); } catch {}
+  f.hidden = true; $('offer-ok').hidden = false;
+  requestAnimationFrame(() => $('offer-ok').classList.add('is-on'));
 });
 
 // Reveal once on entry, and count the fact numbers up once
