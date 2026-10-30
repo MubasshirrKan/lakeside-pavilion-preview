@@ -77,16 +77,22 @@ html[lang="bn"] h1, html[lang="bn"] h2 { letter-spacing: 0; line-height: 1.25; }
 .hero__card strong { font-size: 17px; font-weight: 600; line-height: 1.2; }
 .hero__card span { font-size: 12px; color: var(--mute); }
 .hero__card b { margin-top: 4px; font-size: 20px; font-weight: 600; }
-.hero__bar { background: #fff; border-radius: 20px; padding: 10px; box-shadow: var(--shadow); }
-.hero__tabs { display: flex; gap: 4px; padding: 4px; }
-.hero__tabs button { padding: 8px 18px; border: 0; border-radius: 99px; background: none; font: 500 14px var(--font); color: var(--ink); cursor: pointer; }
+.hero__bar { background: #fff; border-radius: 20px; padding: 10px; box-shadow: var(--shadow); overflow: hidden; }
+.hero__tabs { display: flex; align-items: center; gap: 4px; padding: 4px; }
+.hero__tabs button { padding: 8px 18px; border: 0; border-radius: 99px; background: none; font: 500 14px var(--font); color: var(--ink); cursor: pointer; transition: background .25s; }
 .hero__tabs [aria-selected="true"] { background: var(--lime); }
-.hero__panel { display: grid; grid-template-columns: repeat(3, 1fr) auto; gap: 12px; align-items: center; padding: 8px 10px 6px; }
+.hero__dots { display: flex; gap: 6px; margin-left: auto; padding-right: 10px; }
+.hero__dots i { width: 8px; height: 8px; border-radius: 4px; background: var(--line); transition: width .3s, background .3s; }
+.hero__dots .is-on { width: 22px; background: var(--pine); }
+.hero__track { display: flex; transition: transform .6s cubic-bezier(.65,0,.35,1); }
+.hero__panel { flex: 0 0 100%; display: grid; grid-template-columns: repeat(3, 1fr) auto; gap: 12px; align-items: center; padding: 8px 10px 6px; }
 .hero__panel > div { padding: 6px 14px; border-left: 1px solid var(--line); }
-.hero__panel > div:first-child { border-left: 0; }
+.hero__panel > div:first-of-type { border-left: 0; }
 .hero__panel small { display: block; font-size: 12px; color: var(--mute); }
 .hero__panel strong { font-size: 18px; font-weight: 600; }
 .hero__panel .btn { min-height: 46px; }
+.hero__pname { display: none; }
+@media (prefers-reduced-motion: reduce) { .hero__track { transition: none; } }
 
 .sec { padding: clamp(56px, 8vw, 104px) max(20px, calc((100% - 1200px) / 2)); }
 .sec--tint { background: var(--tint); }
@@ -290,7 +296,7 @@ dd { font-size: clamp(20px, 2.2vw, 26px); font-weight: 600; overflow-wrap: anywh
   .nav__menu { display: block; }
   .stages { grid-template-columns: repeat(2, 1fr); }
   .hero__panel { grid-template-columns: repeat(3, 1fr); }
-  .hero__panel .btn { grid-column: 1 / -1; }
+  .hero__panel .btn { grid-column: 1 / -1; justify-self: start; }
   .listings, .blogs, .lifestyle { grid-template-columns: repeat(2, 1fr); }
   .why { grid-template-columns: repeat(2, 1fr); }
   .how { grid-template-columns: 1fr; }
@@ -307,10 +313,14 @@ dd { font-size: clamp(20px, 2.2vw, 26px); font-weight: 600; overflow-wrap: anywh
   .hero__copy { max-width: none; }
   .hero__lede { font-size: 16px; }
   .hero__proof { margin-top: 22px; }
+  .hero__tabs button { display: none; }
+  .hero__tabs { padding: 2px 6px 6px; }
+  .hero__dots { margin-left: 0; }
   .hero__panel { grid-template-columns: 1fr; gap: 6px; }
+  .hero__pname { display: block; padding: 4px 6px 2px; font-size: 13px; font-weight: 600; color: var(--pine); }
   .hero__panel > div { border-left: 0; display: flex; justify-content: space-between; align-items: baseline; padding: 8px 6px; border-bottom: 1px solid var(--line); }
   .hero__panel strong { font-size: 16px; }
-  .hero__tabs button { padding: 8px 12px; font-size: 13px; }
+  .hero__panel .btn { justify-self: stretch; margin-top: 4px; }
   .sec__head { grid-template-columns: 1fr; }
   .sec__head > .lede, .sec__head > .meter, .sec__head > .btn, .sec__head > .hero__proof, .sec__side { justify-self: start; }
   .sec__side { align-items: flex-start; text-align: left; }
@@ -516,3 +526,13 @@ button.hero__card:hover { background: rgba(255,255,255,.95); }
 
 /* anything with the hidden attribute stays hidden, whatever its display rule */
 [hidden] { display: none !important; }
+
+/* phones: a fixed Invest Now button beside the WhatsApp and chat buttons */
+.float__invest { display: none; }
+@media (max-width: 767px) {
+  .float { left: 12px; right: 12px; bottom: 12px; display: flex; gap: 8px; }
+  .float__invest { display: inline-flex; flex: 1; min-height: 52px; box-shadow: 0 8px 22px rgba(0,0,0,.22); }
+  .float__wa, .float__chat { flex: none; }
+  .foot { padding-bottom: 96px; }
+}
+

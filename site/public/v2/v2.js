@@ -87,8 +87,21 @@ const video = $('hero-video');
 new IntersectionObserver(([e]) => { if (reduced) return; if (e.isIntersecting) video.play().catch(() => {}); else video.pause(); }, { threshold: .1 }).observe(video);
 if (reduced) video.pause();
 
-// Hero path tabs
+// Hero path selector: slides between the three options, auto-advances every 5 s, pauses on hover or focus
 const heroTabs = [...document.querySelectorAll('#hero-bar [role="tab"]')];
+let heroIx = 0, heroTimer = null, heroHold = false;
+function showHero(i) {
+  heroIx = (i + 3) % 3;
+  $('hero-track').style.transform = `translateX(-${heroIx * 100}%)`;
+  heroTabs.forEach((t, k) => { t.setAttribute('aria-selected', String(k === heroIx)); $(t.getAttribute('aria-controls')).setAttribute('aria-hidden', String(k !== heroIx)); });
+  [...$('hero-dots').children].forEach((d, k) => d.classList.toggle('is-on', k === heroIx));
+}
+const heroStart = () => { clearInterval(heroTimer); heroTimer = null; if (!reduced && !heroHold && !document.hidden) heroTimer = setInterval(() => showHero(heroIx + 1), 5000); };
+heroTabs.forEach((t, k) => t.addEventListener('click', () => { showHero(k); heroStart(); }));
+['mouseenter', 'focusin', 'touchstart'].forEach(ev => $('hero-bar').addEventListener(ev, () => { heroHold = true; clearInterval(heroTimer); }, { passive: true }));
+['mouseleave', 'focusout'].forEach(ev => $('hero-bar').addEventListener(ev, () => { heroHold = false; heroStart(); }));
+document.addEventListener('visibilitychange', heroStart);
+heroStart();
 heroTabs.forEach(t => t.addEventListener('click', () => heroTabs.forEach(o => { const on = o === t; o.setAttribute('aria-selected', on); $(o.getAttribute('aria-controls')).hidden = !on; })));
 
 // ৳10,000 units

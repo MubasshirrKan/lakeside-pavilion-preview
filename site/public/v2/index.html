@@ -64,24 +64,30 @@
         <button role="tab" aria-selected="true" aria-controls="hp-1" id="ht-1" data-t="hero.t1">Invest</button>
         <button role="tab" aria-selected="false" aria-controls="hp-2" id="ht-2" data-t="hero.t2">Own</button>
         <button role="tab" aria-selected="false" aria-controls="hp-3" id="ht-3" data-t="hero.t3">Large investor</button>
+        <span class="hero__dots" id="hero-dots" aria-hidden="true"><i class="is-on"></i><i></i><i></i></span>
       </div>
-      <div class="hero__panel" role="tabpanel" id="hp-1" aria-labelledby="ht-1">
-        <div><small data-t="hero.p1a">Minimum</small><strong>৳10,000</strong></div>
-        <div><small data-t="hero.p1b">Annual return</small><strong>9%–11%</strong></div>
-        <div><small data-t="hero.p1c">Maturity</small><strong data-t="hero.p1cv">3 years</strong></div>
-        <a class="btn btn--dark" href="#invest" data-t="cta.details">See Details <i aria-hidden="true">→</i></a>
-      </div>
-      <div class="hero__panel" role="tabpanel" id="hp-2" aria-labelledby="ht-2" hidden>
-        <div><small data-t="hero.p2a">Per share</small><strong>৳495,000</strong></div>
-        <div><small data-t="hero.p2b">You own</small><strong data-t="hero.p2bv">50 sq ft</strong></div>
-        <div><small data-t="hero.p2c">Paid upfront</small><strong>৳445,500</strong></div>
-        <a class="btn btn--dark" href="#own" data-t="cta.details">See Details <i aria-hidden="true">→</i></a>
-      </div>
-      <div class="hero__panel" role="tabpanel" id="hp-3" aria-labelledby="ht-3" hidden>
-        <div><small data-t="hero.p3a">Range</small><strong data-t="hero.p3av">৳2–5 crore</strong></div>
-        <div><small data-t="hero.p3b">Role</small><strong data-t="hero.p3bv">Director of Sales</strong></div>
-        <div><small data-t="hero.p3c">Above ৳5 crore</small><strong data-t="hero.p3cv">Talk to Sales</strong></div>
-        <a class="btn btn--dark" href="#large" data-t="cta.details">See Details <i aria-hidden="true">→</i></a>
+      <div class="hero__track" id="hero-track">
+        <div class="hero__panel" role="tabpanel" id="hp-1" aria-labelledby="ht-1">
+          <p class="hero__pname" data-t="hero.t1">Invest</p>
+          <div><small data-t="hero.p1a">Minimum</small><strong>৳10,000</strong></div>
+          <div><small data-t="hero.p1b">Annual return</small><strong>9%–11%</strong></div>
+          <div><small data-t="hero.p1c">Maturity</small><strong data-t="hero.p1cv">3 years</strong></div>
+          <a class="btn btn--dark" href="#invest" data-t="cta.details">See Details <i aria-hidden="true">→</i></a>
+        </div>
+        <div class="hero__panel" role="tabpanel" id="hp-2" aria-labelledby="ht-2" aria-hidden="true">
+          <p class="hero__pname" data-t="hero.t2">Own</p>
+          <div><small data-t="hero.p2a">Per share</small><strong>৳495,000</strong></div>
+          <div><small data-t="hero.p2b">You own</small><strong data-t="hero.p2bv">50 sq ft</strong></div>
+          <div><small data-t="hero.p2c">Paid upfront</small><strong>৳445,500</strong></div>
+          <a class="btn btn--dark" href="#own" data-t="cta.details">See Details <i aria-hidden="true">→</i></a>
+        </div>
+        <div class="hero__panel" role="tabpanel" id="hp-3" aria-labelledby="ht-3" aria-hidden="true">
+          <p class="hero__pname" data-t="hero.t3">Large investor</p>
+          <div><small data-t="hero.p3a">Range</small><strong data-t="hero.p3av">৳2–5 crore</strong></div>
+          <div><small data-t="hero.p3b">Role</small><strong data-t="hero.p3bv">Director of Sales</strong></div>
+          <div><small data-t="hero.p3c">Above ৳5 crore</small><strong data-t="hero.p3cv">Talk to Sales</strong></div>
+          <a class="btn btn--dark" href="#large" data-t="cta.details">See Details <i aria-hidden="true">→</i></a>
+        </div>
       </div>
     </div>
   </div>
@@ -436,6 +442,7 @@
     <div class="chat__q" id="chat-q"></div>
     <form class="chat__in" id="chat-form"><input id="chat-input" autocomplete="off" placeholder="Type a message" data-ph="chat.ph" aria-label="Message"><button type="submit" aria-label="Send">➤</button></form>
   </div>
+  <a class="float__invest btn btn--dark" href="/app/register" data-t="cta.invest">Invest Now</a>
   <a class="float__wa" id="wa" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15L2 22l5.1-1.3A10 10 0 1 0 12 2Zm5.5 14c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .3-3.5-.7-3-1.2-4.9-4.2-5-4.4-.1-.2-1.2-1.6-1.2-3 0-1.4.7-2.1 1-2.4.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.2Z"/></svg></a>
   <button class="float__chat" id="chat-open" type="button" aria-expanded="false" aria-controls="chat"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M4 4h16a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H9l-5 4v-4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Zm3 5v2h10V9H7Zm0 4v2h7v-2H7Z"/></svg><span data-t="chat.btn">Chat with us</span></button>
 </div>
