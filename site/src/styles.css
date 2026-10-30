@@ -635,7 +635,7 @@ html { scroll-padding-top: 64px; }
 .navpanel > a:not(.pill) { font: 300 28px/1.2 var(--font); color: var(--white); padding: 12px 0; border-bottom: 1px solid rgba(231,201,144,.16); }
 .navpanel > a.is-active { color: var(--gold-light); }
 .navpanel__foot { display: flex; align-items: center; flex-wrap: wrap; gap: 18px; margin-top: 24px; }
-.navpanel__foot .top__signin { color: var(--white); }
+.navpanel__foot .top__signin { display: inline-block; color: var(--white); }
 .navpanel__foot .pill { border-color: var(--white); color: var(--white); }
 body.nav-open { overflow: hidden; }
 @media (min-width: 1100px) { .top__nav { display: flex; } .nav-toggle { display: none; } }
