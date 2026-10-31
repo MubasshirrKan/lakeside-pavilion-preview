@@ -43,6 +43,10 @@ html[lang="bn"] h1, html[lang="bn"] h2 { letter-spacing: 0; line-height: 1.25; }
 .nav { position: fixed; z-index: 50; top: 14px; left: 50%; transform: translateX(-50%); width: min(1280px, calc(100% - 32px)); display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 8px 10px 8px 22px; background: rgba(255,255,255,.88); backdrop-filter: blur(14px); border-radius: 99px; box-shadow: 0 6px 24px rgba(20,50,58,.12); transition: box-shadow .3s, background .3s; }
 .nav.is-scrolled { background: rgba(255,255,255,.96); box-shadow: 0 10px 30px rgba(20,50,58,.18); }
 .nav__logo { display: inline-flex; align-items: center; gap: 10px; font-weight: 600; text-decoration: none; white-space: nowrap; }
+.nav__logo-text { display: grid; line-height: 1.1; }
+.nav__logo-text b { font-weight: 600; }
+.nav__logo-text small { font-size: 10.5px; font-weight: 500; letter-spacing: .04em; color: var(--mute); }
+.foot__brand .nav__logo-text small { color: rgba(255,255,255,.7); }
 .nav__logo i { width: 12px; height: 12px; border-radius: 50%; background: var(--pine); box-shadow: 0 0 0 4px var(--lime); }
 .nav__links { display: flex; gap: 4px; padding: 4px; background: var(--tint); border-radius: 99px; }
 .nav__links a { padding: 8px 16px; border-radius: 99px; font-size: 14px; text-decoration: none; transition: background .2s, color .2s; }
@@ -342,7 +346,7 @@ dd { font-size: clamp(20px, 2.2vw, 26px); font-weight: 600; overflow-wrap: anywh
   .hero__frame { padding: 92px 16px 16px; min-height: calc(100svh - 12px); }
   .hero__frame::after { background: linear-gradient(180deg, rgba(240,249,240,.9) 0%, rgba(240,249,240,.72) 45%, rgba(240,249,240,0) 75%), linear-gradient(to top, rgba(10,30,35,.4), transparent 35%); }
   .hero__card { display: none; }
-  .hero__copy { max-width: calc(100% - 360px); }
+  .hero__copy { max-width: calc(100% - 410px); }
   .hero__lede { font-size: 16px; }
   .hero__proof { margin-top: 22px; width: fit-content; max-width: 100%; padding: 8px 16px 8px 8px; border-radius: 99px; background: rgba(255,255,255,.78); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); box-shadow: 0 6px 20px rgba(20,50,58,.12); }
   .hero__proof strong { font-size: 13.5px; }

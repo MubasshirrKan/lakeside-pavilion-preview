@@ -13,7 +13,7 @@
 </head>
 <body>
 <header class="nav" id="nav">
-  <a class="nav__logo" href="#top"><i aria-hidden="true"></i>Lakeside Pavilion</a>
+  <a class="nav__logo" href="#top"><i aria-hidden="true"></i><span class="nav__logo-text"><b>Lakeside Pavilion</b><small data-t="logo.place">Purbachal, Dhaka</small></span></a>
   <nav class="nav__links" id="nav-links" aria-label="Main">
     <a href="#options" data-t="nav.invest">Invest</a>
     <a href="#project" data-t="nav.project">Project</a>
@@ -39,9 +39,8 @@
       <source src="/v2/hero.mp4" type="video/mp4">
     </video>
     <div class="hero__copy">
-      <p class="tag" data-t="hero.tag">Purbachal, Dhaka</p>
-      <h1 data-t="hero.title">A halal investment opportunity in a five‑star hotel in Purbachal, Dhaka</h1>
-      <p class="hero__lede" data-t="hero.lede">Start from ৳10,000 and earn up to 11% a year. Or buy a ৳495,000 share and own 50 sq ft of real property beside the lake in Purbachal. Two separate options. Pick the one that fits you.</p>
+      <h1 data-t="hero.title">Own a piece of a five‑star lakeside hotel in Purbachal, the halal way</h1>
+      <p class="hero__lede" data-t="hero.lede">Whether you’re putting aside your first ৳10,000 or building something lasting for your family, there’s a place for you at Lakeside Pavilion. Start with as little as ৳10,000 and earn up to 11% a year, or buy a ৳4,95,000 share and own 50 sq ft of real property beside the lake. Two ways in, one halal promise. Choose the one that feels right for you.</p>
       <div class="hero__cta">
         <a class="btn btn--dark" href="/app/register" data-t="cta.invest">Invest Now</a>
         <a class="btn btn--glass" href="/viewer/"><span data-t="cta.3d">View the 3D model</span> <i aria-hidden="true">↗</i></a>
@@ -86,7 +85,7 @@
           <p class="hero__pname" data-t="hero.t3">Large investor</p>
           <div><small data-t="hero.p3a">Range</small><strong data-t="hero.p3av">৳2–5 crore</strong></div>
           <div><small data-t="hero.p3b">Role</small><strong data-t="hero.p3bv">Director of Sales</strong></div>
-          <div><small data-t="hero.p3c">Above ৳5 crore</small><button type="button" class="linkish" data-sales><span data-t="hero.p3cv">Talk to Sales</span> <i aria-hidden="true">→</i></button></div>
+          <div><small data-t="hero.p3c">Interested?</small><button type="button" class="linkish" data-sales><span data-t="hero.p3cv">Talk to Sales</span> <i aria-hidden="true">→</i></button></div>
           <a class="btn btn--dark" href="#large"><span data-t="cta.details">See Details</span> <i aria-hidden="true">→</i></a>
         </div>
       </div>
@@ -148,7 +147,7 @@
         <h3 data-t="opt.c3">Large investor</h3>
         <p class="listing__loc" data-t="opt.c3Loc">Land on booking, plus a Director of Sales role</p>
         <ul class="perks"><li data-t="opt.c3p1">Land allocated to you on booking</li><li data-t="opt.c3p2">Onboarded as Director of Sales</li><li data-t="opt.c3p3">Premium office space of your own, with table and chair</li><li data-t="opt.c3p4">Monthly remuneration for the sales role</li><li data-t="opt.c3p5">Commission on every share you sell</li><li data-t="opt.c3p6">50–100 shares assigned to sell, more on request</li><li data-t="opt.c3p7">9%–11% annual halal incentive after completion</li><li data-t="opt.c3p8">Listed on the website as an investor</li></ul>
-        <div class="listing__foot"><span data-t="opt.c3Note">Above ৳5 crore</span><button type="button" class="linkish" data-sales><span data-t="opt.c3Price">Talk to Sales</span> <i aria-hidden="true">→</i></button></div>
+        <div class="listing__foot"><span data-t="opt.c3Note">৳2 crore to ৳5 crore</span><button type="button" class="linkish" data-sales><span data-t="opt.c3Price">Talk to Sales</span> <i aria-hidden="true">→</i></button></div>
         <a class="listing__go" href="#large" aria-label="Large investor details"><i aria-hidden="true">↗</i></a>
       </div>
     </article>
@@ -294,7 +293,7 @@
     <li class="reveal" data-t="lg.7">9%–11% annual halal incentive after completion</li>
     <li class="reveal" data-t="lg.8">Listed on this website</li>
   </ul>
-  <p class="row reveal"><button class="btn btn--dark" type="button" data-sales data-t="lg.cta">Talk to Sales, above ৳5 crore</button></p>
+  <p class="row reveal"><button class="btn btn--dark" type="button" data-sales data-t="lg.cta">Talk to Sales</button></p>
 </section>
 
 <section class="sec" id="refer">
@@ -450,7 +449,7 @@
       <label><span data-t="lead.name">Full name</span><input name="name" required autocomplete="name"></label>
       <label><span data-t="lead.phone">Phone number</span><input name="phone" type="tel" required autocomplete="tel"></label>
       <label><span data-t="lead.email">Email</span><input name="email" type="email" required autocomplete="email"></label>
-      <label><span data-t="lead.interest">I am interested in</span><select name="interest"><option value="company" data-t="lead.i1">The ৳10,000 investment</option><option value="property" data-t="lead.i2">A property share</option><option value="large" data-t="lead.i3">Large investor, ৳2 crore or above</option></select></label>
+      <label><span data-t="lead.interest">I am interested in</span><select name="interest"><option value="company" data-t="lead.i1">The ৳10,000 investment</option><option value="property" data-t="lead.i2">A property share</option><option value="large" data-t="lead.i3">Large investor, ৳2 crore to ৳5 crore</option></select></label>
       <button class="btn btn--dark" type="submit" data-t="lead.cta">Request a call</button>
       <p class="fine" id="lead-err" role="alert" hidden data-t="lead.err">Please enter your name, phone number and a valid email.</p>
     </form>
@@ -467,7 +466,7 @@
 <footer class="foot">
   <div class="foot__grid">
     <div class="foot__brand">
-      <a class="nav__logo" href="#top"><i aria-hidden="true"></i>Lakeside Pavilion</a>
+      <a class="nav__logo" href="#top"><i aria-hidden="true"></i><span class="nav__logo-text"><b>Lakeside Pavilion</b><small data-t="logo.place">Purbachal, Dhaka</small></span></a>
       <p data-t="foot.blurb">A five-star twin-tower hotel and shopping complex beside the lake in Purbachal, Dhaka. Invest from ৳10,000, or own real property from ৳445,500.</p>
       <address><span data-t="foot.addr">Purbachal New Town, Dhaka, Bangladesh</span><br><a href="tel:+8800000000000">+880 0000 000000</a><br><a href="mailto:hello@lakesidepavilion.example">hello@lakesidepavilion.example</a></address>
       <a class="btn btn--glass" href="/app/register" data-t="cta.invest">Invest Now</a>
@@ -578,9 +577,9 @@
   <img class="dlg__img" src="/img/interior-conference-1280.webp" width="1280" height="853" alt="">
   <div class="dlg__body">
   <form method="dialog"><button class="dlg__x" aria-label="Close">×</button></form>
-  <p class="tag" data-t="sl.tag">Above ৳5 crore</p>
+  <p class="tag" data-t="sl.tag">৳2 crore to ৳5 crore</p>
   <h3 data-t="sl.title">Talk to Sales</h3>
-  <p class="dlg__lede" data-t="sl.lede">Leave your name and phone number and our sales team will call you to discuss an investment above ৳5 crore.</p>
+  <p class="dlg__lede" data-t="sl.lede">Leave your name and phone number and our sales team will call you to discuss an investment of ৳2 crore to ৳5 crore.</p>
   <form id="sales-form" class="gate" novalidate>
     <label><span data-t="lead.name">Full name</span><input name="name" required autocomplete="name"></label>
     <label><span data-t="lead.phone">Phone number</span><input name="phone" type="tel" required autocomplete="tel"></label>
