@@ -315,6 +315,7 @@ dd { font-size: clamp(20px, 2.2vw, 26px); font-weight: 600; overflow-wrap: anywh
 .foot__brand .nav__logo { color: #fff; font-size: 18px; }
 .foot__brand .nav__logo i { background: var(--lime); box-shadow: 0 0 0 4px rgba(205,238,184,.25); }
 .foot__brand p { font-size: 14px; opacity: .8; max-width: 40ch; }
+.foot__more { display: flex; flex-wrap: wrap; gap: 10px; }
 .foot address { font-style: normal; font-size: 14px; line-height: 1.7; opacity: .85; }
 .foot address a { text-decoration: none; }
 .foot address a:hover { text-decoration: underline; }
